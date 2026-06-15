@@ -6,7 +6,8 @@
       "Implikacja logiczna",
       "Wnioskowanie"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Aktualizacja wartości (backup)",
@@ -14,7 +15,9 @@
     "depends_on": [
       "Uczenie różnic czasowych (TD)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "TD backup step name"
   },
   {
     "concept": "Algorytm AC-3",
@@ -22,7 +25,8 @@
     "depends_on": [
       "Spójność łukowa (arc consistency)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm C4.5 – rozszerzenia względem ID3",
@@ -31,7 +35,8 @@
       "Algorytm ID3",
       "Problemy i modyfikacje algorytmu ID3"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm Hill Climbing",
@@ -39,7 +44,8 @@
     "depends_on": [
       "Lokalne przeszukiwanie (Local Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm ID3",
@@ -47,7 +53,8 @@
     "depends_on": [
       "Schemat algorytmu uczenia drzewa decyzyjnego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm klasyfikacji NB",
@@ -56,7 +63,8 @@
       "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
       "Hipoteza MAP (maksymalizacja a posteriori)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm Minimax",
@@ -66,7 +74,8 @@
       "Funkcje heurystyczne i oceniające",
       "Strategia wygrywająca i pojęcie posunięcia"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm SIMPLE-PROBLEM-SOLVING-AGENT",
@@ -75,7 +84,8 @@
       "Formalizacja problemu jako przestrzeń stanów",
       "Inteligentny agent rozwiązujący problemy"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytm Tabu Search",
@@ -84,7 +94,9 @@
       "Algorytm Hill Climbing",
       "Lokalne przeszukiwanie (Local Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "local search variant (less central than hill climbing)"
   },
   {
     "concept": "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
@@ -94,7 +106,8 @@
       "Naiwny klasyfikator bayesowski (NB)",
       "Wygładzanie Laplace'a (add-one smoothing)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Algorytmy heurystyczne dla CSP",
@@ -102,7 +115,8 @@
     "depends_on": [
       "Przeszukiwanie z nawrotami (backtracking)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Architektura i pre-trening BERT",
@@ -110,7 +124,9 @@
     "depends_on": [
       "Transformatory i multi-head attention"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific modern model"
   },
   {
     "concept": "Architektura wielowarstwowego perceptrona (MLP)",
@@ -119,7 +135,8 @@
       "Funkcje aktywacji",
       "Model sztucznego neuronu (suma ważona, bias, aktywacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Architektura Word2Vec CBOW",
@@ -127,7 +144,9 @@
     "depends_on": [
       "Osadzenia słów (word embeddings)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific architecture variant"
   },
   {
     "concept": "Architektura Word2Vec Skip-gram",
@@ -135,7 +154,9 @@
     "depends_on": [
       "Osadzenia słów (word embeddings)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific architecture variant"
   },
   {
     "concept": "Asercja i implikacja jako klauzule Hornowskie",
@@ -143,7 +164,9 @@
     "depends_on": [
       "Klauzula Hornowska"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Horn clause taxonomy"
   },
   {
     "concept": "Atrybuty o wartościach ciągłych (wybór progu podziału)",
@@ -152,7 +175,8 @@
       "Algorytm ID3",
       "Zysk informacyjny (Information Gain)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Automatyczna klasyfikacja oparta na regułach",
@@ -160,7 +184,9 @@
     "depends_on": [
       "Uczenie nadzorowane (klasyfikacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "non-ML baseline"
   },
   {
     "concept": "Backjumping i zbiór konfliktowy",
@@ -169,7 +195,9 @@
       "Przeszukiwanie chronologiczne (chronological backtracking)",
       "Sprawdzanie w przód (forward checking)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "advanced backtracking"
   },
   {
     "concept": "Backward Chaining (wnioskowanie wstecz)",
@@ -179,7 +207,8 @@
       "Klauzula Hornowska",
       "Sieć wnioskowania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Cel uczenia ze wzmocnieniem",
@@ -187,7 +216,8 @@
     "depends_on": [
       "Uczenie się ze wzajemnego oddziaływania ze środowiskiem"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Charakterystyka uczenia ze wzmocnieniem bez modelu",
@@ -197,7 +227,9 @@
       "Polityka zachłanna z estymacji wartości",
       "Ruchy eksploracyjne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "summary characteristics"
   },
   {
     "concept": "Conflict-directed backjumping",
@@ -205,7 +237,9 @@
     "depends_on": [
       "Backjumping i zbiór konfliktowy"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "advanced backtracking"
   },
   {
     "concept": "CSP jako problem przeszukiwania",
@@ -213,7 +247,8 @@
     "depends_on": [
       "Problem spełniania ograniczeń (CSP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "CSP o strukturze drzewowej",
@@ -222,7 +257,8 @@
       "Eksploatacja struktury problemu",
       "Graf ograniczeń (constraint graph)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dedukcja",
@@ -230,7 +266,8 @@
     "depends_on": [
       "Wnioskowanie"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dedukcja i indukcja",
@@ -238,7 +275,8 @@
     "depends_on": [
       "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Deep Blue — algorytm dual credit",
@@ -247,7 +285,9 @@
       "Deep Blue — dualne przeszukiwanie (software vs hardware)",
       "Obcinanie alfa-beta (Alpha-Beta pruning)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Deep Blue engineering detail"
   },
   {
     "concept": "Deep Blue — architektura systemu",
@@ -255,7 +295,9 @@
     "depends_on": [
       "Historyczny rozwój SI w grach logicznych"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Deep Blue engineering detail"
   },
   {
     "concept": "Deep Blue — dualne przeszukiwanie (software vs hardware)",
@@ -263,7 +305,9 @@
     "depends_on": [
       "Deep Blue — podejmowanie decyzji (Min-Max, rozszerzenia, książka debiutów)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Deep Blue engineering detail"
   },
   {
     "concept": "Deep Blue — funkcja oceny (wzorce, rejestry, wagi)",
@@ -272,7 +316,9 @@
       "Deep Blue — procesor szachowy (generowanie ruchów, ocena, kontrola przeszukiwania)",
       "Funkcje heurystyczne i oceniające"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Deep Blue engineering detail"
   },
   {
     "concept": "Deep Blue — podejmowanie decyzji (Min-Max, rozszerzenia, książka debiutów)",
@@ -281,7 +327,9 @@
       "Deep Blue — architektura systemu",
       "Obcinanie alfa-beta (Alpha-Beta pruning)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Deep Blue engineering detail"
   },
   {
     "concept": "Deep Blue — procesor szachowy (generowanie ruchów, ocena, kontrola przeszukiwania)",
@@ -289,13 +337,16 @@
     "depends_on": [
       "Deep Blue — dualne przeszukiwanie (software vs hardware)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "Deep Blue engineering detail"
   },
   {
     "concept": "Definicja gry",
     "source": "wyk2 p.2",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)",
@@ -303,7 +354,8 @@
     "depends_on": [
       "Uczenie się"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Deklaratywna reprezentacja problemu planowania",
@@ -311,7 +363,8 @@
     "depends_on": [
       "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dekompozycja problemu planowania (divide and conquer, nearly decomposable)",
@@ -319,7 +372,8 @@
     "depends_on": [
       "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dlaczego NB działa mimo naruszenia założeń",
@@ -328,7 +382,9 @@
       "Hipoteza MAP (maksymalizacja a posteriori)",
       "Niedokładność prawdopodobieństw a posteriori w NB"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "intuitive justification"
   },
   {
     "concept": "Dopasowanie symboliczne (matching)",
@@ -336,7 +392,8 @@
     "depends_on": [
       "Wnioskowanie dedukcyjne z reguł (top-down)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dowód przez zaprzeczenie",
@@ -344,7 +401,8 @@
     "depends_on": [
       "Klauzula"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Drzewa decyzyjne – wprowadzenie i zastosowania",
@@ -353,7 +411,8 @@
       "Indukcja",
       "Uczenie nadzorowane (klasyfikacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Drzewo gry",
@@ -362,7 +421,8 @@
       "Definicja gry",
       "Zadania graczy w grach"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Drzewo jako skierowany graf acykliczny",
@@ -370,13 +430,16 @@
     "depends_on": [
       "Perspektywa formalna: graf skierowany, ścieżki i cykle"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)",
     "source": "wyk1 p.13, p.20",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "high-level framing"
   },
   {
     "concept": "Dwukierunkowe przeszukiwanie wszerz (Bi-BFS)",
@@ -384,7 +447,9 @@
     "depends_on": [
       "Przeszukiwanie wszerz (Breadth-First Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "search variant"
   },
   {
     "concept": "Dwukierunkowe RNN",
@@ -392,7 +457,9 @@
     "depends_on": [
       "Rekurencyjne sieci neuronowe (RNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "architecture variant"
   },
   {
     "concept": "Dyskontowana suma nagród (return)",
@@ -400,7 +467,8 @@
     "depends_on": [
       "Funkcja wartości stanu"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Dziedziczenie w sieciach semantycznych",
@@ -408,7 +476,8 @@
     "depends_on": [
       "Relacje w sieciach semanticznych (has, has-part, is-a, instance)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Eksploatacja struktury problemu",
@@ -416,7 +485,8 @@
     "depends_on": [
       "Graf ograniczeń (constraint graph)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe",
@@ -424,7 +494,8 @@
     "depends_on": [
       "Partial Order Planning (POP) — planowanie częściowego porządku"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Entropia jako miara niejednorodności zbioru przykładów",
@@ -432,7 +503,8 @@
     "depends_on": [
       "Algorytm ID3"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Epoki, batch i minibatch (SGD)",
@@ -440,7 +512,9 @@
     "depends_on": [
       "Spadek gradientu (gradient descent)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "training loop mechanics"
   },
   {
     "concept": "Estymacja funkcji wartości",
@@ -449,7 +523,8 @@
       "Dyskontowana suma nagród (return)",
       "Funkcja wartości stanu"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Estymacja maksymalnej wiarygodności (MLE)",
@@ -458,7 +533,8 @@
       "Hipoteza MAP (maksymalizacja a posteriori)",
       "Reguła Bayesa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Estymacja parametrów modelu Bernoulli vs wielomianowego",
@@ -467,7 +543,9 @@
       "Model wielomianowy NB",
       "Model wielowartościowy dwumianowy NB"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "parameter counting detail"
   },
   {
     "concept": "Formalizacja problemu jako przestrzeń stanów",
@@ -476,7 +554,8 @@
       "Drzewo gry",
       "Komponenty problemu rozwiązywania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Formalizm interakcji agent–środowisko",
@@ -484,7 +563,8 @@
     "depends_on": [
       "Składniki agenta RL (polityka, funkcja wartości, model)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Formalna definicja gry (von Neumann i Morgenstern)",
@@ -493,7 +573,8 @@
       "Definicja gry",
       "Strategia gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Formalna definicja sieci semantycznej G=(V,S,u)",
@@ -501,7 +582,9 @@
     "depends_on": [
       "Sieci semantyczne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "formal notation detail"
   },
   {
     "concept": "Format danych ARFF",
@@ -509,7 +592,9 @@
     "depends_on": [
       "System WEKA"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "WEKA file format"
   },
   {
     "concept": "Formuła atomowa (atom)",
@@ -517,7 +602,8 @@
     "depends_on": [
       "Term"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Formuła dobrze zbudowana (WFF)",
@@ -526,7 +612,8 @@
       "Formuła atomowa (atom)",
       "Predykat"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Forward Chaining (wnioskowanie w przód)",
@@ -536,7 +623,8 @@
       "Klauzula Hornowska",
       "Sieć wnioskowania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Framework scikit-learn",
@@ -544,19 +632,25 @@
     "depends_on": [
       "Frameworki uczenia maszynowego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "tooling"
   },
   {
     "concept": "Frameworki i biblioteki deep learning",
     "source": "lec9 p.75",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "tooling (PyTorch/TF/HF)"
   },
   {
     "concept": "Frameworki uczenia maszynowego",
     "source": "lec7 p.24",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "tooling overview"
   },
   {
     "concept": "Funkcja aktywacji ReLU",
@@ -564,7 +658,8 @@
     "depends_on": [
       "Funkcje aktywacji"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Funkcja celu w Constraint Programming",
@@ -573,7 +668,8 @@
       "Ograniczenia absolutne i preferowane",
       "Wartościowanie spójne i kompletne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Funkcja nagrody",
@@ -581,7 +677,8 @@
     "depends_on": [
       "Składniki agenta RL (polityka, funkcja wartości, model)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Funkcja straty",
@@ -589,7 +686,8 @@
     "depends_on": [
       "Proces trenowania MLP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Funkcja wartości stanu",
@@ -598,7 +696,8 @@
       "Formalizm interakcji agent–środowisko",
       "Funkcja nagrody"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Funkcje aktywacji",
@@ -606,7 +705,8 @@
     "depends_on": [
       "Model sztucznego neuronu (suma ważona, bias, aktywacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Funkcje heurystyczne i oceniające",
@@ -616,7 +716,8 @@
       "Problem przeszukiwania drzewa gry",
       "Strategie przeszukiwania (niepoinformowane i poinformowane)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Globalne więzy (alldiff, atmost)",
@@ -625,7 +726,8 @@
       "Ograniczenia (więzy) w CSP",
       "Propagacja ograniczeń"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "GPT (Generative Pre-Trained Transformer)",
@@ -634,7 +736,9 @@
       "Mechanizm self-attention",
       "Transformatory i multi-head attention"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific modern model"
   },
   {
     "concept": "Graf obliczeniowy",
@@ -642,7 +746,9 @@
     "depends_on": [
       "Propagacja w przód w MLP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "autodiff implementation view"
   },
   {
     "concept": "Graf ograniczeń (constraint graph)",
@@ -651,7 +757,8 @@
       "Ograniczenia (więzy) w CSP",
       "Problem spełniania ograniczeń (CSP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Grupowanie k-średnich (k-Means)",
@@ -659,7 +766,8 @@
     "depends_on": [
       "Zadania analizy skupień"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Gry kooperacyjne i niekooperacyjne",
@@ -667,7 +775,9 @@
     "depends_on": [
       "Definicja gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "game taxonomy"
   },
   {
     "concept": "Gry logiczne jako obszar zastosowań SI",
@@ -676,7 +786,9 @@
       "Klasyfikacja gier według liczby graczy",
       "Klasyfikacja gier według losowości"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "motivation slide"
   },
   {
     "concept": "Gry o sumie zerowej i niezerowej",
@@ -684,7 +796,9 @@
     "depends_on": [
       "Definicja gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "game taxonomy"
   },
   {
     "concept": "Głębokie RNN",
@@ -692,7 +806,9 @@
     "depends_on": [
       "Rekurencyjne sieci neuronowe (RNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "architecture variant"
   },
   {
     "concept": "Heurystyczna selekcja cech (tf-idf, częstość termów)",
@@ -700,7 +816,9 @@
     "depends_on": [
       "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "feature engineering heuristic"
   },
   {
     "concept": "Heurystyka najbardziej ograniczającej zmiennej (Degree Heuristic)",
@@ -709,7 +827,8 @@
       "Algorytmy heurystyczne dla CSP",
       "Graf ograniczeń (constraint graph)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Heurystyka najbardziej ograniczonej zmiennej (MCV/MRV)",
@@ -718,7 +837,8 @@
       "Algorytmy heurystyczne dla CSP",
       "Sprawdzanie w przód (forward checking)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Heurystyka najmniej ograniczającej wartości (LCV)",
@@ -726,7 +846,8 @@
     "depends_on": [
       "Algorytmy heurystyczne dla CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Heurystyki akceptowalne a optymalność przeszukiwania",
@@ -735,7 +856,8 @@
       "Funkcje heurystyczne i oceniające",
       "Przeszukiwanie A* (f = g + h)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
@@ -743,7 +865,8 @@
     "depends_on": [
       "Przeszukiwanie progresyjne i regresyjne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Hierarchiczne grupowanie aglomeracyjne",
@@ -752,7 +875,8 @@
       "Miary łączenia między skupieniami",
       "Schematy grupowania hierarchicznego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Hipoteza indukcyjnego uczenia (uogólnianie poza zbiór uczący)",
@@ -761,7 +885,8 @@
       "Obciążenie indukcyjne",
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Hipoteza MAP (maksymalizacja a posteriori)",
@@ -770,7 +895,8 @@
       "Metody bayesowskie w klasyfikacji",
       "Reguła Bayesa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Historyczny rozwój SI w grach logicznych",
@@ -778,7 +904,9 @@
     "depends_on": [
       "Gry logiczne jako obszar zastosowań SI"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "historical anecdotes"
   },
   {
     "concept": "Implikacja logiczna",
@@ -786,7 +914,8 @@
     "depends_on": [
       "Wnioskowanie"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Indukcja",
@@ -795,7 +924,8 @@
       "Dedukcja",
       "Wnioskowanie"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Inteligentny agent rozwiązujący problemy",
@@ -803,7 +933,8 @@
     "depends_on": [
       "Komponenty problemu rozwiązywania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Iteracyjne przeszukiwanie w głąb (Iterative Deepening DFS)",
@@ -811,7 +942,8 @@
     "depends_on": [
       "Przeszukiwanie w głąb (Depth-First Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Jakość heurystyki (efektywny współczynnik rozgałęzienia b*)",
@@ -820,7 +952,9 @@
       "Funkcje heurystyczne i oceniające",
       "Współczynnik rozgałęzienia (do przodu i wstecz)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "heuristic analysis detail"
   },
   {
     "concept": "Język ograniczeń",
@@ -829,7 +963,8 @@
       "Klasy CSP (skończone vs nieskończone dziedziny)",
       "Ograniczenia (więzy) w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
@@ -837,7 +972,8 @@
     "depends_on": [
       "Deklaratywna reprezentacja problemu planowania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "k-spójność",
@@ -845,7 +981,9 @@
     "depends_on": [
       "Spójność łukowa (arc consistency)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "higher-order consistency theory"
   },
   {
     "concept": "Klasy CSP (skończone vs nieskończone dziedziny)",
@@ -853,7 +991,8 @@
     "depends_on": [
       "Zmienne i dziedziny w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Klasyfikacja gier według liczby graczy",
@@ -861,7 +1000,9 @@
     "depends_on": [
       "Definicja gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "game taxonomy"
   },
   {
     "concept": "Klasyfikacja gier według losowości",
@@ -869,7 +1010,9 @@
     "depends_on": [
       "Definicja gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "game taxonomy"
   },
   {
     "concept": "Klasyfikacja manualna dokumentów",
@@ -877,7 +1020,9 @@
     "depends_on": [
       "Uczenie nadzorowane (klasyfikacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "non-ML baseline"
   },
   {
     "concept": "Klauzula",
@@ -885,7 +1030,8 @@
     "depends_on": [
       "Formuła atomowa (atom)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Klauzula Hornowska",
@@ -893,7 +1039,8 @@
     "depends_on": [
       "Klauzula"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Kluczowe elementy uczenia drzew (dobór atrybutu, zatrzymanie, obcinanie)",
@@ -901,7 +1048,8 @@
     "depends_on": [
       "Schemat algorytmu uczenia drzewa decyzyjnego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Klątwa wymiarowości",
@@ -910,13 +1058,15 @@
       "Reguła k najbliższych sąsiadów (k-NN)",
       "Reprezentacja wektorowa atrybut–wartość"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Komponenty problemu rozwiązywania",
     "source": "wyk1 p.21",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Konstrukcja funkcji oceniającej algorytmem genetycznym (Othello)",
@@ -925,7 +1075,9 @@
       "Funkcje heurystyczne i oceniające",
       "Zastosowania algorytmów ewolucyjnych w grach"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "case study / GA demo"
   },
   {
     "concept": "Konwolucyjne sieci neuronowe (CNN)",
@@ -934,7 +1086,8 @@
       "Funkcja aktywacji ReLU",
       "Splot (konwolucja 1D i 2D)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Koszt ścieżki i optymalne rozwiązanie",
@@ -942,7 +1095,8 @@
     "depends_on": [
       "Perspektywa formalna: graf skierowany, ścieżki i cykle"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Krzywa uczenia (potrzeba więcej danych)",
@@ -950,7 +1104,9 @@
     "depends_on": [
       "Ocena klasyfikacji (dokładność, niezależność zbiorów)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "practical diagnostics"
   },
   {
     "concept": "Kółko i krzyżyk jako przykład RL",
@@ -959,7 +1115,9 @@
       "Cel uczenia ze wzmocnieniem",
       "Formalizm interakcji agent–środowisko"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "RL toy demo"
   },
   {
     "concept": "Linearyzacja planu częściowego",
@@ -967,7 +1125,9 @@
     "depends_on": [
       "Partial Order Planning (POP) — planowanie częściowego porządku"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "POP conversion step"
   },
   {
     "concept": "Lokalne przeszukiwanie (Local Search)",
@@ -977,7 +1137,8 @@
       "Problem spełniania ograniczeń (CSP)",
       "Składniki przestrzeni stanów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "MAC (Maintaining Arc Consistency)",
@@ -986,7 +1147,8 @@
       "Algorytm AC-3",
       "Przeszukiwanie z nawrotami (backtracking)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Mapa gałęzi kursu (dedukcyjna, indukcyjna, połączona)",
@@ -996,7 +1158,9 @@
       "Metody wnioskowania dedukcyjnego",
       "Podejście połączone: neurosymboliczne i generatywna SI"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "course roadmap slide"
   },
   {
     "concept": "Mapy cech i pooling",
@@ -1004,13 +1168,16 @@
     "depends_on": [
       "Konwolucyjne sieci neuronowe (CNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Marzenia i geneza sztucznej inteligencji",
     "source": "wyk1 p.9-11",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "historical introduction"
   },
   {
     "concept": "Mechanizm self-attention",
@@ -1018,7 +1185,8 @@
     "depends_on": [
       "Mechanizm uwagi (attention)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Mechanizm uwagi (attention)",
@@ -1026,7 +1194,8 @@
     "depends_on": [
       "Sieć encoder-decoder"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Metody bayesowskie w klasyfikacji",
@@ -1034,7 +1203,8 @@
     "depends_on": [
       "Reguła Bayesa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Metody uczenia indukcyjnego",
@@ -1042,7 +1212,9 @@
     "depends_on": [
       "Dedukcja i indukcja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "high-level list, overlaps specific methods"
   },
   {
     "concept": "Metody wnioskowania dedukcyjnego",
@@ -1050,7 +1222,9 @@
     "depends_on": [
       "Dedukcja i indukcja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "high-level list, overlaps specific methods"
   },
   {
     "concept": "Metryki odległości i ich właściwości",
@@ -1058,7 +1232,8 @@
     "depends_on": [
       "Pomiar podobieństwa i odległości"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Miary łączenia między skupieniami",
@@ -1067,7 +1242,8 @@
       "Pomiar podobieństwa i odległości",
       "Schematy grupowania hierarchicznego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Model sztucznego neuronu (suma ważona, bias, aktywacja)",
@@ -1075,7 +1251,8 @@
     "depends_on": [
       "Neurony biologiczne vs sztuczne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Model unigramowy",
@@ -1083,7 +1260,8 @@
     "depends_on": [
       "Stochastyczne modele językowe"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Model wielomianowy NB",
@@ -1092,7 +1270,8 @@
       "Model worka słów (bag of words)",
       "NB wielomianowy przez model językowy warunkowany klasą"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Model wielowartościowy dwumianowy NB",
@@ -1101,7 +1280,8 @@
       "Naiwny klasyfikator bayesowski (NB)",
       "Wielowymiarowy model dwumianowy (Bernoulli)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Model worka słów (bag of words)",
@@ -1110,7 +1290,8 @@
       "NB wielomianowy przez model językowy warunkowany klasą",
       "Założenie warunkowej niezależności (naiwność Bayesa)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Model środowiska i planowanie w RL",
@@ -1119,7 +1300,9 @@
       "Polityka (policy)",
       "Składniki agenta RL (polityka, funkcja wartości, model)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "model-based RL aside"
   },
   {
     "concept": "Modele generatywne",
@@ -1127,7 +1310,8 @@
     "depends_on": [
       "Metody bayesowskie w klasyfikacji"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Modele n-gramowe (bigramy i wyższe)",
@@ -1135,7 +1319,8 @@
     "depends_on": [
       "Model unigramowy"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Modus Ponens",
@@ -1143,7 +1328,8 @@
     "depends_on": [
       "Implikacja logiczna"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Moduł Experimenter w WEKA",
@@ -1151,7 +1337,9 @@
     "depends_on": [
       "System WEKA"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "WEKA UI module"
   },
   {
     "concept": "Moduł Explorer w WEKA",
@@ -1160,7 +1348,9 @@
       "Format danych ARFF",
       "System WEKA"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "WEKA UI module"
   },
   {
     "concept": "Moduł KnowledgeFlow w WEKA",
@@ -1168,7 +1358,9 @@
     "depends_on": [
       "System WEKA"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "WEKA UI module"
   },
   {
     "concept": "Możliwe zagrożenia przy zmiennych wolnych w POP",
@@ -1176,7 +1368,9 @@
     "depends_on": [
       "POP z obsługą zmiennych (wiązanie, nawrót, unifikacja preconditions/efektów)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "POP edge case"
   },
   {
     "concept": "Możliwości i ograniczenia algorytmu ID3",
@@ -1186,7 +1380,8 @@
       "Algorytm ID3",
       "Obciążenie indukcyjne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Nadmierne dopasowanie (overfitting)",
@@ -1196,7 +1391,8 @@
       "Ocena działania modelu uczenia maszynowego",
       "Proces trenowania MLP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Naiwny klasyfikator bayesowski (NB)",
@@ -1205,7 +1401,8 @@
       "Hipoteza MAP (maksymalizacja a posteriori)",
       "Reguła Bayesa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Najbardziej ogólny unifikator (MGU)",
@@ -1213,7 +1410,8 @@
     "depends_on": [
       "Unifikacja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Naruszenie założenia warunkowej niezależności NB",
@@ -1221,7 +1419,9 @@
     "depends_on": [
       "Założenie warunkowej niezależności (naiwność Bayesa)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "assumption caveat (parent concept kept)"
   },
   {
     "concept": "NB wielomianowy przez model językowy warunkowany klasą",
@@ -1230,13 +1430,16 @@
       "Model unigramowy",
       "Naiwny klasyfikator bayesowski (NB)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Neurony biologiczne vs sztuczne",
     "source": "lec9 p.2-4",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "motivational biology comparison"
   },
   {
     "concept": "Niedokładność prawdopodobieństw a posteriori w NB",
@@ -1245,7 +1448,9 @@
       "Naiwny klasyfikator bayesowski (NB)",
       "Naruszenie założenia warunkowej niezależności NB"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "NB limitation detail"
   },
   {
     "concept": "Niedomiar zmiennoprzecinkowy i logarytmy prawdopodobieństw",
@@ -1253,7 +1458,9 @@
     "depends_on": [
       "Algorytm klasyfikacji NB"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "implementation trick"
   },
   {
     "concept": "Obcinanie alfa-beta (Alpha-Beta pruning)",
@@ -1262,7 +1469,8 @@
       "Algorytm Minimax",
       "Węzły MAX i MIN w drzewie Minimax"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Obciążenie indukcyjne",
@@ -1270,7 +1478,8 @@
     "depends_on": [
       "Indukcja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Obsługa brakujących wartości atrybutów w C4.5",
@@ -1279,7 +1488,9 @@
       "Algorytm C4.5 – rozszerzenia względem ID3",
       "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "C4.5 engineering extension"
   },
   {
     "concept": "Ocena jakości skupień",
@@ -1288,7 +1499,9 @@
       "Grupowanie k-średnich (k-Means)",
       "Zadania analizy skupień"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "clustering evaluation (less common)"
   },
   {
     "concept": "Ocena klasyfikacji (dokładność, niezależność zbiorów)",
@@ -1297,7 +1510,9 @@
       "Algorytm klasyfikacji NB",
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "evaluation metrics slide"
   },
   {
     "concept": "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
@@ -1306,7 +1521,8 @@
       "Strategie przeszukiwania (niepoinformowane i poinformowane)",
       "Współczynnik rozgałęzienia (do przodu i wstecz)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Odległość Hamminga dla atrybutów binarnych",
@@ -1314,7 +1530,8 @@
     "depends_on": [
       "Pomiar podobieństwa i odległości"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ograniczenia (więzy) w CSP",
@@ -1323,7 +1540,8 @@
       "Problem spełniania ograniczeń (CSP)",
       "Zmienne i dziedziny w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ograniczenia absolutne i preferowane",
@@ -1331,7 +1549,8 @@
     "depends_on": [
       "Ograniczenia (więzy) w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ograniczenia binarne",
@@ -1340,13 +1559,15 @@
       "Graf ograniczeń (constraint graph)",
       "Ograniczenia (więzy) w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu",
     "source": "wyk4 p.2",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ograniczenia STRIPS vs rozszerzenia ADL",
@@ -1354,7 +1575,8 @@
     "depends_on": [
       "Język reprezentacji STRIPS (stan, cel, schemat akcji)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ogólny algorytm przeszukiwania (General-Search)",
@@ -1362,7 +1584,8 @@
     "depends_on": [
       "Składniki przestrzeni stanów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Operacyjna semantyka akcji STRIPS (precondition, add/delete list, aplikowalność)",
@@ -1371,7 +1594,8 @@
       "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
       "Unifikacja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Optymalizacja treningu (learning rate, momentum, Adam)",
@@ -1380,7 +1604,9 @@
       "Propagacja wsteczna (backpropagation)",
       "Spadek gradientu (gradient descent)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "optimizer catalog"
   },
   {
     "concept": "Optymalizacje i rozszerzenia k-Means",
@@ -1389,7 +1615,9 @@
       "Grupowanie k-średnich (k-Means)",
       "Ocena jakości skupień"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "algorithm variants"
   },
   {
     "concept": "Optymalność algorytmu A*",
@@ -1398,13 +1626,15 @@
       "Heurystyki akceptowalne a optymalność przeszukiwania",
       "Przeszukiwanie A* (f = g + h)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Osadzenia słów (word embeddings)",
     "source": "lec9 p.32",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Otwarte warunki wstępne i konflikty w planie częściowym",
@@ -1412,7 +1642,8 @@
     "depends_on": [
       "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Paradygmat least commitment (najmniejszych zobowiązań)",
@@ -1420,7 +1651,8 @@
     "depends_on": [
       "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Paradygmaty, typy danych i zadania uczenia maszynowego",
@@ -1428,7 +1660,8 @@
     "depends_on": [
       "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Partial Order Planning (POP) — planowanie częściowego porządku",
@@ -1437,7 +1670,8 @@
       "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
       "Paradygmat least commitment (najmniejszych zobowiązań)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "PDDL (Planning Domain Definition Language)",
@@ -1446,13 +1680,15 @@
       "Deklaratywna reprezentacja problemu planowania",
       "Język reprezentacji STRIPS (stan, cel, schemat akcji)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Perspektywa formalna: graf skierowany, ścieżki i cykle",
     "source": "wyk1 p.26",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Pipeline'y w scikit-learn",
@@ -1460,7 +1696,9 @@
     "depends_on": [
       "Framework scikit-learn"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "tooling API"
   },
   {
     "concept": "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)",
@@ -1468,7 +1706,8 @@
     "depends_on": [
       "Operacyjna semantyka akcji STRIPS (precondition, add/delete list, aplikowalność)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki",
@@ -1477,7 +1716,8 @@
       "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu",
       "Planowanie satisficing vs planowanie optymalne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Planowanie satisficing vs planowanie optymalne",
@@ -1485,7 +1725,8 @@
     "depends_on": [
       "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Pliki dziedzinowe i problemowe PDDL",
@@ -1493,7 +1734,9 @@
     "depends_on": [
       "PDDL (Planning Domain Definition Language)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "file layout detail"
   },
   {
     "concept": "Podejście połączone: neurosymboliczne i generatywna SI",
@@ -1504,13 +1747,16 @@
       "Rezolucja",
       "Wnioskowanie"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "frontier overview, not classic exam topic"
   },
   {
     "concept": "Podobieństwo jako podstawa klasyfikacji",
     "source": "lec7 p.2",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Podział metod rozwiązywania CSP",
@@ -1520,7 +1766,8 @@
       "Propagacja ograniczeń",
       "Przeszukiwanie niepoinformowane (ślepe)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Polityka (policy)",
@@ -1528,7 +1775,8 @@
     "depends_on": [
       "Składniki agenta RL (polityka, funkcja wartości, model)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Polityka zachłanna z estymacji wartości",
@@ -1537,7 +1785,8 @@
       "Tablicowa aproksymacja funkcji wartości",
       "Wybór akcji ε-greedy"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Pomiar podobieństwa i odległości",
@@ -1545,7 +1794,8 @@
     "depends_on": [
       "Reprezentacja wektorowa atrybut–wartość"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "POP z obsługą zmiennych (wiązanie, nawrót, unifikacja preconditions/efektów)",
@@ -1555,7 +1805,8 @@
       "Schemat algorytmu POP bez zmiennych",
       "Unifikacja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Porównanie chi-kwadrat i informacji wzajemnej",
@@ -1564,7 +1815,9 @@
       "Selekcja cech — informacja wzajemna (MI)",
       "Selekcja cech — test chi-kwadrat"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "feature selection comparison"
   },
   {
     "concept": "Porównanie modelu wielomianowego i dwumianowego NB",
@@ -1572,7 +1825,9 @@
     "depends_on": [
       "Estymacja parametrów modelu Bernoulli vs wielomianowego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "model comparison detail"
   },
   {
     "concept": "Predykat",
@@ -1581,7 +1836,8 @@
       "Formuła atomowa (atom)",
       "Term"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problem horyzontu (horizon problem)",
@@ -1590,7 +1846,8 @@
       "Algorytm Minimax",
       "Funkcje heurystyczne i oceniające"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problem ośmiu hetmanów jako CSP",
@@ -1599,7 +1856,9 @@
       "CSP jako problem przeszukiwania",
       "Problem spełniania ograniczeń (CSP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "classic example instance"
   },
   {
     "concept": "Problem przeszukiwania drzewa gry",
@@ -1607,13 +1866,15 @@
     "depends_on": [
       "Drzewo gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problem spełniania ograniczeń (CSP)",
     "source": "wyk3 p.2-3",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problem zerowych prawdopodobieństw w NB",
@@ -1621,7 +1882,8 @@
     "depends_on": [
       "Uczenie NB przez estymację MLE"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problemy i inicjalizacja k-Means",
@@ -1630,7 +1892,9 @@
       "Grupowanie k-średnich (k-Means)",
       "Problemy k-NN: nieistotne atrybuty i normalizacja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "practical k-Means issues"
   },
   {
     "concept": "Problemy i modyfikacje algorytmu ID3",
@@ -1639,7 +1903,8 @@
       "Możliwości i ograniczenia algorytmu ID3",
       "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problemy k-NN: nieistotne atrybuty i normalizacja",
@@ -1648,7 +1913,8 @@
       "Pomiar podobieństwa i odległości",
       "Reguła k najbliższych sąsiadów (k-NN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Problemy przeszukiwania niepoinformowanego (cykle i powroty)",
@@ -1657,7 +1923,8 @@
       "Przeszukiwanie w głąb (Depth-First Search)",
       "Przeszukiwanie wszerz (Breadth-First Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Procedura REVISE",
@@ -1665,7 +1932,9 @@
     "depends_on": [
       "Algorytm AC-3"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "AC-3 subprocedure"
   },
   {
     "concept": "Proces trenowania MLP",
@@ -1673,7 +1942,8 @@
     "depends_on": [
       "Propagacja w przód w MLP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Projektowanie heurystyk (relaksacja, kombinacja, uczenie)",
@@ -1682,7 +1952,9 @@
       "Funkcje heurystyczne i oceniające",
       "Heurystyki akceptowalne a optymalność przeszukiwania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "heuristic design methods overview"
   },
   {
     "concept": "Propagacja dziedziny vs propagacja zakresu",
@@ -1691,7 +1963,9 @@
       "Propagacja ograniczeń",
       "Zmienne i dziedziny w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "CP implementation distinction"
   },
   {
     "concept": "Propagacja ograniczeń",
@@ -1700,7 +1974,8 @@
       "Ograniczenia (więzy) w CSP",
       "Sprawdzanie w przód (forward checking)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Propagacja w przód w MLP",
@@ -1708,7 +1983,8 @@
     "depends_on": [
       "Architektura wielowarstwowego perceptrona (MLP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Propagacja wsteczna (backpropagation)",
@@ -1717,7 +1993,8 @@
       "Reguła łańcuchowa",
       "Spadek gradientu (gradient descent)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie A* (f = g + h)",
@@ -1727,7 +2004,8 @@
       "Przeszukiwanie Best-First (zachłanne, Greedy Search)",
       "Przeszukiwanie najniższego kosztu (Uniform-Cost Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie Best-First (zachłanne, Greedy Search)",
@@ -1736,7 +2014,8 @@
       "Funkcje heurystyczne i oceniające",
       "Ogólny algorytm przeszukiwania (General-Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie chronologiczne (chronological backtracking)",
@@ -1744,7 +2023,9 @@
     "depends_on": [
       "Przeszukiwanie z nawrotami (backtracking)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "backtracking variant"
   },
   {
     "concept": "Przeszukiwanie heurystyczne ograniczone pamięciowo (IDA*, SMA*)",
@@ -1754,7 +2035,9 @@
       "Optymalność algorytmu A*",
       "Przeszukiwanie A* (f = g + h)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "memory-limited A* variants"
   },
   {
     "concept": "Przeszukiwanie najniższego kosztu (Uniform-Cost Search)",
@@ -1763,7 +2046,8 @@
       "Koszt ścieżki i optymalne rozwiązanie",
       "Ogólny algorytm przeszukiwania (General-Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie niepoinformowane (ślepe)",
@@ -1774,7 +2058,8 @@
       "Problem przeszukiwania drzewa gry",
       "Problem spełniania ograniczeń (CSP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie progresyjne i regresyjne",
@@ -1782,7 +2067,8 @@
     "depends_on": [
       "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie symboliczne (BDD, zbiory stanów)",
@@ -1790,7 +2076,9 @@
     "depends_on": [
       "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "advanced planning technique"
   },
   {
     "concept": "Przeszukiwanie w głąb (Depth-First Search)",
@@ -1799,7 +2087,8 @@
       "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
       "Ogólny algorytm przeszukiwania (General-Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie wszerz (Breadth-First Search)",
@@ -1808,7 +2097,8 @@
       "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
       "Ogólny algorytm przeszukiwania (General-Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przeszukiwanie z nawrotami (backtracking)",
@@ -1816,7 +2106,8 @@
     "depends_on": [
       "Przeszukiwanie niepoinformowane (ślepe)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przycinanie drzew decyzyjnych",
@@ -1826,7 +2117,8 @@
       "Kluczowe elementy uczenia drzew (dobór atrybutu, zatrzymanie, obcinanie)",
       "Nadmierne dopasowanie (overfitting)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Przykład ID3: klasyfikacja Play Tennis",
@@ -1835,7 +2127,9 @@
       "Algorytm ID3",
       "Zysk informacyjny (Information Gain)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "canonical toy example"
   },
   {
     "concept": "Przykład klasyfikacji relewantności (P(tk|R), P(tk|NR))",
@@ -1844,7 +2138,9 @@
       "Indukcja",
       "Uczenie nadzorowane (klasyfikacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "numeric illustration"
   },
   {
     "concept": "Przykład klasyfikacji tekstu MLP",
@@ -1853,7 +2149,9 @@
       "Propagacja wsteczna (backpropagation)",
       "Warstwa wyjściowa Softmax"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "demo example"
   },
   {
     "concept": "Przykład kolorowania mapy Australii",
@@ -1863,7 +2161,9 @@
       "Problem spełniania ograniczeń (CSP)",
       "Zmienne i dziedziny w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "CSP toy example"
   },
   {
     "concept": "Przykład PDDL: robot przenoszący piłeczki między pokojami",
@@ -1871,7 +2171,9 @@
     "depends_on": [
       "Pliki dziedzinowe i problemowe PDDL"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "PDDL walkthrough"
   },
   {
     "concept": "Przykład POP: agent robiący zakupy",
@@ -1880,7 +2182,9 @@
       "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe",
       "Spójny plan częściowy (brak cykli, brak konfliktów, brak otwartych preconditions)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "POP walkthrough"
   },
   {
     "concept": "Przykłady propagacji dziedzin",
@@ -1888,7 +2192,9 @@
     "depends_on": [
       "Propagacja ograniczeń"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "illustrative trace"
   },
   {
     "concept": "Przykłady systemów dedukcyjnych (MYCIN, Deep Blue, Systran)",
@@ -1896,7 +2202,9 @@
     "depends_on": [
       "Metody wnioskowania dedukcyjnego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "system name-dropping"
   },
   {
     "concept": "Przykłady systemów uczących się (T, P, E)",
@@ -1904,7 +2212,9 @@
     "depends_on": [
       "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "illustrative instances of E,P,T"
   },
   {
     "concept": "Pułapki selekcji cech (wyciek danych testowych)",
@@ -1913,7 +2223,9 @@
       "Selekcja cech — cele (wysoka wymiarowość, overfitting)",
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "ML engineering pitfall"
   },
   {
     "concept": "Rachunek sytuacji jako semantyka STRIPS",
@@ -1921,7 +2233,8 @@
     "depends_on": [
       "Język reprezentacji STRIPS (stan, cel, schemat akcji)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Redukcja grafu do postaci drzewa",
@@ -1929,13 +2242,15 @@
     "depends_on": [
       "CSP o strukturze drzewowej"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Reguła Bayesa",
     "source": "wyk8 p.3, p.9",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Reguła k najbliższych sąsiadów (k-NN)",
@@ -1944,7 +2259,8 @@
       "Pomiar podobieństwa i odległości",
       "Rozumowanie oparte na przypadkach (uczenie instancyjne)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Reguła łańcuchowa",
@@ -1952,7 +2268,8 @@
     "depends_on": [
       "Graf obliczeniowy"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Rekurencyjne sieci neuronowe (RNN)",
@@ -1960,7 +2277,8 @@
     "depends_on": [
       "Architektura wielowarstwowego perceptrona (MLP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Relacje binarne i wyższych rzędów",
@@ -1968,7 +2286,8 @@
     "depends_on": [
       "Reprezentacja wiedzy trójkami O-A-V"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Relacje w sieciach semanticznych (has, has-part, is-a, instance)",
@@ -1976,7 +2295,8 @@
     "depends_on": [
       "Sieci semantyczne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Relaksacja efektów negatywnych (delete relaxation)",
@@ -1985,7 +2305,8 @@
       "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
       "Operacyjna semantyka akcji STRIPS (precondition, add/delete list, aplikowalność)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Reprezentacja faktów jako predykatów",
@@ -1993,7 +2314,8 @@
     "depends_on": [
       "Predykat"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Reprezentacja wektorowa atrybut–wartość",
@@ -2001,13 +2323,15 @@
     "depends_on": [
       "Podobieństwo jako podstawa klasyfikacji"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Reprezentacja wiedzy trójkami O-A-V",
     "source": "wyk5 p.31",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Rezolucja",
@@ -2017,7 +2341,8 @@
       "Implikacja logiczna",
       "Klauzula"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "RNN do klasyfikacji sekwencji",
@@ -2025,7 +2350,9 @@
     "depends_on": [
       "Rekurencyjne sieci neuronowe (RNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "application detail"
   },
   {
     "concept": "RNN jako model językowy",
@@ -2034,7 +2361,8 @@
       "Osadzenia słów (word embeddings)",
       "Rekurencyjne sieci neuronowe (RNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Rozszerzenia PDDL (typy, efekty warunkowe, forall, koszty akcji)",
@@ -2043,7 +2371,8 @@
       "Ograniczenia STRIPS vs rozszerzenia ADL",
       "PDDL (Planning Domain Definition Language)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Rozszerzone pojęcie osiągania warunku pre w POP ze zmiennymi",
@@ -2052,7 +2381,9 @@
       "Możliwe zagrożenia przy zmiennych wolnych w POP",
       "POP z obsługą zmiennych (wiązanie, nawrót, unifikacja preconditions/efektów)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "POP technical extension"
   },
   {
     "concept": "Rozumowanie oparte na przypadkach (uczenie instancyjne)",
@@ -2060,7 +2391,8 @@
     "depends_on": [
       "Podobieństwo jako podstawa klasyfikacji"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Rozwiązania problemów gradientów",
@@ -2069,7 +2401,9 @@
       "Funkcje aktywacji",
       "Zanikające i eksplodujące gradienty"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "engineering fixes (clip, batch norm)"
   },
   {
     "concept": "Ruchy eksploracyjne",
@@ -2078,7 +2412,9 @@
       "Kółko i krzyżyk jako przykład RL",
       "Polityka (policy)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "tic-tac-toe demo detail"
   },
   {
     "concept": "SAT Planning (kodowanie planu jako problemu CNF)",
@@ -2086,7 +2422,9 @@
     "depends_on": [
       "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "advanced planning technique"
   },
   {
     "concept": "Schemat algorytmu POP bez zmiennych",
@@ -2095,7 +2433,8 @@
       "Spójny plan częściowy (brak cykli, brak konfliktów, brak otwartych preconditions)",
       "Zagrożenia (threats) i ochrona powiązań przyczynowych (demotion, promotion)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Schemat algorytmu uczenia drzewa decyzyjnego",
@@ -2104,7 +2443,8 @@
       "Drzewa decyzyjne – wprowadzenie i zastosowania",
       "Uczenie nadzorowane (klasyfikacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Schematy grupowania hierarchicznego",
@@ -2112,7 +2452,8 @@
     "depends_on": [
       "Zadania analizy skupień"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Selekcja cech dla NB (różnice Bernoulli vs wielomianowy)",
@@ -2122,7 +2463,9 @@
       "Model wielowartościowy dwumianowy NB",
       "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "feature selection nuance"
   },
   {
     "concept": "Selekcja cech — cele (wysoka wymiarowość, overfitting)",
@@ -2130,7 +2473,8 @@
     "depends_on": [
       "Uczenie nadzorowane (klasyfikacja)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Selekcja cech — informacja wzajemna (MI)",
@@ -2138,7 +2482,8 @@
     "depends_on": [
       "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Selekcja cech — test chi-kwadrat",
@@ -2146,7 +2491,8 @@
     "depends_on": [
       "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Sieci LSTM",
@@ -2155,7 +2501,8 @@
       "Rekurencyjne sieci neuronowe (RNN)",
       "Zanikające i eksplodujące gradienty"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Sieci semantyczne",
@@ -2163,7 +2510,8 @@
     "depends_on": [
       "Relacje binarne i wyższych rzędów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Sieć encoder-decoder",
@@ -2171,7 +2519,8 @@
     "depends_on": [
       "Rekurencyjne sieci neuronowe (RNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Sieć wnioskowania",
@@ -2180,7 +2529,8 @@
       "Dopasowanie symboliczne (matching)",
       "Wnioskowanie dedukcyjne z reguł (top-down)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Silna k-spójność",
@@ -2188,7 +2538,9 @@
     "depends_on": [
       "k-spójność"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "higher-order consistency theory"
   },
   {
     "concept": "Składniki agenta RL (polityka, funkcja wartości, model)",
@@ -2196,7 +2548,8 @@
     "depends_on": [
       "Uczenie agenta w warunkach niepewności"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Składniki przestrzeni stanów",
@@ -2205,7 +2558,8 @@
       "Formalizacja problemu jako przestrzeń stanów",
       "Perspektywa formalna: graf skierowany, ścieżki i cykle"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Spadek gradientu (gradient descent)",
@@ -2213,7 +2567,8 @@
     "depends_on": [
       "Funkcja straty"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Splot (konwolucja 1D i 2D)",
@@ -2221,7 +2576,8 @@
     "depends_on": [
       "Architektura wielowarstwowego perceptrona (MLP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Sprawdzanie w przód (forward checking)",
@@ -2230,7 +2586,8 @@
       "Przeszukiwanie z nawrotami (backtracking)",
       "Zmienne i dziedziny w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Spójność wyższego rzędu",
@@ -2238,7 +2595,8 @@
     "depends_on": [
       "Spójność łukowa (arc consistency)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Spójność łukowa (arc consistency)",
@@ -2248,7 +2606,8 @@
       "Ograniczenia binarne",
       "Propagacja ograniczeń"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Spójny plan częściowy (brak cykli, brak konfliktów, brak otwartych preconditions)",
@@ -2256,7 +2615,8 @@
     "depends_on": [
       "Otwarte warunki wstępne i konflikty w planie częściowym"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Stabilne i niestabilne propagatory",
@@ -2265,7 +2625,9 @@
       "Propagacja ograniczeń",
       "Przykłady propagacji dziedzin"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "propagation theory detail"
   },
   {
     "concept": "Stabilne pozycje i przeszukiwanie quiescence",
@@ -2274,13 +2636,15 @@
       "Algorytm Minimax",
       "Problem horyzontu (horizon problem)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Stochastyczne modele językowe",
     "source": "wyk8 p.18",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Strategia gry",
@@ -2288,7 +2652,8 @@
     "depends_on": [
       "Definicja gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Strategia wygrywająca i pojęcie posunięcia",
@@ -2297,7 +2662,8 @@
       "Drzewo gry",
       "Strategia gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Strategie dekodowania autoregresywnego",
@@ -2305,7 +2671,9 @@
     "depends_on": [
       "GPT (Generative Pre-Trained Transformer)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "NLP inference detail"
   },
   {
     "concept": "Strategie przeszukiwania (niepoinformowane i poinformowane)",
@@ -2313,7 +2681,8 @@
     "depends_on": [
       "Ogólny algorytm przeszukiwania (General-Search)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Substytucja",
@@ -2322,7 +2691,8 @@
       "Formuła dobrze zbudowana (WFF)",
       "Predykat"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "System planujący Fast Downward Stone Soup (optimal, A*, portfolio)",
@@ -2331,7 +2701,9 @@
       "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
       "Planowanie satisficing vs planowanie optymalne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific planner product"
   },
   {
     "concept": "System planujący FF (satisficing, forward search, enforced hill-climbing)",
@@ -2341,7 +2713,9 @@
       "Planowanie satisficing vs planowanie optymalne",
       "Relaksacja efektów negatywnych (delete relaxation)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific planner product"
   },
   {
     "concept": "System planujący LAMA (Weighted A*, FF + landmark heuristic)",
@@ -2350,7 +2724,9 @@
       "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
       "System planujący FF (satisficing, forward search, enforced hill-climbing)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "specific planner product"
   },
   {
     "concept": "System WEKA",
@@ -2358,7 +2734,9 @@
     "depends_on": [
       "Frameworki uczenia maszynowego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "tooling"
   },
   {
     "concept": "Słabości implikacji",
@@ -2366,7 +2744,8 @@
     "depends_on": [
       "Implikacja logiczna"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Tablica relacji",
@@ -2374,7 +2753,9 @@
     "depends_on": [
       "Relacje binarne i wyższych rzędów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "representation mechanism"
   },
   {
     "concept": "Tablica trójkątna do katalogowania planów częściowych",
@@ -2383,7 +2764,9 @@
       "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
       "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "POP bookkeeping structure"
   },
   {
     "concept": "Tablicowa aproksymacja funkcji wartości",
@@ -2392,7 +2775,8 @@
       "Funkcja wartości stanu",
       "Kółko i krzyżyk jako przykład RL"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Techniki regularyzacji",
@@ -2400,13 +2784,15 @@
     "depends_on": [
       "Nadmierne dopasowanie (overfitting)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Term",
     "source": "wyk5 p.6-7",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Test Turinga",
@@ -2414,7 +2800,9 @@
     "depends_on": [
       "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "famous but rarely deep exam material in this course"
   },
   {
     "concept": "Test występowania (occurs check) w unifikacji",
@@ -2422,7 +2810,8 @@
     "depends_on": [
       "Unifikacja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Testy nierównościowe i obsługa atrybutów numerycznych w C4.5",
@@ -2431,7 +2820,9 @@
       "Algorytm C4.5 – rozszerzenia względem ID3",
       "Atrybuty o wartościach ciągłych (wybór progu podziału)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "C4.5 engineering extension"
   },
   {
     "concept": "Transformatory i multi-head attention",
@@ -2439,7 +2830,8 @@
     "depends_on": [
       "Mechanizm uwagi (attention)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Typy problemów (pojedynczego stanu, wielu stanów, niepewności)",
@@ -2447,7 +2839,8 @@
     "depends_on": [
       "Typy środowisk agenta (dostępność, determinizm, epizodyczność, dynamika, dyskretność)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Typy więzów (unarne, binarne, wyższej krotności)",
@@ -2455,7 +2848,8 @@
     "depends_on": [
       "Ograniczenia (więzy) w CSP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Typy środowisk agenta (dostępność, determinizm, epizodyczność, dynamika, dyskretność)",
@@ -2463,7 +2857,8 @@
     "depends_on": [
       "Inteligentny agent rozwiązujący problemy"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie agenta w warunkach niepewności",
@@ -2471,7 +2866,8 @@
     "depends_on": [
       "Uczenie ze wzmocnieniem a inne paradygmaty ML"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie aproksymacji funkcji (regresja)",
@@ -2479,7 +2875,8 @@
     "depends_on": [
       "Paradygmaty, typy danych i zadania uczenia maszynowego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie bez nadzoru",
@@ -2487,7 +2884,8 @@
     "depends_on": [
       "Paradygmaty, typy danych i zadania uczenia maszynowego"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie nadzorowane (klasyfikacja)",
@@ -2497,7 +2895,8 @@
       "Uczenie pojęć",
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie NB przez estymację MLE",
@@ -2506,7 +2905,8 @@
       "Estymacja maksymalnej wiarygodności (MLE)",
       "Naiwny klasyfikator bayesowski (NB)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie pojęć",
@@ -2514,7 +2914,8 @@
     "depends_on": [
       "Indukcja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie różnic czasowych (TD)",
@@ -2522,13 +2923,15 @@
     "depends_on": [
       "Estymacja funkcji wartości"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie się",
     "source": "wyk6 p.2",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie się więzów (constraint learning)",
@@ -2536,13 +2939,16 @@
     "depends_on": [
       "Conflict-directed backjumping"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "advanced CSP"
   },
   {
     "concept": "Uczenie się ze wzajemnego oddziaływania ze środowiskiem",
     "source": "lec10 p.2",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Uczenie ze wzmocnieniem a inne paradygmaty ML",
@@ -2550,7 +2956,8 @@
     "depends_on": [
       "Cel uczenia ze wzmocnieniem"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Unifikacja",
@@ -2560,7 +2967,8 @@
       "Predykat",
       "Substytucja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Unifikacja struktur danych (drzewa, listy Prolog)",
@@ -2568,7 +2976,8 @@
     "depends_on": [
       "Unifikacja"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Warstwa wyjściowa Softmax",
@@ -2576,7 +2985,8 @@
     "depends_on": [
       "Propagacja w przód w MLP"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wartościowanie spójne i kompletne",
@@ -2585,7 +2995,8 @@
       "Ograniczenia (więzy) w CSP",
       "Problem spełniania ograniczeń (CSP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ważone najbliższe sąsiedztwo",
@@ -2594,7 +3005,8 @@
       "Pomiar podobieństwa i odległości",
       "Reguła k najbliższych sąsiadów (k-NN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wersje i ewolucja PDDL (1.2, 2.1, 2.2, 3, PPDDL, PDDL+)",
@@ -2602,7 +3014,9 @@
     "depends_on": [
       "PDDL (Planning Domain Definition Language)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "standards versioning trivia"
   },
   {
     "concept": "Wielowymiarowy model dwumianowy (Bernoulli)",
@@ -2610,13 +3024,15 @@
     "depends_on": [
       "Założenie warunkowej niezależności (naiwność Bayesa)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wnioskowanie",
     "source": "wyk5 p.2",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wnioskowanie dedukcyjne z reguł (top-down)",
@@ -2627,7 +3043,8 @@
       "Klauzula Hornowska",
       "Modus Ponens"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wnioskowanie o obwodach logicznych (przykład predykatowy)",
@@ -2637,7 +3054,9 @@
       "Formuła dobrze zbudowana (WFF)",
       "Predykat"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "worked example"
   },
   {
     "concept": "Współczynnik rozgałęzienia (do przodu i wstecz)",
@@ -2646,7 +3065,8 @@
       "Drzewo jako skierowany graf acykliczny",
       "Formalizacja problemu jako przestrzeń stanów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wybór akcji ε-greedy",
@@ -2655,7 +3075,8 @@
       "Model środowiska i planowanie w RL",
       "Polityka (policy)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wybór argumentów predykatu",
@@ -2663,7 +3084,9 @@
     "depends_on": [
       "Reprezentacja faktów jako predykatów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "modeling guideline"
   },
   {
     "concept": "Wygładzanie Laplace'a (add-one smoothing)",
@@ -2671,7 +3094,8 @@
     "depends_on": [
       "Problem zerowych prawdopodobieństw w NB"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Wygładzanie vs nadmierne dopasowanie",
@@ -2679,7 +3103,9 @@
     "depends_on": [
       "Wygładzanie Laplace'a (add-one smoothing)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "short comparative remark"
   },
   {
     "concept": "Względny zysk informacyjny (gain ratio)",
@@ -2688,7 +3114,8 @@
       "Algorytm C4.5 – rozszerzenia względem ID3",
       "Zysk informacyjny (Information Gain)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Węzły MAX i MIN w drzewie Minimax",
@@ -2696,7 +3123,8 @@
     "depends_on": [
       "Algorytm Minimax"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Własności (relacje pierwszego rzędu)",
@@ -2704,7 +3132,8 @@
     "depends_on": [
       "Reprezentacja wiedzy trójkami O-A-V"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zadania analizy skupień",
@@ -2713,7 +3142,8 @@
       "Pomiar podobieństwa i odległości",
       "Uczenie bez nadzoru"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zadania graczy w grach",
@@ -2721,7 +3151,8 @@
     "depends_on": [
       "Definicja gry"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zagrożenia (threats) i ochrona powiązań przyczynowych (demotion, promotion)",
@@ -2729,13 +3160,16 @@
     "depends_on": [
       "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zagrożenia płynące ze sztucznej inteligencji",
     "source": "wyk1 p.12",
     "depends_on": [],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "ethics overview, not core theory"
   },
   {
     "concept": "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)",
@@ -2743,7 +3177,9 @@
     "depends_on": [
       "Założenia i problemy rozwiązywane przez drzewa decyzyjne"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "data quality remarks"
   },
   {
     "concept": "Zanikające i eksplodujące gradienty",
@@ -2751,7 +3187,8 @@
     "depends_on": [
       "Propagacja wsteczna (backpropagation)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zastosowania algorytmów ewolucyjnych w grach",
@@ -2759,7 +3196,9 @@
     "depends_on": [
       "Funkcje heurystyczne i oceniające"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "peripheral to core game search"
   },
   {
     "concept": "Zastosowania przeszukiwania heurystycznego (A*)",
@@ -2767,7 +3206,9 @@
     "depends_on": [
       "Przeszukiwanie A* (f = g + h)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "application list"
   },
   {
     "concept": "Założenia i problemy rozwiązywane przez drzewa decyzyjne",
@@ -2775,7 +3216,8 @@
     "depends_on": [
       "Drzewa decyzyjne – wprowadzenie i zastosowania"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Założenie warunkowej niezależności (naiwność Bayesa)",
@@ -2783,7 +3225,8 @@
     "depends_on": [
       "Naiwny klasyfikator bayesowski (NB)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa",
@@ -2791,7 +3234,8 @@
     "depends_on": [
       "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Ocena działania modelu uczenia maszynowego",
@@ -2800,7 +3244,9 @@
       "Drzewa decyzyjne – wprowadzenie i zastosowania",
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "evaluation procedure (overlaps train/test)"
   },
   {
     "concept": "Zbiór danych ImageNet",
@@ -2808,7 +3254,9 @@
     "depends_on": [
       "Konwolucyjne sieci neuronowe (CNN)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "dataset/benchmark name"
   },
   {
     "concept": "Zmienne i dziedziny w CSP",
@@ -2816,7 +3264,8 @@
     "depends_on": [
       "Problem spełniania ograniczeń (CSP)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Zysk informacyjny (Information Gain)",
@@ -2824,7 +3273,8 @@
     "depends_on": [
       "Entropia jako miara niejednorodności zbioru przykładów"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 0
   },
   {
     "concept": "Złożoność algorytmów spójności łukowej (AC-3, AC-4)",
@@ -2832,7 +3282,9 @@
     "depends_on": [
       "Algorytm AC-3"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "complexity trivia"
   },
   {
     "concept": "Złożoność czasowa NB",
@@ -2841,7 +3293,9 @@
       "Algorytm klasyfikacji NB",
       "Algorytm uczenia NB (słownik, P(cj), P(w|cj))"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "complexity trivia"
   },
   {
     "concept": "Złożoność i kolejność rozwijania węzłów w alfa-beta",
@@ -2849,6 +3303,8 @@
     "depends_on": [
       "Obcinanie alfa-beta (Alpha-Beta pruning)"
     ],
-    "learned": 0
+    "learned": 0,
+    "exam_unlikely": 1,
+    "exam_unlikely_reason": "alpha-beta optimization detail"
   }
 ]

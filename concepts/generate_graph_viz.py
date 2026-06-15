@@ -221,6 +221,9 @@ HTML = r"""<!DOCTYPE html>
     .badge.available { background: var(--accent-soft); color: #1e40af; }
     .badge.locked { background: #f3f4f6; color: #6b7280; }
     .badge.blocked { background: #fef3c7; color: #92400e; }
+    .badge.exam-unlikely { background: #f3e8ff; color: #6b21a8; }
+
+    .card.exam-unlikely-card { border-style: dashed; opacity: 0.88; }
 
     .card-source { font-size: 0.76rem; color: var(--muted); margin-bottom: 0.45rem; line-height: 1.35; }
     .tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
@@ -260,6 +263,10 @@ HTML = r"""<!DOCTYPE html>
     <div class="toolbar">
       <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
       <label class="toggle">
+        <input type="checkbox" id="filter-exam-unlikely" />
+        Hide exam-unlikely concepts
+      </label>
+      <label class="toggle">
         <input type="checkbox" id="filter-available" />
         Show only available + learned
       </label>
@@ -275,6 +282,7 @@ HTML = r"""<!DOCTYPE html>
     let selected = null;
     let filter = "";
     let filterAvailableOnly = false;
+    let hideExamUnlikely = false;
     let offline = false;
 
     const statsEl = document.getElementById("stats");
@@ -284,6 +292,7 @@ HTML = r"""<!DOCTYPE html>
     const mainEl = document.getElementById("main");
     const progressBar = document.getElementById("progress-bar");
     const filterAvailableEl = document.getElementById("filter-available");
+    const filterExamUnlikelyEl = document.getElementById("filter-exam-unlikely");
 
     function escapeHtml(s) {
       return String(s)
@@ -324,9 +333,17 @@ HTML = r"""<!DOCTYPE html>
 
     function shouldShowCard(name) {
       if (!matchesFilter(name)) return false;
+      if (hideExamUnlikely && byName[name]?.exam_unlikely === 1) return false;
       if (!filterAvailableOnly) return true;
       const state = conceptState(name);
       return state === "available" || state === "learned" || state === "blocked";
+    }
+
+    function examUnlikelyBadge(c) {
+      if (c?.exam_unlikely === 1) {
+        return '<span class="badge exam-unlikely" title="' + escapeHtml(c.exam_unlikely_reason || "Unlikely on theory exam") + '">Exam-unlikely</span>';
+      }
+      return "";
     }
 
     function relatedSet(name) {
@@ -337,9 +354,10 @@ HTML = r"""<!DOCTYPE html>
     }
 
     function updateStats() {
-      let learned = 0, available = 0, locked = 0, blocked = 0;
+      let learned = 0, available = 0, locked = 0, blocked = 0, unlikely = 0;
       for (const name of Object.keys(byName)) {
         const s = conceptState(name);
+        if (byName[name]?.exam_unlikely === 1) unlikely++;
         if (s === "learned") learned++;
         else if (s === "available") available++;
         else if (s === "blocked") blocked++;
@@ -351,7 +369,7 @@ HTML = r"""<!DOCTYPE html>
       statsEl.textContent =
         `${learned} learned · ${available} available · ${locked} locked` +
         (blocked ? ` · ${blocked} blocked` : "") +
-        ` · ${total} total`;
+        ` · ${unlikely} exam-unlikely · ${total} total`;
       if (DATA?.stats) {
         DATA.stats.learned = learned;
       }
@@ -409,7 +427,10 @@ HTML = r"""<!DOCTYPE html>
       detailEl.innerHTML = `
         <h2>${escapeHtml(name)}</h2>
         ${stateBadge(state)}
+        ${examUnlikelyBadge(c)}
         <div class="source">${escapeHtml(c.source || "")}</div>
+        ${c.exam_unlikely === 1 && c.exam_unlikely_reason
+          ? `<div class="stats">Exam-unlikely: ${escapeHtml(c.exam_unlikely_reason)}</div>` : ""}
         <div class="stats">Layer ${DATA.levels[name]}</div>
         <div class="actions">
           <button class="btn primary" id="btn-learn" ${canLearn ? "" : "disabled"}>Learn</button>
@@ -500,6 +521,7 @@ HTML = r"""<!DOCTYPE html>
           const state = conceptState(name);
           const card = document.createElement("article");
           card.className = "card " + state;
+          if (c.exam_unlikely === 1) card.classList.add("exam-unlikely-card");
           card.id = "card-" + cssId(name);
           if (selected === name) card.classList.add("selected");
           else if (highlight && !highlight.has(name)) card.classList.add("dimmed");
@@ -509,6 +531,7 @@ HTML = r"""<!DOCTYPE html>
 
           card.innerHTML = `
             ${stateBadge(state)}
+            ${examUnlikelyBadge(c)}
             <div class="card-title">${escapeHtml(name)}</div>
             <div class="card-source">${escapeHtml(c.source || "")}</div>
             <div class="tags">
@@ -545,6 +568,11 @@ HTML = r"""<!DOCTYPE html>
 
     filterAvailableEl.addEventListener("change", () => {
       filterAvailableOnly = filterAvailableEl.checked;
+      renderMain();
+    });
+
+    filterExamUnlikelyEl.addEventListener("change", () => {
+      hideExamUnlikely = filterExamUnlikelyEl.checked;
       renderMain();
     });
 
