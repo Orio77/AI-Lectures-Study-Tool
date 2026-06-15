@@ -1,0 +1,2514 @@
+[
+  {
+    "concept": "Abdukcja",
+    "source": "wyk5 p.2, p.26",
+    "depends_on": [
+      "Implikacja logiczna",
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Aktualizacja wartości (backup)",
+    "source": "lec10 p.25,28",
+    "depends_on": [
+      "Uczenie różnic czasowych (TD)"
+    ]
+  },
+  {
+    "concept": "Algorytm AC-3",
+    "source": "wyk3 p.15-17",
+    "depends_on": [
+      "Spójność łukowa (arc consistency)"
+    ]
+  },
+  {
+    "concept": "Algorytm C4.5 – rozszerzenia względem ID3",
+    "source": "wyk6 p.53,55",
+    "depends_on": [
+      "Algorytm ID3",
+      "Problemy i modyfikacje algorytmu ID3"
+    ]
+  },
+  {
+    "concept": "Algorytm Hill Climbing",
+    "source": "wyk1 p.63; wyk6 p.39-40",
+    "depends_on": [
+      "Lokalne przeszukiwanie (Local Search)"
+    ]
+  },
+  {
+    "concept": "Algorytm ID3",
+    "source": "wyk6 p.28-29",
+    "depends_on": [
+      "Schemat algorytmu uczenia drzewa decyzyjnego"
+    ]
+  },
+  {
+    "concept": "Algorytm klasyfikacji NB",
+    "source": "wyk8 p.24",
+    "depends_on": [
+      "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
+      "Hipoteza MAP (maksymalizacja a posteriori)"
+    ]
+  },
+  {
+    "concept": "Algorytm Minimax",
+    "source": "wyk2 p.16-18, p.21",
+    "depends_on": [
+      "Drzewo gry",
+      "Funkcje heurystyczne i oceniające",
+      "Strategia wygrywająca i pojęcie posunięcia"
+    ]
+  },
+  {
+    "concept": "Algorytm SIMPLE-PROBLEM-SOLVING-AGENT",
+    "source": "wyk1 p.25",
+    "depends_on": [
+      "Formalizacja problemu jako przestrzeń stanów",
+      "Inteligentny agent rozwiązujący problemy"
+    ]
+  },
+  {
+    "concept": "Algorytm Tabu Search",
+    "source": "wyk1 p.64-65",
+    "depends_on": [
+      "Algorytm Hill Climbing",
+      "Lokalne przeszukiwanie (Local Search)"
+    ]
+  },
+  {
+    "concept": "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
+    "source": "wyk8 p.23",
+    "depends_on": [
+      "Model worka słów (bag of words)",
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Wygładzanie Laplace'a (add-one smoothing)"
+    ]
+  },
+  {
+    "concept": "Algorytmy heurystyczne dla CSP",
+    "source": "wyk3 p.12, p.20-22",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Architektura i pre-trening BERT",
+    "source": "lec9 p.60-62",
+    "depends_on": [
+      "Transformatory i multi-head attention"
+    ]
+  },
+  {
+    "concept": "Architektura wielowarstwowego perceptrona (MLP)",
+    "source": "lec9 p.8",
+    "depends_on": [
+      "Funkcje aktywacji",
+      "Model sztucznego neuronu (suma ważona, bias, aktywacja)"
+    ]
+  },
+  {
+    "concept": "Architektura Word2Vec CBOW",
+    "source": "lec9 p.33",
+    "depends_on": [
+      "Osadzenia słów (word embeddings)"
+    ]
+  },
+  {
+    "concept": "Architektura Word2Vec Skip-gram",
+    "source": "lec9 p.34-37",
+    "depends_on": [
+      "Osadzenia słów (word embeddings)"
+    ]
+  },
+  {
+    "concept": "Asercja i implikacja jako klauzule Hornowskie",
+    "source": "wyk5 p.6",
+    "depends_on": [
+      "Klauzula Hornowska"
+    ]
+  },
+  {
+    "concept": "Atrybuty o wartościach ciągłych (wybór progu podziału)",
+    "source": "wyk6 p.52",
+    "depends_on": [
+      "Algorytm ID3",
+      "Zysk informacyjny (Information Gain)"
+    ]
+  },
+  {
+    "concept": "Automatyczna klasyfikacja oparta na regułach",
+    "source": "wyk8 p.6",
+    "depends_on": [
+      "Uczenie nadzorowane (klasyfikacja)"
+    ]
+  },
+  {
+    "concept": "Backjumping i zbiór konfliktowy",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Przeszukiwanie chronologiczne (chronological backtracking)",
+      "Sprawdzanie w przód (forward checking)"
+    ]
+  },
+  {
+    "concept": "Backward Chaining (wnioskowanie wstecz)",
+    "source": "wyk5 p.14-15",
+    "depends_on": [
+      "Dedukcja",
+      "Klauzula Hornowska",
+      "Sieć wnioskowania"
+    ]
+  },
+  {
+    "concept": "Cel uczenia ze wzmocnieniem",
+    "source": "lec10 p.3",
+    "depends_on": [
+      "Uczenie się ze wzajemnego oddziaływania ze środowiskiem"
+    ]
+  },
+  {
+    "concept": "Charakterystyka uczenia ze wzmocnieniem bez modelu",
+    "source": "lec10 p.29",
+    "depends_on": [
+      "Aktualizacja wartości (backup)",
+      "Polityka zachłanna z estymacji wartości",
+      "Ruchy eksploracyjne"
+    ]
+  },
+  {
+    "concept": "Conflict-directed backjumping",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Backjumping i zbiór konfliktowy"
+    ]
+  },
+  {
+    "concept": "CSP jako problem przeszukiwania",
+    "source": "wyk3 p.2",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "CSP o strukturze drzewowej",
+    "source": "wyk3 p.25",
+    "depends_on": [
+      "Eksploatacja struktury problemu",
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "Dedukcja",
+    "source": "wyk5 p.2, p.5; wyk6 p.8",
+    "depends_on": [
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Dedukcja i indukcja",
+    "source": "wyk1 p.13; wyk1 p.13-14",
+    "depends_on": [
+      "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
+    ]
+  },
+  {
+    "concept": "Deep Blue — algorytm dual credit",
+    "source": "wyk2 p.33",
+    "depends_on": [
+      "Deep Blue — dualne przeszukiwanie (software vs hardware)",
+      "Obcinanie alfa-beta (Alpha-Beta pruning)"
+    ]
+  },
+  {
+    "concept": "Deep Blue — architektura systemu",
+    "source": "wyk2 p.29",
+    "depends_on": [
+      "Historyczny rozwój SI w grach logicznych"
+    ]
+  },
+  {
+    "concept": "Deep Blue — dualne przeszukiwanie (software vs hardware)",
+    "source": "wyk2 p.31",
+    "depends_on": [
+      "Deep Blue — podejmowanie decyzji (Min-Max, rozszerzenia, książka debiutów)"
+    ]
+  },
+  {
+    "concept": "Deep Blue — funkcja oceny (wzorce, rejestry, wagi)",
+    "source": "wyk2 p.34-36",
+    "depends_on": [
+      "Deep Blue — procesor szachowy (generowanie ruchów, ocena, kontrola przeszukiwania)",
+      "Funkcje heurystyczne i oceniające"
+    ]
+  },
+  {
+    "concept": "Deep Blue — podejmowanie decyzji (Min-Max, rozszerzenia, książka debiutów)",
+    "source": "wyk2 p.30",
+    "depends_on": [
+      "Deep Blue — architektura systemu",
+      "Obcinanie alfa-beta (Alpha-Beta pruning)"
+    ]
+  },
+  {
+    "concept": "Deep Blue — procesor szachowy (generowanie ruchów, ocena, kontrola przeszukiwania)",
+    "source": "wyk2 p.32",
+    "depends_on": [
+      "Deep Blue — dualne przeszukiwanie (software vs hardware)"
+    ]
+  },
+  {
+    "concept": "Definicja gry",
+    "source": "wyk2 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)",
+    "source": "wyk6 p.3",
+    "depends_on": [
+      "Uczenie się"
+    ]
+  },
+  {
+    "concept": "Deklaratywna reprezentacja problemu planowania",
+    "source": "wyk4 p.3",
+    "depends_on": [
+      "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu"
+    ]
+  },
+  {
+    "concept": "Dekompozycja problemu planowania (divide and conquer, nearly decomposable)",
+    "source": "wyk4 p.3",
+    "depends_on": [
+      "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu"
+    ]
+  },
+  {
+    "concept": "Dlaczego NB działa mimo naruszenia założeń",
+    "source": "wyk8 p.49",
+    "depends_on": [
+      "Hipoteza MAP (maksymalizacja a posteriori)",
+      "Niedokładność prawdopodobieństw a posteriori w NB"
+    ]
+  },
+  {
+    "concept": "Dopasowanie symboliczne (matching)",
+    "source": "wyk5 p.9",
+    "depends_on": [
+      "Wnioskowanie dedukcyjne z reguł (top-down)"
+    ]
+  },
+  {
+    "concept": "Dowód przez zaprzeczenie",
+    "source": "wyk5 p.19",
+    "depends_on": [
+      "Klauzula"
+    ]
+  },
+  {
+    "concept": "Drzewa decyzyjne – wprowadzenie i zastosowania",
+    "source": "wyk6 p.19",
+    "depends_on": [
+      "Indukcja",
+      "Uczenie nadzorowane (klasyfikacja)"
+    ]
+  },
+  {
+    "concept": "Drzewo gry",
+    "source": "wyk2 p.8, p.11-12",
+    "depends_on": [
+      "Definicja gry",
+      "Zadania graczy w grach"
+    ]
+  },
+  {
+    "concept": "Drzewo jako skierowany graf acykliczny",
+    "source": "wyk1 p.27",
+    "depends_on": [
+      "Perspektywa formalna: graf skierowany, ścieżki i cykle"
+    ]
+  },
+  {
+    "concept": "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)",
+    "source": "wyk1 p.13, p.20",
+    "depends_on": []
+  },
+  {
+    "concept": "Dwukierunkowe przeszukiwanie wszerz (Bi-BFS)",
+    "source": "wyk1 p.39",
+    "depends_on": [
+      "Przeszukiwanie wszerz (Breadth-First Search)"
+    ]
+  },
+  {
+    "concept": "Dwukierunkowe RNN",
+    "source": "lec9 p.43",
+    "depends_on": [
+      "Rekurencyjne sieci neuronowe (RNN)"
+    ]
+  },
+  {
+    "concept": "Dyskontowana suma nagród (return)",
+    "source": "lec10 p.13",
+    "depends_on": [
+      "Funkcja wartości stanu"
+    ]
+  },
+  {
+    "concept": "Dziedziczenie w sieciach semantycznych",
+    "source": "wyk5 p.35-36",
+    "depends_on": [
+      "Relacje w sieciach semanticznych (has, has-part, is-a, instance)"
+    ]
+  },
+  {
+    "concept": "Eksploatacja struktury problemu",
+    "source": "wyk3 p.25",
+    "depends_on": [
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe",
+    "source": "wyk4 p.8",
+    "depends_on": [
+      "Partial Order Planning (POP) — planowanie częściowego porządku"
+    ]
+  },
+  {
+    "concept": "Entropia jako miara niejednorodności zbioru przykładów",
+    "source": "wyk6 p.30-32",
+    "depends_on": [
+      "Algorytm ID3"
+    ]
+  },
+  {
+    "concept": "Epoki, batch i minibatch (SGD)",
+    "source": "lec9 p.25",
+    "depends_on": [
+      "Spadek gradientu (gradient descent)"
+    ]
+  },
+  {
+    "concept": "Estymacja funkcji wartości",
+    "source": "lec10 p.14",
+    "depends_on": [
+      "Dyskontowana suma nagród (return)",
+      "Funkcja wartości stanu"
+    ]
+  },
+  {
+    "concept": "Estymacja maksymalnej wiarygodności (MLE)",
+    "source": "wyk8 p.11; wyk8 p.3, p.15",
+    "depends_on": [
+      "Hipoteza MAP (maksymalizacja a posteriori)",
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Estymacja parametrów modelu Bernoulli vs wielomianowego",
+    "source": "wyk8 p.29",
+    "depends_on": [
+      "Model wielomianowy NB",
+      "Model wielowartościowy dwumianowy NB"
+    ]
+  },
+  {
+    "concept": "Formalizacja problemu jako przestrzeń stanów",
+    "source": "wyk1 p.24; wyk2 p.10",
+    "depends_on": [
+      "Drzewo gry",
+      "Komponenty problemu rozwiązywania"
+    ]
+  },
+  {
+    "concept": "Formalizm interakcji agent–środowisko",
+    "source": "lec10 p.11",
+    "depends_on": [
+      "Składniki agenta RL (polityka, funkcja wartości, model)"
+    ]
+  },
+  {
+    "concept": "Formalna definicja gry (von Neumann i Morgenstern)",
+    "source": "wyk2 p.2",
+    "depends_on": [
+      "Definicja gry",
+      "Strategia gry"
+    ]
+  },
+  {
+    "concept": "Formalna definicja sieci semantycznej G=(V,S,u)",
+    "source": "wyk5 p.34",
+    "depends_on": [
+      "Sieci semantyczne"
+    ]
+  },
+  {
+    "concept": "Format danych ARFF",
+    "source": "lec7 p.27",
+    "depends_on": [
+      "System WEKA"
+    ]
+  },
+  {
+    "concept": "Formuła atomowa (atom)",
+    "source": "wyk5 p.6-7",
+    "depends_on": [
+      "Term"
+    ]
+  },
+  {
+    "concept": "Formuła dobrze zbudowana (WFF)",
+    "source": "wyk5 p.7, p.19",
+    "depends_on": [
+      "Formuła atomowa (atom)",
+      "Predykat"
+    ]
+  },
+  {
+    "concept": "Forward Chaining (wnioskowanie w przód)",
+    "source": "wyk5 p.10-13",
+    "depends_on": [
+      "Dedukcja",
+      "Klauzula Hornowska",
+      "Sieć wnioskowania"
+    ]
+  },
+  {
+    "concept": "Framework scikit-learn",
+    "source": "lec7 p.34",
+    "depends_on": [
+      "Frameworki uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Frameworki i biblioteki deep learning",
+    "source": "lec9 p.75",
+    "depends_on": []
+  },
+  {
+    "concept": "Frameworki uczenia maszynowego",
+    "source": "lec7 p.24",
+    "depends_on": []
+  },
+  {
+    "concept": "Funkcja aktywacji ReLU",
+    "source": "lec9 p.28",
+    "depends_on": [
+      "Funkcje aktywacji"
+    ]
+  },
+  {
+    "concept": "Funkcja celu w Constraint Programming",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Ograniczenia absolutne i preferowane",
+      "Wartościowanie spójne i kompletne"
+    ]
+  },
+  {
+    "concept": "Funkcja nagrody",
+    "source": "lec10 p.8",
+    "depends_on": [
+      "Składniki agenta RL (polityka, funkcja wartości, model)"
+    ]
+  },
+  {
+    "concept": "Funkcja straty",
+    "source": "lec9 p.11",
+    "depends_on": [
+      "Proces trenowania MLP"
+    ]
+  },
+  {
+    "concept": "Funkcja wartości stanu",
+    "source": "lec10 p.12",
+    "depends_on": [
+      "Formalizm interakcji agent–środowisko",
+      "Funkcja nagrody"
+    ]
+  },
+  {
+    "concept": "Funkcje aktywacji",
+    "source": "lec9 p.6-7",
+    "depends_on": [
+      "Model sztucznego neuronu (suma ważona, bias, aktywacja)"
+    ]
+  },
+  {
+    "concept": "Funkcje heurystyczne i oceniające",
+    "source": "wyk1 p.42; wyk1 p.43-44; wyk2 p.9, p.13",
+    "depends_on": [
+      "Drzewo gry",
+      "Problem przeszukiwania drzewa gry",
+      "Strategie przeszukiwania (niepoinformowane i poinformowane)"
+    ]
+  },
+  {
+    "concept": "Globalne więzy (alldiff, atmost)",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Propagacja ograniczeń"
+    ]
+  },
+  {
+    "concept": "GPT (Generative Pre-Trained Transformer)",
+    "source": "lec9 p.63,68-70",
+    "depends_on": [
+      "Mechanizm self-attention",
+      "Transformatory i multi-head attention"
+    ]
+  },
+  {
+    "concept": "Graf obliczeniowy",
+    "source": "lec9 p.12",
+    "depends_on": [
+      "Propagacja w przód w MLP"
+    ]
+  },
+  {
+    "concept": "Graf ograniczeń (constraint graph)",
+    "source": "wyk3 p.6, p.13",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Grupowanie k-średnich (k-Means)",
+    "source": "lec7 p.14-15",
+    "depends_on": [
+      "Zadania analizy skupień"
+    ]
+  },
+  {
+    "concept": "Gry kooperacyjne i niekooperacyjne",
+    "source": "wyk2 p.4",
+    "depends_on": [
+      "Definicja gry"
+    ]
+  },
+  {
+    "concept": "Gry logiczne jako obszar zastosowań SI",
+    "source": "wyk2 p.6",
+    "depends_on": [
+      "Klasyfikacja gier według liczby graczy",
+      "Klasyfikacja gier według losowości"
+    ]
+  },
+  {
+    "concept": "Gry o sumie zerowej i niezerowej",
+    "source": "wyk2 p.4",
+    "depends_on": [
+      "Definicja gry"
+    ]
+  },
+  {
+    "concept": "Głębokie RNN",
+    "source": "lec9 p.42",
+    "depends_on": [
+      "Rekurencyjne sieci neuronowe (RNN)"
+    ]
+  },
+  {
+    "concept": "Heurystyczna selekcja cech (tf-idf, częstość termów)",
+    "source": "wyk8 p.39",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Heurystyka najbardziej ograniczającej zmiennej (Degree Heuristic)",
+    "source": "wyk3 p.12, p.20",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP",
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "Heurystyka najbardziej ograniczonej zmiennej (MCV/MRV)",
+    "source": "wyk3 p.12, p.20",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP",
+      "Sprawdzanie w przód (forward checking)"
+    ]
+  },
+  {
+    "concept": "Heurystyka najmniej ograniczającej wartości (LCV)",
+    "source": "wyk3 p.12, p.20, p.24",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP"
+    ]
+  },
+  {
+    "concept": "Heurystyki akceptowalne a optymalność przeszukiwania",
+    "source": "wyk1 p.49",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające",
+      "Przeszukiwanie A* (f = g + h)"
+    ]
+  },
+  {
+    "concept": "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
+    "source": "wyk4 p.42",
+    "depends_on": [
+      "Przeszukiwanie progresyjne i regresyjne"
+    ]
+  },
+  {
+    "concept": "Hierarchiczne grupowanie aglomeracyjne",
+    "source": "lec7 p.21-23",
+    "depends_on": [
+      "Miary łączenia między skupieniami",
+      "Schematy grupowania hierarchicznego"
+    ]
+  },
+  {
+    "concept": "Hipoteza indukcyjnego uczenia (uogólnianie poza zbiór uczący)",
+    "source": "wyk6 p.17",
+    "depends_on": [
+      "Obciążenie indukcyjne",
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
+    ]
+  },
+  {
+    "concept": "Hipoteza MAP (maksymalizacja a posteriori)",
+    "source": "wyk8 p.10",
+    "depends_on": [
+      "Metody bayesowskie w klasyfikacji",
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Historyczny rozwój SI w grach logicznych",
+    "source": "wyk2 p.6-7",
+    "depends_on": [
+      "Gry logiczne jako obszar zastosowań SI"
+    ]
+  },
+  {
+    "concept": "Implikacja logiczna",
+    "source": "wyk5 p.3-4",
+    "depends_on": [
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Indukcja",
+    "source": "wyk5 p.2, p.25; wyk6 p.5-7,9; wyk8 p.2",
+    "depends_on": [
+      "Dedukcja",
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Inteligentny agent rozwiązujący problemy",
+    "source": "wyk1 p.21",
+    "depends_on": [
+      "Komponenty problemu rozwiązywania"
+    ]
+  },
+  {
+    "concept": "Iteracyjne przeszukiwanie w głąb (Iterative Deepening DFS)",
+    "source": "wyk1 p.36",
+    "depends_on": [
+      "Przeszukiwanie w głąb (Depth-First Search)"
+    ]
+  },
+  {
+    "concept": "Jakość heurystyki (efektywny współczynnik rozgałęzienia b*)",
+    "source": "wyk1 p.48",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające",
+      "Współczynnik rozgałęzienia (do przodu i wstecz)"
+    ]
+  },
+  {
+    "concept": "Język ograniczeń",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Klasy CSP (skończone vs nieskończone dziedziny)",
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
+    "source": "wyk4 p.4",
+    "depends_on": [
+      "Deklaratywna reprezentacja problemu planowania"
+    ]
+  },
+  {
+    "concept": "k-spójność",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "Spójność łukowa (arc consistency)"
+    ]
+  },
+  {
+    "concept": "Klasy CSP (skończone vs nieskończone dziedziny)",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Klasyfikacja gier według liczby graczy",
+    "source": "wyk2 p.4",
+    "depends_on": [
+      "Definicja gry"
+    ]
+  },
+  {
+    "concept": "Klasyfikacja gier według losowości",
+    "source": "wyk2 p.4",
+    "depends_on": [
+      "Definicja gry"
+    ]
+  },
+  {
+    "concept": "Klasyfikacja manualna dokumentów",
+    "source": "wyk8 p.5",
+    "depends_on": [
+      "Uczenie nadzorowane (klasyfikacja)"
+    ]
+  },
+  {
+    "concept": "Klauzula",
+    "source": "wyk5 p.6, p.19",
+    "depends_on": [
+      "Formuła atomowa (atom)"
+    ]
+  },
+  {
+    "concept": "Klauzula Hornowska",
+    "source": "wyk5 p.6",
+    "depends_on": [
+      "Klauzula"
+    ]
+  },
+  {
+    "concept": "Kluczowe elementy uczenia drzew (dobór atrybutu, zatrzymanie, obcinanie)",
+    "source": "wyk6 p.27",
+    "depends_on": [
+      "Schemat algorytmu uczenia drzewa decyzyjnego"
+    ]
+  },
+  {
+    "concept": "Klątwa wymiarowości",
+    "source": "lec7 p.9",
+    "depends_on": [
+      "Reguła k najbliższych sąsiadów (k-NN)",
+      "Reprezentacja wektorowa atrybut–wartość"
+    ]
+  },
+  {
+    "concept": "Komponenty problemu rozwiązywania",
+    "source": "wyk1 p.21",
+    "depends_on": []
+  },
+  {
+    "concept": "Konstrukcja funkcji oceniającej algorytmem genetycznym (Othello)",
+    "source": "wyk2 p.28",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające",
+      "Zastosowania algorytmów ewolucyjnych w grach"
+    ]
+  },
+  {
+    "concept": "Konwolucyjne sieci neuronowe (CNN)",
+    "source": "lec9 p.26-28",
+    "depends_on": [
+      "Funkcja aktywacji ReLU",
+      "Splot (konwolucja 1D i 2D)"
+    ]
+  },
+  {
+    "concept": "Koszt ścieżki i optymalne rozwiązanie",
+    "source": "wyk1 p.28",
+    "depends_on": [
+      "Perspektywa formalna: graf skierowany, ścieżki i cykle"
+    ]
+  },
+  {
+    "concept": "Krzywa uczenia (potrzeba więcej danych)",
+    "source": "wyk8 p.44",
+    "depends_on": [
+      "Ocena klasyfikacji (dokładność, niezależność zbiorów)"
+    ]
+  },
+  {
+    "concept": "Kółko i krzyżyk jako przykład RL",
+    "source": "lec10 p.21",
+    "depends_on": [
+      "Cel uczenia ze wzmocnieniem",
+      "Formalizm interakcji agent–środowisko"
+    ]
+  },
+  {
+    "concept": "Linearyzacja planu częściowego",
+    "source": "wyk4 p.7",
+    "depends_on": [
+      "Partial Order Planning (POP) — planowanie częściowego porządku"
+    ]
+  },
+  {
+    "concept": "Lokalne przeszukiwanie (Local Search)",
+    "source": "wyk1 p.62; wyk3 p.24",
+    "depends_on": [
+      "Heurystyka najmniej ograniczającej wartości (LCV)",
+      "Problem spełniania ograniczeń (CSP)",
+      "Składniki przestrzeni stanów"
+    ]
+  },
+  {
+    "concept": "MAC (Maintaining Arc Consistency)",
+    "source": "wyk3 p.15, p.17",
+    "depends_on": [
+      "Algorytm AC-3",
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Mapa gałęzi kursu (dedukcyjna, indukcyjna, połączona)",
+    "source": "wyk1 p.19",
+    "depends_on": [
+      "Metody uczenia indukcyjnego",
+      "Metody wnioskowania dedukcyjnego",
+      "Podejście połączone: neurosymboliczne i generatywna SI"
+    ]
+  },
+  {
+    "concept": "Mapy cech i pooling",
+    "source": "lec9 p.28",
+    "depends_on": [
+      "Konwolucyjne sieci neuronowe (CNN)"
+    ]
+  },
+  {
+    "concept": "Marzenia i geneza sztucznej inteligencji",
+    "source": "wyk1 p.9-11",
+    "depends_on": []
+  },
+  {
+    "concept": "Mechanizm self-attention",
+    "source": "lec9 p.64-65",
+    "depends_on": [
+      "Mechanizm uwagi (attention)"
+    ]
+  },
+  {
+    "concept": "Mechanizm uwagi (attention)",
+    "source": "lec9 p.49-51",
+    "depends_on": [
+      "Sieć encoder-decoder"
+    ]
+  },
+  {
+    "concept": "Metody bayesowskie w klasyfikacji",
+    "source": "wyk8 p.8",
+    "depends_on": [
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Metody uczenia indukcyjnego",
+    "source": "wyk1 p.16-17",
+    "depends_on": [
+      "Dedukcja i indukcja"
+    ]
+  },
+  {
+    "concept": "Metody wnioskowania dedukcyjnego",
+    "source": "wyk1 p.14",
+    "depends_on": [
+      "Dedukcja i indukcja"
+    ]
+  },
+  {
+    "concept": "Metryki odległości i ich właściwości",
+    "source": "lec7 p.7",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości"
+    ]
+  },
+  {
+    "concept": "Miary łączenia między skupieniami",
+    "source": "lec7 p.19",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości",
+      "Schematy grupowania hierarchicznego"
+    ]
+  },
+  {
+    "concept": "Model sztucznego neuronu (suma ważona, bias, aktywacja)",
+    "source": "lec9 p.5",
+    "depends_on": [
+      "Neurony biologiczne vs sztuczne"
+    ]
+  },
+  {
+    "concept": "Model unigramowy",
+    "source": "wyk8 p.18-20",
+    "depends_on": [
+      "Stochastyczne modele językowe"
+    ]
+  },
+  {
+    "concept": "Model wielomianowy NB",
+    "source": "wyk8 p.28",
+    "depends_on": [
+      "Model worka słów (bag of words)",
+      "NB wielomianowy przez model językowy warunkowany klasą"
+    ]
+  },
+  {
+    "concept": "Model wielowartościowy dwumianowy NB",
+    "source": "wyk8 p.27",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Wielowymiarowy model dwumianowy (Bernoulli)"
+    ]
+  },
+  {
+    "concept": "Model worka słów (bag of words)",
+    "source": "wyk8 p.22",
+    "depends_on": [
+      "NB wielomianowy przez model językowy warunkowany klasą",
+      "Założenie warunkowej niezależności (naiwność Bayesa)"
+    ]
+  },
+  {
+    "concept": "Model środowiska i planowanie w RL",
+    "source": "lec10 p.20",
+    "depends_on": [
+      "Polityka (policy)",
+      "Składniki agenta RL (polityka, funkcja wartości, model)"
+    ]
+  },
+  {
+    "concept": "Modele generatywne",
+    "source": "wyk8 p.8",
+    "depends_on": [
+      "Metody bayesowskie w klasyfikacji"
+    ]
+  },
+  {
+    "concept": "Modele n-gramowe (bigramy i wyższe)",
+    "source": "wyk8 p.20",
+    "depends_on": [
+      "Model unigramowy"
+    ]
+  },
+  {
+    "concept": "Modus Ponens",
+    "source": "wyk5 p.3",
+    "depends_on": [
+      "Implikacja logiczna"
+    ]
+  },
+  {
+    "concept": "Moduł Experimenter w WEKA",
+    "source": "lec7 p.31",
+    "depends_on": [
+      "System WEKA"
+    ]
+  },
+  {
+    "concept": "Moduł Explorer w WEKA",
+    "source": "lec7 p.26, 28-30",
+    "depends_on": [
+      "Format danych ARFF",
+      "System WEKA"
+    ]
+  },
+  {
+    "concept": "Moduł KnowledgeFlow w WEKA",
+    "source": "lec7 p.32-33",
+    "depends_on": [
+      "System WEKA"
+    ]
+  },
+  {
+    "concept": "Możliwe zagrożenia przy zmiennych wolnych w POP",
+    "source": "wyk4 p.20",
+    "depends_on": [
+      "POP z obsługą zmiennych (wiązanie, nawrót, unifikacja preconditions/efektów)"
+    ]
+  },
+  {
+    "concept": "Możliwości i ograniczenia algorytmu ID3",
+    "source": "wyk6 p.41-42",
+    "depends_on": [
+      "Algorytm Hill Climbing",
+      "Algorytm ID3",
+      "Obciążenie indukcyjne"
+    ]
+  },
+  {
+    "concept": "Nadmierne dopasowanie (overfitting)",
+    "source": "lec9 p.18; wyk6 p.47-48",
+    "depends_on": [
+      "Hipoteza indukcyjnego uczenia (uogólnianie poza zbiór uczący)",
+      "Ocena działania modelu uczenia maszynowego",
+      "Proces trenowania MLP"
+    ]
+  },
+  {
+    "concept": "Naiwny klasyfikator bayesowski (NB)",
+    "source": "wyk8 p.12",
+    "depends_on": [
+      "Hipoteza MAP (maksymalizacja a posteriori)",
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Najbardziej ogólny unifikator (MGU)",
+    "source": "wyk4 p.18",
+    "depends_on": [
+      "Unifikacja"
+    ]
+  },
+  {
+    "concept": "Naruszenie założenia warunkowej niezależności NB",
+    "source": "wyk8 p.47",
+    "depends_on": [
+      "Założenie warunkowej niezależności (naiwność Bayesa)"
+    ]
+  },
+  {
+    "concept": "NB wielomianowy przez model językowy warunkowany klasą",
+    "source": "wyk8 p.21",
+    "depends_on": [
+      "Model unigramowy",
+      "Naiwny klasyfikator bayesowski (NB)"
+    ]
+  },
+  {
+    "concept": "Neurony biologiczne vs sztuczne",
+    "source": "lec9 p.2-4",
+    "depends_on": []
+  },
+  {
+    "concept": "Niedokładność prawdopodobieństw a posteriori w NB",
+    "source": "wyk8 p.48",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Naruszenie założenia warunkowej niezależności NB"
+    ]
+  },
+  {
+    "concept": "Niedomiar zmiennoprzecinkowy i logarytmy prawdopodobieństw",
+    "source": "wyk8 p.26",
+    "depends_on": [
+      "Algorytm klasyfikacji NB"
+    ]
+  },
+  {
+    "concept": "Obcinanie alfa-beta (Alpha-Beta pruning)",
+    "source": "wyk2 p.22-25",
+    "depends_on": [
+      "Algorytm Minimax",
+      "Węzły MAX i MIN w drzewie Minimax"
+    ]
+  },
+  {
+    "concept": "Obciążenie indukcyjne",
+    "source": "wyk6 p.15",
+    "depends_on": [
+      "Indukcja"
+    ]
+  },
+  {
+    "concept": "Obsługa brakujących wartości atrybutów w C4.5",
+    "source": "wyk6 p.59",
+    "depends_on": [
+      "Algorytm C4.5 – rozszerzenia względem ID3",
+      "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
+    ]
+  },
+  {
+    "concept": "Ocena jakości skupień",
+    "source": "lec7 p.17",
+    "depends_on": [
+      "Grupowanie k-średnich (k-Means)",
+      "Zadania analizy skupień"
+    ]
+  },
+  {
+    "concept": "Ocena klasyfikacji (dokładność, niezależność zbiorów)",
+    "source": "wyk8 p.42",
+    "depends_on": [
+      "Algorytm klasyfikacji NB",
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
+    ]
+  },
+  {
+    "concept": "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
+    "source": "wyk1 p.33",
+    "depends_on": [
+      "Strategie przeszukiwania (niepoinformowane i poinformowane)",
+      "Współczynnik rozgałęzienia (do przodu i wstecz)"
+    ]
+  },
+  {
+    "concept": "Odległość Hamminga dla atrybutów binarnych",
+    "source": "lec7 p.6",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości"
+    ]
+  },
+  {
+    "concept": "Ograniczenia (więzy) w CSP",
+    "source": "wyk3 p.4, p.14",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Ograniczenia absolutne i preferowane",
+    "source": "wyk3 p.4, p.14",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Ograniczenia binarne",
+    "source": "wyk3 p.6",
+    "depends_on": [
+      "Graf ograniczeń (constraint graph)",
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu",
+    "source": "wyk4 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Ograniczenia STRIPS vs rozszerzenia ADL",
+    "source": "wyk4 p.6",
+    "depends_on": [
+      "Język reprezentacji STRIPS (stan, cel, schemat akcji)"
+    ]
+  },
+  {
+    "concept": "Ogólny algorytm przeszukiwania (General-Search)",
+    "source": "wyk1 p.30-31",
+    "depends_on": [
+      "Składniki przestrzeni stanów"
+    ]
+  },
+  {
+    "concept": "Operacyjna semantyka akcji STRIPS (precondition, add/delete list, aplikowalność)",
+    "source": "wyk4 p.5",
+    "depends_on": [
+      "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
+      "Unifikacja"
+    ]
+  },
+  {
+    "concept": "Optymalizacja treningu (learning rate, momentum, Adam)",
+    "source": "lec9 p.20-21",
+    "depends_on": [
+      "Propagacja wsteczna (backpropagation)",
+      "Spadek gradientu (gradient descent)"
+    ]
+  },
+  {
+    "concept": "Optymalizacje i rozszerzenia k-Means",
+    "source": "lec7 p.17",
+    "depends_on": [
+      "Grupowanie k-średnich (k-Means)",
+      "Ocena jakości skupień"
+    ]
+  },
+  {
+    "concept": "Optymalność algorytmu A*",
+    "source": "wyk1 p.52",
+    "depends_on": [
+      "Heurystyki akceptowalne a optymalność przeszukiwania",
+      "Przeszukiwanie A* (f = g + h)"
+    ]
+  },
+  {
+    "concept": "Osadzenia słów (word embeddings)",
+    "source": "lec9 p.32",
+    "depends_on": []
+  },
+  {
+    "concept": "Otwarte warunki wstępne i konflikty w planie częściowym",
+    "source": "wyk4 p.8",
+    "depends_on": [
+      "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe"
+    ]
+  },
+  {
+    "concept": "Paradygmat least commitment (najmniejszych zobowiązań)",
+    "source": "wyk4 p.7",
+    "depends_on": [
+      "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)"
+    ]
+  },
+  {
+    "concept": "Paradygmaty, typy danych i zadania uczenia maszynowego",
+    "source": "wyk6 p.11",
+    "depends_on": [
+      "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)"
+    ]
+  },
+  {
+    "concept": "Partial Order Planning (POP) — planowanie częściowego porządku",
+    "source": "wyk4 p.7-8",
+    "depends_on": [
+      "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
+      "Paradygmat least commitment (najmniejszych zobowiązań)"
+    ]
+  },
+  {
+    "concept": "PDDL (Planning Domain Definition Language)",
+    "source": "wyk4 p.27",
+    "depends_on": [
+      "Deklaratywna reprezentacja problemu planowania",
+      "Język reprezentacji STRIPS (stan, cel, schemat akcji)"
+    ]
+  },
+  {
+    "concept": "Perspektywa formalna: graf skierowany, ścieżki i cykle",
+    "source": "wyk1 p.26",
+    "depends_on": []
+  },
+  {
+    "concept": "Pipeline'y w scikit-learn",
+    "source": "lec7 p.35",
+    "depends_on": [
+      "Framework scikit-learn"
+    ]
+  },
+  {
+    "concept": "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)",
+    "source": "wyk4 p.5",
+    "depends_on": [
+      "Operacyjna semantyka akcji STRIPS (precondition, add/delete list, aplikowalność)"
+    ]
+  },
+  {
+    "concept": "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki",
+    "source": "wyk4 p.38",
+    "depends_on": [
+      "Ograniczenia przeszukiwania przestrzeni stanów w planowaniu",
+      "Planowanie satisficing vs planowanie optymalne"
+    ]
+  },
+  {
+    "concept": "Planowanie satisficing vs planowanie optymalne",
+    "source": "wyk4 p.38",
+    "depends_on": [
+      "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)"
+    ]
+  },
+  {
+    "concept": "Pliki dziedzinowe i problemowe PDDL",
+    "source": "wyk4 p.27-28",
+    "depends_on": [
+      "PDDL (Planning Domain Definition Language)"
+    ]
+  },
+  {
+    "concept": "Podejście połączone: neurosymboliczne i generatywna SI",
+    "source": "wyk1 p.18; wyk5 p.27-29",
+    "depends_on": [
+      "Metody uczenia indukcyjnego",
+      "Metody wnioskowania dedukcyjnego",
+      "Rezolucja",
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Podobieństwo jako podstawa klasyfikacji",
+    "source": "lec7 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Podział metod rozwiązywania CSP",
+    "source": "wyk3 p.14",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP",
+      "Propagacja ograniczeń",
+      "Przeszukiwanie niepoinformowane (ślepe)"
+    ]
+  },
+  {
+    "concept": "Polityka (policy)",
+    "source": "lec10 p.7-9",
+    "depends_on": [
+      "Składniki agenta RL (polityka, funkcja wartości, model)"
+    ]
+  },
+  {
+    "concept": "Polityka zachłanna z estymacji wartości",
+    "source": "lec10 p.27",
+    "depends_on": [
+      "Tablicowa aproksymacja funkcji wartości",
+      "Wybór akcji ε-greedy"
+    ]
+  },
+  {
+    "concept": "Pomiar podobieństwa i odległości",
+    "source": "lec7 p.6",
+    "depends_on": [
+      "Reprezentacja wektorowa atrybut–wartość"
+    ]
+  },
+  {
+    "concept": "POP z obsługą zmiennych (wiązanie, nawrót, unifikacja preconditions/efektów)",
+    "source": "wyk4 p.16, p.22-23",
+    "depends_on": [
+      "Najbardziej ogólny unifikator (MGU)",
+      "Schemat algorytmu POP bez zmiennych",
+      "Unifikacja"
+    ]
+  },
+  {
+    "concept": "Porównanie chi-kwadrat i informacji wzajemnej",
+    "source": "wyk8 p.38",
+    "depends_on": [
+      "Selekcja cech — informacja wzajemna (MI)",
+      "Selekcja cech — test chi-kwadrat"
+    ]
+  },
+  {
+    "concept": "Porównanie modelu wielomianowego i dwumianowego NB",
+    "source": "wyk8 p.30-31",
+    "depends_on": [
+      "Estymacja parametrów modelu Bernoulli vs wielomianowego"
+    ]
+  },
+  {
+    "concept": "Predykat",
+    "source": "wyk5 p.7, p.16",
+    "depends_on": [
+      "Formuła atomowa (atom)",
+      "Term"
+    ]
+  },
+  {
+    "concept": "Problem horyzontu (horizon problem)",
+    "source": "wyk2 p.20",
+    "depends_on": [
+      "Algorytm Minimax",
+      "Funkcje heurystyczne i oceniające"
+    ]
+  },
+  {
+    "concept": "Problem ośmiu hetmanów jako CSP",
+    "source": "wyk3 p.2, p.11",
+    "depends_on": [
+      "CSP jako problem przeszukiwania",
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Problem przeszukiwania drzewa gry",
+    "source": "wyk2 p.8, p.11, p.15",
+    "depends_on": [
+      "Drzewo gry"
+    ]
+  },
+  {
+    "concept": "Problem spełniania ograniczeń (CSP)",
+    "source": "wyk3 p.2-3",
+    "depends_on": []
+  },
+  {
+    "concept": "Problem zerowych prawdopodobieństw w NB",
+    "source": "wyk8 p.16",
+    "depends_on": [
+      "Uczenie NB przez estymację MLE"
+    ]
+  },
+  {
+    "concept": "Problemy i inicjalizacja k-Means",
+    "source": "lec7 p.16",
+    "depends_on": [
+      "Grupowanie k-średnich (k-Means)",
+      "Problemy k-NN: nieistotne atrybuty i normalizacja"
+    ]
+  },
+  {
+    "concept": "Problemy i modyfikacje algorytmu ID3",
+    "source": "wyk6 p.43-45",
+    "depends_on": [
+      "Możliwości i ograniczenia algorytmu ID3",
+      "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
+    ]
+  },
+  {
+    "concept": "Problemy k-NN: nieistotne atrybuty i normalizacja",
+    "source": "lec7 p.8",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości",
+      "Reguła k najbliższych sąsiadów (k-NN)"
+    ]
+  },
+  {
+    "concept": "Problemy przeszukiwania niepoinformowanego (cykle i powroty)",
+    "source": "wyk1 p.41",
+    "depends_on": [
+      "Przeszukiwanie w głąb (Depth-First Search)",
+      "Przeszukiwanie wszerz (Breadth-First Search)"
+    ]
+  },
+  {
+    "concept": "Procedura REVISE",
+    "source": "wyk3 p.17",
+    "depends_on": [
+      "Algorytm AC-3"
+    ]
+  },
+  {
+    "concept": "Proces trenowania MLP",
+    "source": "lec9 p.11",
+    "depends_on": [
+      "Propagacja w przód w MLP"
+    ]
+  },
+  {
+    "concept": "Projektowanie heurystyk (relaksacja, kombinacja, uczenie)",
+    "source": "wyk1 p.50-51",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające",
+      "Heurystyki akceptowalne a optymalność przeszukiwania"
+    ]
+  },
+  {
+    "concept": "Propagacja dziedziny vs propagacja zakresu",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "Propagacja ograniczeń",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Propagacja ograniczeń",
+    "source": "wyk3 p.10, p.14-15",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Sprawdzanie w przód (forward checking)"
+    ]
+  },
+  {
+    "concept": "Propagacja w przód w MLP",
+    "source": "lec9 p.9-10",
+    "depends_on": [
+      "Architektura wielowarstwowego perceptrona (MLP)"
+    ]
+  },
+  {
+    "concept": "Propagacja wsteczna (backpropagation)",
+    "source": "lec9 p.14-16",
+    "depends_on": [
+      "Reguła łańcuchowa",
+      "Spadek gradientu (gradient descent)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie A* (f = g + h)",
+    "source": "wyk1 p.46-47",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające",
+      "Przeszukiwanie Best-First (zachłanne, Greedy Search)",
+      "Przeszukiwanie najniższego kosztu (Uniform-Cost Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie Best-First (zachłanne, Greedy Search)",
+    "source": "wyk1 p.45",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające",
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie chronologiczne (chronological backtracking)",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie heurystyczne ograniczone pamięciowo (IDA*, SMA*)",
+    "source": "wyk1 p.53-60",
+    "depends_on": [
+      "Iteracyjne przeszukiwanie w głąb (Iterative Deepening DFS)",
+      "Optymalność algorytmu A*",
+      "Przeszukiwanie A* (f = g + h)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie najniższego kosztu (Uniform-Cost Search)",
+    "source": "wyk1 p.40",
+    "depends_on": [
+      "Koszt ścieżki i optymalne rozwiązanie",
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie niepoinformowane (ślepe)",
+    "source": "wyk2 p.15; wyk3 p.4; wyk3 p.7",
+    "depends_on": [
+      "CSP jako problem przeszukiwania",
+      "Drzewo gry",
+      "Problem przeszukiwania drzewa gry",
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie progresyjne i regresyjne",
+    "source": "wyk4 p.38-39",
+    "depends_on": [
+      "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie symboliczne (BDD, zbiory stanów)",
+    "source": "wyk4 p.41",
+    "depends_on": [
+      "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie w głąb (Depth-First Search)",
+    "source": "wyk1 p.34-35",
+    "depends_on": [
+      "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie wszerz (Breadth-First Search)",
+    "source": "wyk1 p.37-38",
+    "depends_on": [
+      "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie z nawrotami (backtracking)",
+    "source": "wyk3 p.7-9; wyk3 p.8",
+    "depends_on": [
+      "Przeszukiwanie niepoinformowane (ślepe)"
+    ]
+  },
+  {
+    "concept": "Przycinanie drzew decyzyjnych",
+    "source": "wyk6 p.49-51; wyk6 p.58",
+    "depends_on": [
+      "Algorytm C4.5 – rozszerzenia względem ID3",
+      "Kluczowe elementy uczenia drzew (dobór atrybutu, zatrzymanie, obcinanie)",
+      "Nadmierne dopasowanie (overfitting)"
+    ]
+  },
+  {
+    "concept": "Przykład ID3: klasyfikacja Play Tennis",
+    "source": "wyk6 p.20-21,34-38",
+    "depends_on": [
+      "Algorytm ID3",
+      "Zysk informacyjny (Information Gain)"
+    ]
+  },
+  {
+    "concept": "Przykład klasyfikacji relewantności (P(tk|R), P(tk|NR))",
+    "source": "wyk8 p.2",
+    "depends_on": [
+      "Indukcja",
+      "Uczenie nadzorowane (klasyfikacja)"
+    ]
+  },
+  {
+    "concept": "Przykład klasyfikacji tekstu MLP",
+    "source": "lec9 p.17",
+    "depends_on": [
+      "Propagacja wsteczna (backpropagation)",
+      "Warstwa wyjściowa Softmax"
+    ]
+  },
+  {
+    "concept": "Przykład kolorowania mapy Australii",
+    "source": "wyk3 p.3, p.5",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Problem spełniania ograniczeń (CSP)",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Przykład PDDL: robot przenoszący piłeczki między pokojami",
+    "source": "wyk4 p.29-34",
+    "depends_on": [
+      "Pliki dziedzinowe i problemowe PDDL"
+    ]
+  },
+  {
+    "concept": "Przykład POP: agent robiący zakupy",
+    "source": "wyk4 p.9-12",
+    "depends_on": [
+      "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe",
+      "Spójny plan częściowy (brak cykli, brak konfliktów, brak otwartych preconditions)"
+    ]
+  },
+  {
+    "concept": "Przykłady propagacji dziedzin",
+    "source": "wyk3 p.18",
+    "depends_on": [
+      "Propagacja ograniczeń"
+    ]
+  },
+  {
+    "concept": "Przykłady systemów dedukcyjnych (MYCIN, Deep Blue, Systran)",
+    "source": "wyk1 p.15",
+    "depends_on": [
+      "Metody wnioskowania dedukcyjnego"
+    ]
+  },
+  {
+    "concept": "Przykłady systemów uczących się (T, P, E)",
+    "source": "wyk6 p.4",
+    "depends_on": [
+      "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)"
+    ]
+  },
+  {
+    "concept": "Pułapki selekcji cech (wyciek danych testowych)",
+    "source": "wyk8 p.41",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)",
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
+    ]
+  },
+  {
+    "concept": "Rachunek sytuacji jako semantyka STRIPS",
+    "source": "wyk4 p.5",
+    "depends_on": [
+      "Język reprezentacji STRIPS (stan, cel, schemat akcji)"
+    ]
+  },
+  {
+    "concept": "Redukcja grafu do postaci drzewa",
+    "source": "wyk3 p.25",
+    "depends_on": [
+      "CSP o strukturze drzewowej"
+    ]
+  },
+  {
+    "concept": "Reguła Bayesa",
+    "source": "wyk8 p.3, p.9",
+    "depends_on": []
+  },
+  {
+    "concept": "Reguła k najbliższych sąsiadów (k-NN)",
+    "source": "lec7 p.4-5",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości",
+      "Rozumowanie oparte na przypadkach (uczenie instancyjne)"
+    ]
+  },
+  {
+    "concept": "Reguła łańcuchowa",
+    "source": "lec9 p.13",
+    "depends_on": [
+      "Graf obliczeniowy"
+    ]
+  },
+  {
+    "concept": "Rekurencyjne sieci neuronowe (RNN)",
+    "source": "lec9 p.39",
+    "depends_on": [
+      "Architektura wielowarstwowego perceptrona (MLP)"
+    ]
+  },
+  {
+    "concept": "Relacje binarne i wyższych rzędów",
+    "source": "wyk5 p.32",
+    "depends_on": [
+      "Reprezentacja wiedzy trójkami O-A-V"
+    ]
+  },
+  {
+    "concept": "Relacje w sieciach semanticznych (has, has-part, is-a, instance)",
+    "source": "wyk5 p.35",
+    "depends_on": [
+      "Sieci semantyczne"
+    ]
+  },
+  {
+    "concept": "Relaksacja efektów negatywnych (delete relaxation)",
+    "source": "wyk4 p.42",
+    "depends_on": [
+      "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
+      "Operacyjna semantyka akcji STRIPS (precondition, add/delete list, aplikowalność)"
+    ]
+  },
+  {
+    "concept": "Reprezentacja faktów jako predykatów",
+    "source": "wyk5 p.16",
+    "depends_on": [
+      "Predykat"
+    ]
+  },
+  {
+    "concept": "Reprezentacja wektorowa atrybut–wartość",
+    "source": "lec7 p.2-3",
+    "depends_on": [
+      "Podobieństwo jako podstawa klasyfikacji"
+    ]
+  },
+  {
+    "concept": "Reprezentacja wiedzy trójkami O-A-V",
+    "source": "wyk5 p.31",
+    "depends_on": []
+  },
+  {
+    "concept": "Rezolucja",
+    "source": "wyk5 p.19-21",
+    "depends_on": [
+      "Dowód przez zaprzeczenie",
+      "Implikacja logiczna",
+      "Klauzula"
+    ]
+  },
+  {
+    "concept": "RNN do klasyfikacji sekwencji",
+    "source": "lec9 p.41",
+    "depends_on": [
+      "Rekurencyjne sieci neuronowe (RNN)"
+    ]
+  },
+  {
+    "concept": "RNN jako model językowy",
+    "source": "lec9 p.40",
+    "depends_on": [
+      "Osadzenia słów (word embeddings)",
+      "Rekurencyjne sieci neuronowe (RNN)"
+    ]
+  },
+  {
+    "concept": "Rozszerzenia PDDL (typy, efekty warunkowe, forall, koszty akcji)",
+    "source": "wyk4 p.36-37",
+    "depends_on": [
+      "Ograniczenia STRIPS vs rozszerzenia ADL",
+      "PDDL (Planning Domain Definition Language)"
+    ]
+  },
+  {
+    "concept": "Rozszerzone pojęcie osiągania warunku pre w POP ze zmiennymi",
+    "source": "wyk4 p.21",
+    "depends_on": [
+      "Możliwe zagrożenia przy zmiennych wolnych w POP",
+      "POP z obsługą zmiennych (wiązanie, nawrót, unifikacja preconditions/efektów)"
+    ]
+  },
+  {
+    "concept": "Rozumowanie oparte na przypadkach (uczenie instancyjne)",
+    "source": "lec7 p.2",
+    "depends_on": [
+      "Podobieństwo jako podstawa klasyfikacji"
+    ]
+  },
+  {
+    "concept": "Rozwiązania problemów gradientów",
+    "source": "lec9 p.23-24",
+    "depends_on": [
+      "Funkcje aktywacji",
+      "Zanikające i eksplodujące gradienty"
+    ]
+  },
+  {
+    "concept": "Ruchy eksploracyjne",
+    "source": "lec10 p.22,27",
+    "depends_on": [
+      "Kółko i krzyżyk jako przykład RL",
+      "Polityka (policy)"
+    ]
+  },
+  {
+    "concept": "SAT Planning (kodowanie planu jako problemu CNF)",
+    "source": "wyk4 p.40",
+    "depends_on": [
+      "Planowanie jako przeszukiwanie przestrzeni stanów — główne techniki"
+    ]
+  },
+  {
+    "concept": "Schemat algorytmu POP bez zmiennych",
+    "source": "wyk4 p.14-15",
+    "depends_on": [
+      "Spójny plan częściowy (brak cykli, brak konfliktów, brak otwartych preconditions)",
+      "Zagrożenia (threats) i ochrona powiązań przyczynowych (demotion, promotion)"
+    ]
+  },
+  {
+    "concept": "Schemat algorytmu uczenia drzewa decyzyjnego",
+    "source": "wyk6 p.25-26",
+    "depends_on": [
+      "Drzewa decyzyjne – wprowadzenie i zastosowania",
+      "Uczenie nadzorowane (klasyfikacja)"
+    ]
+  },
+  {
+    "concept": "Schematy grupowania hierarchicznego",
+    "source": "lec7 p.18",
+    "depends_on": [
+      "Zadania analizy skupień"
+    ]
+  },
+  {
+    "concept": "Selekcja cech dla NB (różnice Bernoulli vs wielomianowy)",
+    "source": "wyk8 p.40",
+    "depends_on": [
+      "Model wielomianowy NB",
+      "Model wielowartościowy dwumianowy NB",
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Selekcja cech — cele (wysoka wymiarowość, overfitting)",
+    "source": "wyk8 p.32",
+    "depends_on": [
+      "Uczenie nadzorowane (klasyfikacja)"
+    ]
+  },
+  {
+    "concept": "Selekcja cech — informacja wzajemna (MI)",
+    "source": "wyk8 p.36-37",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Selekcja cech — test chi-kwadrat",
+    "source": "wyk8 p.33-35",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Sieci LSTM",
+    "source": "lec9 p.45-47",
+    "depends_on": [
+      "Rekurencyjne sieci neuronowe (RNN)",
+      "Zanikające i eksplodujące gradienty"
+    ]
+  },
+  {
+    "concept": "Sieci semantyczne",
+    "source": "wyk5 p.33",
+    "depends_on": [
+      "Relacje binarne i wyższych rzędów"
+    ]
+  },
+  {
+    "concept": "Sieć encoder-decoder",
+    "source": "lec9 p.48",
+    "depends_on": [
+      "Rekurencyjne sieci neuronowe (RNN)"
+    ]
+  },
+  {
+    "concept": "Sieć wnioskowania",
+    "source": "wyk5 p.9-10",
+    "depends_on": [
+      "Dopasowanie symboliczne (matching)",
+      "Wnioskowanie dedukcyjne z reguł (top-down)"
+    ]
+  },
+  {
+    "concept": "Silna k-spójność",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "k-spójność"
+    ]
+  },
+  {
+    "concept": "Składniki agenta RL (polityka, funkcja wartości, model)",
+    "source": "lec10 p.6",
+    "depends_on": [
+      "Uczenie agenta w warunkach niepewności"
+    ]
+  },
+  {
+    "concept": "Składniki przestrzeni stanów",
+    "source": "wyk1 p.29",
+    "depends_on": [
+      "Formalizacja problemu jako przestrzeń stanów",
+      "Perspektywa formalna: graf skierowany, ścieżki i cykle"
+    ]
+  },
+  {
+    "concept": "Spadek gradientu (gradient descent)",
+    "source": "lec9 p.11,15",
+    "depends_on": [
+      "Funkcja straty"
+    ]
+  },
+  {
+    "concept": "Splot (konwolucja 1D i 2D)",
+    "source": "lec9 p.26-27",
+    "depends_on": [
+      "Architektura wielowarstwowego perceptrona (MLP)"
+    ]
+  },
+  {
+    "concept": "Sprawdzanie w przód (forward checking)",
+    "source": "wyk3 p.7, p.10, p.14",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Spójność wyższego rzędu",
+    "source": "wyk3 p.10",
+    "depends_on": [
+      "Spójność łukowa (arc consistency)"
+    ]
+  },
+  {
+    "concept": "Spójność łukowa (arc consistency)",
+    "source": "wyk3 p.7, p.10, p.15",
+    "depends_on": [
+      "Graf ograniczeń (constraint graph)",
+      "Ograniczenia binarne",
+      "Propagacja ograniczeń"
+    ]
+  },
+  {
+    "concept": "Spójny plan częściowy (brak cykli, brak konfliktów, brak otwartych preconditions)",
+    "source": "wyk4 p.8",
+    "depends_on": [
+      "Otwarte warunki wstępne i konflikty w planie częściowym"
+    ]
+  },
+  {
+    "concept": "Stabilne i niestabilne propagatory",
+    "source": "wyk3 p.18-19",
+    "depends_on": [
+      "Propagacja ograniczeń",
+      "Przykłady propagacji dziedzin"
+    ]
+  },
+  {
+    "concept": "Stabilne pozycje i przeszukiwanie quiescence",
+    "source": "wyk2 p.20",
+    "depends_on": [
+      "Algorytm Minimax",
+      "Problem horyzontu (horizon problem)"
+    ]
+  },
+  {
+    "concept": "Stochastyczne modele językowe",
+    "source": "wyk8 p.18",
+    "depends_on": []
+  },
+  {
+    "concept": "Strategia gry",
+    "source": "wyk2 p.2",
+    "depends_on": [
+      "Definicja gry"
+    ]
+  },
+  {
+    "concept": "Strategia wygrywająca i pojęcie posunięcia",
+    "source": "wyk2 p.14",
+    "depends_on": [
+      "Drzewo gry",
+      "Strategia gry"
+    ]
+  },
+  {
+    "concept": "Strategie dekodowania autoregresywnego",
+    "source": "lec9 p.71-72",
+    "depends_on": [
+      "GPT (Generative Pre-Trained Transformer)"
+    ]
+  },
+  {
+    "concept": "Strategie przeszukiwania (niepoinformowane i poinformowane)",
+    "source": "wyk1 p.32",
+    "depends_on": [
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Substytucja",
+    "source": "wyk5 p.22",
+    "depends_on": [
+      "Formuła dobrze zbudowana (WFF)",
+      "Predykat"
+    ]
+  },
+  {
+    "concept": "System planujący Fast Downward Stone Soup (optimal, A*, portfolio)",
+    "source": "wyk4 p.45",
+    "depends_on": [
+      "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
+      "Planowanie satisficing vs planowanie optymalne"
+    ]
+  },
+  {
+    "concept": "System planujący FF (satisficing, forward search, enforced hill-climbing)",
+    "source": "wyk4 p.43",
+    "depends_on": [
+      "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
+      "Planowanie satisficing vs planowanie optymalne",
+      "Relaksacja efektów negatywnych (delete relaxation)"
+    ]
+  },
+  {
+    "concept": "System planujący LAMA (Weighted A*, FF + landmark heuristic)",
+    "source": "wyk4 p.44",
+    "depends_on": [
+      "Heurystyki planowania (delete relaxation, abstrakcja, landmarks, network flows)",
+      "System planujący FF (satisficing, forward search, enforced hill-climbing)"
+    ]
+  },
+  {
+    "concept": "System WEKA",
+    "source": "lec7 p.25",
+    "depends_on": [
+      "Frameworki uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Słabości implikacji",
+    "source": "wyk5 p.4",
+    "depends_on": [
+      "Implikacja logiczna"
+    ]
+  },
+  {
+    "concept": "Tablica relacji",
+    "source": "wyk5 p.32",
+    "depends_on": [
+      "Relacje binarne i wyższych rzędów"
+    ]
+  },
+  {
+    "concept": "Tablica trójkątna do katalogowania planów częściowych",
+    "source": "wyk4 p.24-26",
+    "depends_on": [
+      "Język reprezentacji STRIPS (stan, cel, schemat akcji)",
+      "Plan jako spójna sekwencja akcji (rozwiązanie zadania planowania)"
+    ]
+  },
+  {
+    "concept": "Tablicowa aproksymacja funkcji wartości",
+    "source": "lec10 p.26",
+    "depends_on": [
+      "Funkcja wartości stanu",
+      "Kółko i krzyżyk jako przykład RL"
+    ]
+  },
+  {
+    "concept": "Techniki regularyzacji",
+    "source": "lec9 p.19",
+    "depends_on": [
+      "Nadmierne dopasowanie (overfitting)"
+    ]
+  },
+  {
+    "concept": "Term",
+    "source": "wyk5 p.6-7",
+    "depends_on": []
+  },
+  {
+    "concept": "Test Turinga",
+    "source": "wyk1 p.20",
+    "depends_on": [
+      "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
+    ]
+  },
+  {
+    "concept": "Test występowania (occurs check) w unifikacji",
+    "source": "wyk4 p.17",
+    "depends_on": [
+      "Unifikacja"
+    ]
+  },
+  {
+    "concept": "Testy nierównościowe i obsługa atrybutów numerycznych w C4.5",
+    "source": "wyk6 p.54,57",
+    "depends_on": [
+      "Algorytm C4.5 – rozszerzenia względem ID3",
+      "Atrybuty o wartościach ciągłych (wybór progu podziału)"
+    ]
+  },
+  {
+    "concept": "Transformatory i multi-head attention",
+    "source": "lec9 p.52",
+    "depends_on": [
+      "Mechanizm uwagi (attention)"
+    ]
+  },
+  {
+    "concept": "Typy problemów (pojedynczego stanu, wielu stanów, niepewności)",
+    "source": "wyk1 p.23",
+    "depends_on": [
+      "Typy środowisk agenta (dostępność, determinizm, epizodyczność, dynamika, dyskretność)"
+    ]
+  },
+  {
+    "concept": "Typy więzów (unarne, binarne, wyższej krotności)",
+    "source": "wyk3 p.14",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Typy środowisk agenta (dostępność, determinizm, epizodyczność, dynamika, dyskretność)",
+    "source": "wyk1 p.22",
+    "depends_on": [
+      "Inteligentny agent rozwiązujący problemy"
+    ]
+  },
+  {
+    "concept": "Uczenie agenta w warunkach niepewności",
+    "source": "lec10 p.5",
+    "depends_on": [
+      "Uczenie ze wzmocnieniem a inne paradygmaty ML"
+    ]
+  },
+  {
+    "concept": "Uczenie aproksymacji funkcji (regresja)",
+    "source": "wyk6 p.14",
+    "depends_on": [
+      "Paradygmaty, typy danych i zadania uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Uczenie bez nadzoru",
+    "source": "lec7 p.12; wyk6 p.13",
+    "depends_on": [
+      "Paradygmaty, typy danych i zadania uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Uczenie nadzorowane (klasyfikacja)",
+    "source": "wyk6 p.12; wyk6 p.22; wyk8 p.2, p.4; wyk8 p.7",
+    "depends_on": [
+      "Paradygmaty, typy danych i zadania uczenia maszynowego",
+      "Uczenie pojęć",
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
+    ]
+  },
+  {
+    "concept": "Uczenie NB przez estymację MLE",
+    "source": "wyk8 p.15",
+    "depends_on": [
+      "Estymacja maksymalnej wiarygodności (MLE)",
+      "Naiwny klasyfikator bayesowski (NB)"
+    ]
+  },
+  {
+    "concept": "Uczenie pojęć",
+    "source": "wyk6 p.10,12",
+    "depends_on": [
+      "Indukcja"
+    ]
+  },
+  {
+    "concept": "Uczenie różnic czasowych (TD)",
+    "source": "lec10 p.15,25",
+    "depends_on": [
+      "Estymacja funkcji wartości"
+    ]
+  },
+  {
+    "concept": "Uczenie się",
+    "source": "wyk6 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Uczenie się więzów (constraint learning)",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Conflict-directed backjumping"
+    ]
+  },
+  {
+    "concept": "Uczenie się ze wzajemnego oddziaływania ze środowiskiem",
+    "source": "lec10 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Uczenie ze wzmocnieniem a inne paradygmaty ML",
+    "source": "lec10 p.4",
+    "depends_on": [
+      "Cel uczenia ze wzmocnieniem"
+    ]
+  },
+  {
+    "concept": "Unifikacja",
+    "source": "wyk4 p.17-19; wyk5 p.22-23",
+    "depends_on": [
+      "Formuła dobrze zbudowana (WFF)",
+      "Predykat",
+      "Substytucja"
+    ]
+  },
+  {
+    "concept": "Unifikacja struktur danych (drzewa, listy Prolog)",
+    "source": "wyk4 p.19",
+    "depends_on": [
+      "Unifikacja"
+    ]
+  },
+  {
+    "concept": "Warstwa wyjściowa Softmax",
+    "source": "lec9 p.9",
+    "depends_on": [
+      "Propagacja w przód w MLP"
+    ]
+  },
+  {
+    "concept": "Wartościowanie spójne i kompletne",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Ważone najbliższe sąsiedztwo",
+    "source": "lec7 p.10",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości",
+      "Reguła k najbliższych sąsiadów (k-NN)"
+    ]
+  },
+  {
+    "concept": "Wersje i ewolucja PDDL (1.2, 2.1, 2.2, 3, PPDDL, PDDL+)",
+    "source": "wyk4 p.35",
+    "depends_on": [
+      "PDDL (Planning Domain Definition Language)"
+    ]
+  },
+  {
+    "concept": "Wielowymiarowy model dwumianowy (Bernoulli)",
+    "source": "wyk8 p.14",
+    "depends_on": [
+      "Założenie warunkowej niezależności (naiwność Bayesa)"
+    ]
+  },
+  {
+    "concept": "Wnioskowanie",
+    "source": "wyk5 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Wnioskowanie dedukcyjne z reguł (top-down)",
+    "source": "wyk5 p.5, p.8",
+    "depends_on": [
+      "Dedukcja",
+      "Implikacja logiczna",
+      "Klauzula Hornowska",
+      "Modus Ponens"
+    ]
+  },
+  {
+    "concept": "Wnioskowanie o obwodach logicznych (przykład predykatowy)",
+    "source": "wyk5 p.24",
+    "depends_on": [
+      "Dedukcja",
+      "Formuła dobrze zbudowana (WFF)",
+      "Predykat"
+    ]
+  },
+  {
+    "concept": "Współczynnik rozgałęzienia (do przodu i wstecz)",
+    "source": "wyk1 p.28; wyk2 p.10, p.15",
+    "depends_on": [
+      "Drzewo jako skierowany graf acykliczny",
+      "Formalizacja problemu jako przestrzeń stanów"
+    ]
+  },
+  {
+    "concept": "Wybór akcji ε-greedy",
+    "source": "lec10 p.20,27",
+    "depends_on": [
+      "Model środowiska i planowanie w RL",
+      "Polityka (policy)"
+    ]
+  },
+  {
+    "concept": "Wybór argumentów predykatu",
+    "source": "wyk5 p.17-18",
+    "depends_on": [
+      "Reprezentacja faktów jako predykatów"
+    ]
+  },
+  {
+    "concept": "Wygładzanie Laplace'a (add-one smoothing)",
+    "source": "wyk8 p.17",
+    "depends_on": [
+      "Problem zerowych prawdopodobieństw w NB"
+    ]
+  },
+  {
+    "concept": "Wygładzanie vs nadmierne dopasowanie",
+    "source": "wyk8 p.17",
+    "depends_on": [
+      "Wygładzanie Laplace'a (add-one smoothing)"
+    ]
+  },
+  {
+    "concept": "Względny zysk informacyjny (gain ratio)",
+    "source": "wyk6 p.56",
+    "depends_on": [
+      "Algorytm C4.5 – rozszerzenia względem ID3",
+      "Zysk informacyjny (Information Gain)"
+    ]
+  },
+  {
+    "concept": "Węzły MAX i MIN w drzewie Minimax",
+    "source": "wyk2 p.17, p.21",
+    "depends_on": [
+      "Algorytm Minimax"
+    ]
+  },
+  {
+    "concept": "Własności (relacje pierwszego rzędu)",
+    "source": "wyk5 p.31",
+    "depends_on": [
+      "Reprezentacja wiedzy trójkami O-A-V"
+    ]
+  },
+  {
+    "concept": "Zadania analizy skupień",
+    "source": "lec7 p.13",
+    "depends_on": [
+      "Pomiar podobieństwa i odległości",
+      "Uczenie bez nadzoru"
+    ]
+  },
+  {
+    "concept": "Zadania graczy w grach",
+    "source": "wyk2 p.3",
+    "depends_on": [
+      "Definicja gry"
+    ]
+  },
+  {
+    "concept": "Zagrożenia (threats) i ochrona powiązań przyczynowych (demotion, promotion)",
+    "source": "wyk4 p.13",
+    "depends_on": [
+      "Elementy planu częściowego: akcje Start/Finish, ograniczenia linearności, powiązania przyczynowe"
+    ]
+  },
+  {
+    "concept": "Zagrożenia płynące ze sztucznej inteligencji",
+    "source": "wyk1 p.12",
+    "depends_on": []
+  },
+  {
+    "concept": "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)",
+    "source": "wyk6 p.24",
+    "depends_on": [
+      "Założenia i problemy rozwiązywane przez drzewa decyzyjne"
+    ]
+  },
+  {
+    "concept": "Zanikające i eksplodujące gradienty",
+    "source": "lec9 p.22",
+    "depends_on": [
+      "Propagacja wsteczna (backpropagation)"
+    ]
+  },
+  {
+    "concept": "Zastosowania algorytmów ewolucyjnych w grach",
+    "source": "wyk2 p.27",
+    "depends_on": [
+      "Funkcje heurystyczne i oceniające"
+    ]
+  },
+  {
+    "concept": "Zastosowania przeszukiwania heurystycznego (A*)",
+    "source": "wyk1 p.61",
+    "depends_on": [
+      "Przeszukiwanie A* (f = g + h)"
+    ]
+  },
+  {
+    "concept": "Założenia i problemy rozwiązywane przez drzewa decyzyjne",
+    "source": "wyk6 p.23",
+    "depends_on": [
+      "Drzewa decyzyjne – wprowadzenie i zastosowania"
+    ]
+  },
+  {
+    "concept": "Założenie warunkowej niezależności (naiwność Bayesa)",
+    "source": "wyk8 p.13",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)"
+    ]
+  },
+  {
+    "concept": "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa",
+    "source": "wyk6 p.16; wyk6 p.46; wyk8 p.4",
+    "depends_on": [
+      "Definicja maszynowego uczenia (doświadczenie, zadanie, wydajność)"
+    ]
+  },
+  {
+    "concept": "Ocena działania modelu uczenia maszynowego",
+    "source": "wyk6 p.46",
+    "depends_on": [
+      "Drzewa decyzyjne – wprowadzenie i zastosowania",
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
+    ]
+  },
+  {
+    "concept": "Zbiór danych ImageNet",
+    "source": "lec9 p.29-31",
+    "depends_on": [
+      "Konwolucyjne sieci neuronowe (CNN)"
+    ]
+  },
+  {
+    "concept": "Zmienne i dziedziny w CSP",
+    "source": "wyk3 p.4",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Zysk informacyjny (Information Gain)",
+    "source": "wyk6 p.33",
+    "depends_on": [
+      "Entropia jako miara niejednorodności zbioru przykładów"
+    ]
+  },
+  {
+    "concept": "Złożoność algorytmów spójności łukowej (AC-3, AC-4)",
+    "source": "wyk3 p.15",
+    "depends_on": [
+      "Algorytm AC-3"
+    ]
+  },
+  {
+    "concept": "Złożoność czasowa NB",
+    "source": "wyk8 p.25",
+    "depends_on": [
+      "Algorytm klasyfikacji NB",
+      "Algorytm uczenia NB (słownik, P(cj), P(w|cj))"
+    ]
+  },
+  {
+    "concept": "Złożoność i kolejność rozwijania węzłów w alfa-beta",
+    "source": "wyk2 p.26",
+    "depends_on": [
+      "Obcinanie alfa-beta (Alpha-Beta pruning)"
+    ]
+  }
+]
