@@ -1,0 +1,261 @@
+[
+  {
+    "concept": "Uczenie się (czy charakterystyka zmiany opartej na doświadczeniu)",
+    "source": "wyk6 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Definicja maszynowego uczenia (E, P, T)",
+    "source": "wyk6 p.3",
+    "depends_on": [
+      "Uczenie się (czy charakterystyka zmiany opartej na doświadczeniu)"
+    ]
+  },
+  {
+    "concept": "Przykłady systemów uczących się (T, P, E)",
+    "source": "wyk6 p.4",
+    "depends_on": [
+      "Definicja maszynowego uczenia (E, P, T)"
+    ]
+  },
+  {
+    "concept": "Dedukcja (wnioskowanie od ogółu do szczegółu)",
+    "source": "wyk6 p.8",
+    "depends_on": []
+  },
+  {
+    "concept": "Indukcja (wnioskowanie od szczegółu do ogółu)",
+    "source": "wyk6 p.5-7,9",
+    "depends_on": [
+      "Dedukcja (wnioskowanie od ogółu do szczegółu)"
+    ]
+  },
+  {
+    "concept": "Uczenie pojęć (concept learning)",
+    "source": "wyk6 p.10,12",
+    "depends_on": [
+      "Indukcja (wnioskowanie od szczegółu do ogółu)"
+    ]
+  },
+  {
+    "concept": "Paradygmaty, typy danych i zadania uczenia maszynowego",
+    "source": "wyk6 p.11",
+    "depends_on": [
+      "Definicja maszynowego uczenia (E, P, T)"
+    ]
+  },
+  {
+    "concept": "Uczenie pojęć z nadzorem (klasyfikacja dwuklasowa i wieloklasowa)",
+    "source": "wyk6 p.12",
+    "depends_on": [
+      "Uczenie pojęć (concept learning)",
+      "Paradygmaty, typy danych i zadania uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Tworzenie pojęć bez nadzoru (grupowanie)",
+    "source": "wyk6 p.13",
+    "depends_on": [
+      "Paradygmaty, typy danych i zadania uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Uczenie aproksymacji funkcji (regresja)",
+    "source": "wyk6 p.14",
+    "depends_on": [
+      "Paradygmaty, typy danych i zadania uczenia maszynowego"
+    ]
+  },
+  {
+    "concept": "Obciążenie indukcyjne (inductive bias)",
+    "source": "wyk6 p.15",
+    "depends_on": [
+      "Indukcja (wnioskowanie od szczegółu do ogółu)"
+    ]
+  },
+  {
+    "concept": "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa",
+    "source": "wyk6 p.16",
+    "depends_on": [
+      "Definicja maszynowego uczenia (E, P, T)"
+    ]
+  },
+  {
+    "concept": "Hipoteza indukcyjnego uczenia (uogólnianie poza zbiór uczący)",
+    "source": "wyk6 p.17",
+    "depends_on": [
+      "Obciążenie indukcyjne (inductive bias)",
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
+    ]
+  },
+  {
+    "concept": "Drzewa decyzyjne – wprowadzenie i zastosowania",
+    "source": "wyk6 p.19",
+    "depends_on": [
+      "Uczenie pojęć z nadzorem (klasyfikacja dwuklasowa i wieloklasowa)",
+      "Indukcja (wnioskowanie od szczegółu do ogółu)"
+    ]
+  },
+  {
+    "concept": "Klasyfikacja (wnioskowanie) drzewem decyzyjnym",
+    "source": "wyk6 p.22",
+    "depends_on": [
+      "Drzewa decyzyjne – wprowadzenie i zastosowania"
+    ]
+  },
+  {
+    "concept": "Założenia i problemy rozwiązywane przez drzewa decyzyjne",
+    "source": "wyk6 p.23",
+    "depends_on": [
+      "Drzewa decyzyjne – wprowadzenie i zastosowania"
+    ]
+  },
+  {
+    "concept": "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)",
+    "source": "wyk6 p.24",
+    "depends_on": [
+      "Założenia i problemy rozwiązywane przez drzewa decyzyjne"
+    ]
+  },
+  {
+    "concept": "Schemat algorytmu uczenia drzewa decyzyjnego",
+    "source": "wyk6 p.25-26",
+    "depends_on": [
+      "Drzewa decyzyjne – wprowadzenie i zastosowania",
+      "Klasyfikacja (wnioskowanie) drzewem decyzyjnym"
+    ]
+  },
+  {
+    "concept": "Kluczowe elementy uczenia drzew (dobór atrybutu, zatrzymanie, obcinanie)",
+    "source": "wyk6 p.27",
+    "depends_on": [
+      "Schemat algorytmu uczenia drzewa decyzyjnego"
+    ]
+  },
+  {
+    "concept": "Algorytm ID3",
+    "source": "wyk6 p.28-29",
+    "depends_on": [
+      "Schemat algorytmu uczenia drzewa decyzyjnego"
+    ]
+  },
+  {
+    "concept": "Entropia jako miara niejednorodności zbioru przykładów",
+    "source": "wyk6 p.30-32",
+    "depends_on": [
+      "Algorytm ID3"
+    ]
+  },
+  {
+    "concept": "Zysk informacyjny (Information Gain)",
+    "source": "wyk6 p.33",
+    "depends_on": [
+      "Entropia jako miara niejednorodności zbioru przykładów"
+    ]
+  },
+  {
+    "concept": "Przykład ID3: klasyfikacja Play Tennis",
+    "source": "wyk6 p.20-21,34-38",
+    "depends_on": [
+      "Algorytm ID3",
+      "Zysk informacyjny (Information Gain)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie przestrzeni hipotez w ID3 (hill-climbing)",
+    "source": "wyk6 p.39-40",
+    "depends_on": [
+      "Algorytm ID3",
+      "Zysk informacyjny (Information Gain)"
+    ]
+  },
+  {
+    "concept": "Możliwości i ograniczenia algorytmu ID3",
+    "source": "wyk6 p.41-42",
+    "depends_on": [
+      "Algorytm ID3",
+      "Przeszukiwanie przestrzeni hipotez w ID3 (hill-climbing)",
+      "Obciążenie indukcyjne (inductive bias)"
+    ]
+  },
+  {
+    "concept": "Problemy i modyfikacje algorytmu ID3",
+    "source": "wyk6 p.43-45",
+    "depends_on": [
+      "Możliwości i ograniczenia algorytmu ID3",
+      "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
+    ]
+  },
+  {
+    "concept": "Ocena działania drzewa decyzyjnego (podział danych trening/test/walidacja)",
+    "source": "wyk6 p.46",
+    "depends_on": [
+      "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa",
+      "Drzewa decyzyjne – wprowadzenie i zastosowania"
+    ]
+  },
+  {
+    "concept": "Nadmierne dopasowanie (overfitting) drzew decyzyjnych",
+    "source": "wyk6 p.47-48",
+    "depends_on": [
+      "Ocena działania drzewa decyzyjnego (podział danych trening/test/walidacja)",
+      "Hipoteza indukcyjnego uczenia (uogólnianie poza zbiór uczący)"
+    ]
+  },
+  {
+    "concept": "Przycinanie drzew (pre-pruning i post-pruning)",
+    "source": "wyk6 p.49-51",
+    "depends_on": [
+      "Nadmierne dopasowanie (overfitting) drzew decyzyjnych",
+      "Kluczowe elementy uczenia drzew (dobór atrybutu, zatrzymanie, obcinanie)"
+    ]
+  },
+  {
+    "concept": "Atrybuty o wartościach ciągłych (wybór progu podziału)",
+    "source": "wyk6 p.52",
+    "depends_on": [
+      "Zysk informacyjny (Information Gain)",
+      "Algorytm ID3"
+    ]
+  },
+  {
+    "concept": "Algorytm C4.5 – rozszerzenia względem ID3",
+    "source": "wyk6 p.53,55",
+    "depends_on": [
+      "Algorytm ID3",
+      "Problemy i modyfikacje algorytmu ID3"
+    ]
+  },
+  {
+    "concept": "Testy nierównościowe i obsługa atrybutów numerycznych w C4.5",
+    "source": "wyk6 p.54,57",
+    "depends_on": [
+      "Algorytm C4.5 – rozszerzenia względem ID3",
+      "Atrybuty o wartościach ciągłych (wybór progu podziału)"
+    ]
+  },
+  {
+    "concept": "Względny zysk informacyjny (gain ratio)",
+    "source": "wyk6 p.56",
+    "depends_on": [
+      "Zysk informacyjny (Information Gain)",
+      "Algorytm C4.5 – rozszerzenia względem ID3"
+    ]
+  },
+  {
+    "concept": "Przycinanie drzewa w algorytmie C4.5",
+    "source": "wyk6 p.58",
+    "depends_on": [
+      "Przycinanie drzew (pre-pruning i post-pruning)",
+      "Algorytm C4.5 – rozszerzenia względem ID3"
+    ]
+  },
+  {
+    "concept": "Obsługa brakujących wartości atrybutów w C4.5",
+    "source": "wyk6 p.59",
+    "depends_on": [
+      "Algorytm C4.5 – rozszerzenia względem ID3",
+      "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
+    ]
+  }
+]

@@ -1,0 +1,260 @@
+[
+  {
+    "concept": "Wnioskowanie",
+    "source": "wyk5 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Dedukcja",
+    "source": "wyk5 p.2, p.5",
+    "depends_on": [
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Indukcja",
+    "source": "wyk5 p.2, p.25",
+    "depends_on": [
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Abdukcja",
+    "source": "wyk5 p.2, p.26",
+    "depends_on": [
+      "Wnioskowanie",
+      "Implikacja logiczna"
+    ]
+  },
+  {
+    "concept": "Implikacja logiczna",
+    "source": "wyk5 p.3-4",
+    "depends_on": [
+      "Wnioskowanie"
+    ]
+  },
+  {
+    "concept": "Modus Ponens",
+    "source": "wyk5 p.3",
+    "depends_on": [
+      "Implikacja logiczna"
+    ]
+  },
+  {
+    "concept": "Słabości implikacji",
+    "source": "wyk5 p.4",
+    "depends_on": [
+      "Implikacja logiczna"
+    ]
+  },
+  {
+    "concept": "Term",
+    "source": "wyk5 p.6-7",
+    "depends_on": []
+  },
+  {
+    "concept": "Formuła atomowa (atom)",
+    "source": "wyk5 p.6-7",
+    "depends_on": [
+      "Term"
+    ]
+  },
+  {
+    "concept": "Predykat",
+    "source": "wyk5 p.7, p.16",
+    "depends_on": [
+      "Term",
+      "Formuła atomowa (atom)"
+    ]
+  },
+  {
+    "concept": "Formuła dobrze zbudowana (WFF)",
+    "source": "wyk5 p.7, p.19",
+    "depends_on": [
+      "Formuła atomowa (atom)",
+      "Predykat"
+    ]
+  },
+  {
+    "concept": "Klauzula",
+    "source": "wyk5 p.6, p.19",
+    "depends_on": [
+      "Formuła atomowa (atom)"
+    ]
+  },
+  {
+    "concept": "Klauzula Hornowska",
+    "source": "wyk5 p.6",
+    "depends_on": [
+      "Klauzula"
+    ]
+  },
+  {
+    "concept": "Asercja i implikacja jako klauzule Hornowskie",
+    "source": "wyk5 p.6",
+    "depends_on": [
+      "Klauzula Hornowska"
+    ]
+  },
+  {
+    "concept": "Wnioskowanie dedukcyjne z reguł (top-down)",
+    "source": "wyk5 p.5, p.8",
+    "depends_on": [
+      "Dedukcja",
+      "Implikacja logiczna",
+      "Klauzula Hornowska",
+      "Modus Ponens"
+    ]
+  },
+  {
+    "concept": "Dopasowanie symboliczne (matching)",
+    "source": "wyk5 p.9",
+    "depends_on": [
+      "Wnioskowanie dedukcyjne z reguł (top-down)"
+    ]
+  },
+  {
+    "concept": "Sieć wnioskowania",
+    "source": "wyk5 p.9-10",
+    "depends_on": [
+      "Dopasowanie symboliczne (matching)",
+      "Wnioskowanie dedukcyjne z reguł (top-down)"
+    ]
+  },
+  {
+    "concept": "Forward Chaining (wnioskowanie w przód)",
+    "source": "wyk5 p.10-13",
+    "depends_on": [
+      "Sieć wnioskowania",
+      "Klauzula Hornowska",
+      "Dedukcja"
+    ]
+  },
+  {
+    "concept": "Backward Chaining (wnioskowanie wstecz)",
+    "source": "wyk5 p.14-15",
+    "depends_on": [
+      "Sieć wnioskowania",
+      "Klauzula Hornowska",
+      "Dedukcja"
+    ]
+  },
+  {
+    "concept": "Reprezentacja faktów jako predykatów",
+    "source": "wyk5 p.16",
+    "depends_on": [
+      "Predykat"
+    ]
+  },
+  {
+    "concept": "Wybór argumentów predykatu",
+    "source": "wyk5 p.17-18",
+    "depends_on": [
+      "Reprezentacja faktów jako predykatów"
+    ]
+  },
+  {
+    "concept": "Dowód przez zaprzeczenie",
+    "source": "wyk5 p.19",
+    "depends_on": [
+      "Klauzula"
+    ]
+  },
+  {
+    "concept": "Rezolucja",
+    "source": "wyk5 p.19-21",
+    "depends_on": [
+      "Dowód przez zaprzeczenie",
+      "Klauzula",
+      "Implikacja logiczna"
+    ]
+  },
+  {
+    "concept": "Substytucja",
+    "source": "wyk5 p.22",
+    "depends_on": [
+      "Predykat",
+      "Formuła dobrze zbudowana (WFF)"
+    ]
+  },
+  {
+    "concept": "Unifikacja",
+    "source": "wyk5 p.22-23",
+    "depends_on": [
+      "Substytucja",
+      "Predykat",
+      "Formuła dobrze zbudowana (WFF)"
+    ]
+  },
+  {
+    "concept": "Wnioskowanie o obwodach logicznych (przykład predykatowy)",
+    "source": "wyk5 p.24",
+    "depends_on": [
+      "Predykat",
+      "Dedukcja",
+      "Formuła dobrze zbudowana (WFF)"
+    ]
+  },
+  {
+    "concept": "LINC (neurosymboliczne wnioskowanie logiczne)",
+    "source": "wyk5 p.27-29",
+    "depends_on": [
+      "Wnioskowanie",
+      "Rezolucja"
+    ]
+  },
+  {
+    "concept": "Reprezentacja wiedzy trójkami O-A-V",
+    "source": "wyk5 p.31",
+    "depends_on": []
+  },
+  {
+    "concept": "Własności (relacje pierwszego rzędu)",
+    "source": "wyk5 p.31",
+    "depends_on": [
+      "Reprezentacja wiedzy trójkami O-A-V"
+    ]
+  },
+  {
+    "concept": "Relacje binarne i wyższych rzędów",
+    "source": "wyk5 p.32",
+    "depends_on": [
+      "Reprezentacja wiedzy trójkami O-A-V"
+    ]
+  },
+  {
+    "concept": "Tablica relacji",
+    "source": "wyk5 p.32",
+    "depends_on": [
+      "Relacje binarne i wyższych rzędów"
+    ]
+  },
+  {
+    "concept": "Sieci semantyczne",
+    "source": "wyk5 p.33",
+    "depends_on": [
+      "Relacje binarne i wyższych rzędów"
+    ]
+  },
+  {
+    "concept": "Formalna definicja sieci semantycznej G=(V,S,u)",
+    "source": "wyk5 p.34",
+    "depends_on": [
+      "Sieci semantyczne"
+    ]
+  },
+  {
+    "concept": "Relacje w sieciach semanticznych (has, has-part, is-a, instance)",
+    "source": "wyk5 p.35",
+    "depends_on": [
+      "Sieci semantyczne"
+    ]
+  },
+  {
+    "concept": "Dziedziczenie w sieciach semantycznych",
+    "source": "wyk5 p.35-36",
+    "depends_on": [
+      "Relacje w sieciach semanticznych (has, has-part, is-a, instance)"
+    ]
+  }
+]

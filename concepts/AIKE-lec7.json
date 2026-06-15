@@ -1,0 +1,196 @@
+[
+  {
+    "concept": "Similarity as Basis for Classification",
+    "source": "lec7 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Case-Based Reasoning (Instance-Based Learning)",
+    "source": "lec7 p.2",
+    "depends_on": [
+      "Similarity as Basis for Classification"
+    ]
+  },
+  {
+    "concept": "Attribute-Value Vector Representation",
+    "source": "lec7 p.2-3",
+    "depends_on": [
+      "Similarity as Basis for Classification"
+    ]
+  },
+  {
+    "concept": "Measuring Similarity and Distance",
+    "source": "lec7 p.6",
+    "depends_on": [
+      "Attribute-Value Vector Representation"
+    ]
+  },
+  {
+    "concept": "Hamming Distance for Binary Attributes",
+    "source": "lec7 p.6",
+    "depends_on": [
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "Distance Metrics and Metric Properties",
+    "source": "lec7 p.7",
+    "depends_on": [
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "k-Nearest Neighbour Rule",
+    "source": "lec7 p.4-5",
+    "depends_on": [
+      "Case-Based Reasoning (Instance-Based Learning)",
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "k-NN Problems: Irrelevant Attributes and Normalisation",
+    "source": "lec7 p.8",
+    "depends_on": [
+      "k-Nearest Neighbour Rule",
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "Curse of Dimensionality",
+    "source": "lec7 p.9",
+    "depends_on": [
+      "k-Nearest Neighbour Rule",
+      "Attribute-Value Vector Representation"
+    ]
+  },
+  {
+    "concept": "Weighted Nearest Neighbours",
+    "source": "lec7 p.10",
+    "depends_on": [
+      "k-Nearest Neighbour Rule",
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "Unsupervised Learning",
+    "source": "lec7 p.12",
+    "depends_on": []
+  },
+  {
+    "concept": "Cluster Analysis Tasks",
+    "source": "lec7 p.13",
+    "depends_on": [
+      "Unsupervised Learning",
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "k-Means Clustering",
+    "source": "lec7 p.14-15",
+    "depends_on": [
+      "Cluster Analysis Tasks"
+    ]
+  },
+  {
+    "concept": "k-Means Problems and Initialisation",
+    "source": "lec7 p.16",
+    "depends_on": [
+      "k-Means Clustering",
+      "k-NN Problems: Irrelevant Attributes and Normalisation"
+    ]
+  },
+  {
+    "concept": "Cluster Quality Evaluation",
+    "source": "lec7 p.17",
+    "depends_on": [
+      "k-Means Clustering",
+      "Cluster Analysis Tasks"
+    ]
+  },
+  {
+    "concept": "k-Means Optimisation and Expansions",
+    "source": "lec7 p.17",
+    "depends_on": [
+      "k-Means Clustering",
+      "Cluster Quality Evaluation"
+    ]
+  },
+  {
+    "concept": "Hierarchical Clustering Schemes",
+    "source": "lec7 p.18",
+    "depends_on": [
+      "Cluster Analysis Tasks"
+    ]
+  },
+  {
+    "concept": "Inter-Cluster Linkage Measures",
+    "source": "lec7 p.19",
+    "depends_on": [
+      "Hierarchical Clustering Schemes",
+      "Measuring Similarity and Distance"
+    ]
+  },
+  {
+    "concept": "Hierarchical Agglomerative Clustering",
+    "source": "lec7 p.21-23",
+    "depends_on": [
+      "Hierarchical Clustering Schemes",
+      "Inter-Cluster Linkage Measures"
+    ]
+  },
+  {
+    "concept": "Machine Learning Frameworks",
+    "source": "lec7 p.24",
+    "depends_on": []
+  },
+  {
+    "concept": "WEKA Data Mining System",
+    "source": "lec7 p.25",
+    "depends_on": [
+      "Machine Learning Frameworks"
+    ]
+  },
+  {
+    "concept": "ARFF Data Format",
+    "source": "lec7 p.27",
+    "depends_on": [
+      "WEKA Data Mining System"
+    ]
+  },
+  {
+    "concept": "WEKA Explorer",
+    "source": "lec7 p.26, 28-30",
+    "depends_on": [
+      "WEKA Data Mining System",
+      "ARFF Data Format"
+    ]
+  },
+  {
+    "concept": "WEKA Experimenter",
+    "source": "lec7 p.31",
+    "depends_on": [
+      "WEKA Data Mining System"
+    ]
+  },
+  {
+    "concept": "WEKA KnowledgeFlow",
+    "source": "lec7 p.32-33",
+    "depends_on": [
+      "WEKA Data Mining System"
+    ]
+  },
+  {
+    "concept": "scikit-learn Python Framework",
+    "source": "lec7 p.34",
+    "depends_on": [
+      "Machine Learning Frameworks"
+    ]
+  },
+  {
+    "concept": "scikit-learn Pipelines",
+    "source": "lec7 p.35",
+    "depends_on": [
+      "scikit-learn Python Framework"
+    ]
+  }
+]

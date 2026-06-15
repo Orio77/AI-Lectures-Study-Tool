@@ -1,0 +1,292 @@
+[
+  {
+    "concept": "Biological vs Artificial Neurons",
+    "source": "lec9 p.2-4",
+    "depends_on": []
+  },
+  {
+    "concept": "Artificial Neuron Model (Weighted Sum, Bias, Activation)",
+    "source": "lec9 p.5",
+    "depends_on": [
+      "Biological vs Artificial Neurons"
+    ]
+  },
+  {
+    "concept": "Activation Functions (Sigmoid and Others)",
+    "source": "lec9 p.6-7",
+    "depends_on": [
+      "Artificial Neuron Model (Weighted Sum, Bias, Activation)"
+    ]
+  },
+  {
+    "concept": "Multilayer Perceptron (MLP) Architecture",
+    "source": "lec9 p.8",
+    "depends_on": [
+      "Artificial Neuron Model (Weighted Sum, Bias, Activation)",
+      "Activation Functions (Sigmoid and Others)"
+    ]
+  },
+  {
+    "concept": "Forward Propagation in MLP",
+    "source": "lec9 p.9-10",
+    "depends_on": [
+      "Multilayer Perceptron (MLP) Architecture"
+    ]
+  },
+  {
+    "concept": "Softmax Output Layer",
+    "source": "lec9 p.9",
+    "depends_on": [
+      "Forward Propagation in MLP"
+    ]
+  },
+  {
+    "concept": "MLP Training Process",
+    "source": "lec9 p.11",
+    "depends_on": [
+      "Forward Propagation in MLP"
+    ]
+  },
+  {
+    "concept": "Loss Function (e.g. Mean Square Error)",
+    "source": "lec9 p.11",
+    "depends_on": [
+      "MLP Training Process"
+    ]
+  },
+  {
+    "concept": "Gradient Descent",
+    "source": "lec9 p.11,15",
+    "depends_on": [
+      "Loss Function (e.g. Mean Square Error)"
+    ]
+  },
+  {
+    "concept": "Computational Graph",
+    "source": "lec9 p.12",
+    "depends_on": [
+      "Forward Propagation in MLP"
+    ]
+  },
+  {
+    "concept": "Chain Rule for Derivatives",
+    "source": "lec9 p.13",
+    "depends_on": [
+      "Computational Graph"
+    ]
+  },
+  {
+    "concept": "Backpropagation",
+    "source": "lec9 p.14-16",
+    "depends_on": [
+      "Chain Rule for Derivatives",
+      "Gradient Descent"
+    ]
+  },
+  {
+    "concept": "MLP Text Classification Example",
+    "source": "lec9 p.17",
+    "depends_on": [
+      "Backpropagation",
+      "Softmax Output Layer"
+    ]
+  },
+  {
+    "concept": "Overfitting in Neural Networks",
+    "source": "lec9 p.18",
+    "depends_on": [
+      "MLP Training Process"
+    ]
+  },
+  {
+    "concept": "Regularization Techniques",
+    "source": "lec9 p.19",
+    "depends_on": [
+      "Overfitting in Neural Networks"
+    ]
+  },
+  {
+    "concept": "Training Optimization (Learning Rate, Momentum, RMSprop, Adam)",
+    "source": "lec9 p.20-21",
+    "depends_on": [
+      "Gradient Descent",
+      "Backpropagation"
+    ]
+  },
+  {
+    "concept": "Vanishing and Exploding Gradients",
+    "source": "lec9 p.22",
+    "depends_on": [
+      "Backpropagation"
+    ]
+  },
+  {
+    "concept": "Gradient Problem Solutions (Clipping, Batch Norm, ReLU, Residual Connections)",
+    "source": "lec9 p.23-24",
+    "depends_on": [
+      "Vanishing and Exploding Gradients",
+      "Activation Functions (Sigmoid and Others)"
+    ]
+  },
+  {
+    "concept": "Epochs, Batch and Minibatch (SGD)",
+    "source": "lec9 p.25",
+    "depends_on": [
+      "Gradient Descent"
+    ]
+  },
+  {
+    "concept": "Convolution (1D and 2D)",
+    "source": "lec9 p.26-27",
+    "depends_on": [
+      "Multilayer Perceptron (MLP) Architecture"
+    ]
+  },
+  {
+    "concept": "ReLU Activation Function",
+    "source": "lec9 p.28",
+    "depends_on": [
+      "Activation Functions (Sigmoid and Others)"
+    ]
+  },
+  {
+    "concept": "Convolutional Neural Networks (CNN)",
+    "source": "lec9 p.26-28",
+    "depends_on": [
+      "Convolution (1D and 2D)",
+      "ReLU Activation Function"
+    ]
+  },
+  {
+    "concept": "Feature Maps and Pooling",
+    "source": "lec9 p.28",
+    "depends_on": [
+      "Convolutional Neural Networks (CNN)"
+    ]
+  },
+  {
+    "concept": "ImageNet Dataset and Benchmark",
+    "source": "lec9 p.29-31",
+    "depends_on": [
+      "Convolutional Neural Networks (CNN)"
+    ]
+  },
+  {
+    "concept": "Word Embeddings",
+    "source": "lec9 p.32",
+    "depends_on": []
+  },
+  {
+    "concept": "Word2Vec CBOW Architecture",
+    "source": "lec9 p.33",
+    "depends_on": [
+      "Word Embeddings"
+    ]
+  },
+  {
+    "concept": "Word2Vec Skip-gram Architecture",
+    "source": "lec9 p.34-37",
+    "depends_on": [
+      "Word Embeddings"
+    ]
+  },
+  {
+    "concept": "Recurrent Neural Networks (RNN)",
+    "source": "lec9 p.39",
+    "depends_on": [
+      "Multilayer Perceptron (MLP) Architecture"
+    ]
+  },
+  {
+    "concept": "RNN as Language Model",
+    "source": "lec9 p.40",
+    "depends_on": [
+      "Recurrent Neural Networks (RNN)",
+      "Word Embeddings"
+    ]
+  },
+  {
+    "concept": "RNN for Sequence Classification",
+    "source": "lec9 p.41",
+    "depends_on": [
+      "Recurrent Neural Networks (RNN)"
+    ]
+  },
+  {
+    "concept": "Deep RNN",
+    "source": "lec9 p.42",
+    "depends_on": [
+      "Recurrent Neural Networks (RNN)"
+    ]
+  },
+  {
+    "concept": "Bidirectional RNN",
+    "source": "lec9 p.43",
+    "depends_on": [
+      "Recurrent Neural Networks (RNN)"
+    ]
+  },
+  {
+    "concept": "LSTM Networks",
+    "source": "lec9 p.45-47",
+    "depends_on": [
+      "Recurrent Neural Networks (RNN)",
+      "Vanishing and Exploding Gradients"
+    ]
+  },
+  {
+    "concept": "Encoder-Decoder Network",
+    "source": "lec9 p.48",
+    "depends_on": [
+      "Recurrent Neural Networks (RNN)"
+    ]
+  },
+  {
+    "concept": "Attention Mechanism",
+    "source": "lec9 p.49-51",
+    "depends_on": [
+      "Encoder-Decoder Network"
+    ]
+  },
+  {
+    "concept": "Transformers and Multi-Head Attention",
+    "source": "lec9 p.52",
+    "depends_on": [
+      "Attention Mechanism"
+    ]
+  },
+  {
+    "concept": "Self-Attention Mechanism",
+    "source": "lec9 p.64-65",
+    "depends_on": [
+      "Attention Mechanism"
+    ]
+  },
+  {
+    "concept": "BERT Architecture and Pre-training",
+    "source": "lec9 p.60-62",
+    "depends_on": [
+      "Transformers and Multi-Head Attention"
+    ]
+  },
+  {
+    "concept": "GPT (Generative Pre-Trained Transformer)",
+    "source": "lec9 p.63,68-70",
+    "depends_on": [
+      "Self-Attention Mechanism",
+      "Transformers and Multi-Head Attention"
+    ]
+  },
+  {
+    "concept": "Autoregressive Decoding Strategies",
+    "source": "lec9 p.71-72",
+    "depends_on": [
+      "GPT (Generative Pre-Trained Transformer)"
+    ]
+  },
+  {
+    "concept": "Deep Learning Frameworks and Libraries",
+    "source": "lec9 p.75",
+    "depends_on": []
+  }
+]

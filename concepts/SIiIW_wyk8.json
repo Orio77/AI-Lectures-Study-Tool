@@ -1,0 +1,331 @@
+[
+  {
+    "concept": "Klasyfikacja tekstów (zadanie)",
+    "source": "wyk8 p.2, p.4",
+    "depends_on": []
+  },
+  {
+    "concept": "Uczenie indukcyjne",
+    "source": "wyk8 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Przykład klasyfikacji relewantności (P(tk|R), P(tk|NR))",
+    "source": "wyk8 p.2",
+    "depends_on": [
+      "Klasyfikacja tekstów (zadanie)",
+      "Uczenie indukcyjne"
+    ]
+  },
+  {
+    "concept": "Reguła Bayesa",
+    "source": "wyk8 p.3, p.9",
+    "depends_on": []
+  },
+  {
+    "concept": "Oszacowanie prawdopodobieństwa z próby (MLE)",
+    "source": "wyk8 p.3, p.15",
+    "depends_on": [
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Podział danych treningowych i testowych",
+    "source": "wyk8 p.4",
+    "depends_on": [
+      "Klasyfikacja tekstów (zadanie)"
+    ]
+  },
+  {
+    "concept": "Klasyfikacja manualna dokumentów",
+    "source": "wyk8 p.5",
+    "depends_on": [
+      "Klasyfikacja tekstów (zadanie)"
+    ]
+  },
+  {
+    "concept": "Automatyczna klasyfikacja oparta na regułach",
+    "source": "wyk8 p.6",
+    "depends_on": [
+      "Klasyfikacja tekstów (zadanie)"
+    ]
+  },
+  {
+    "concept": "Klasyfikacja przez uczenie maszynowe nadzorowane",
+    "source": "wyk8 p.7",
+    "depends_on": [
+      "Klasyfikacja tekstów (zadanie)",
+      "Podział danych treningowych i testowych"
+    ]
+  },
+  {
+    "concept": "Metody bayesowskie w klasyfikacji",
+    "source": "wyk8 p.8",
+    "depends_on": [
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Modele generatywne",
+    "source": "wyk8 p.8",
+    "depends_on": [
+      "Metody bayesowskie w klasyfikacji"
+    ]
+  },
+  {
+    "concept": "Hipoteza MAP (maksymalizacja a posteriori)",
+    "source": "wyk8 p.10",
+    "depends_on": [
+      "Reguła Bayesa",
+      "Metody bayesowskie w klasyfikacji"
+    ]
+  },
+  {
+    "concept": "Hipoteza maksymalizacji estymacji (MLE)",
+    "source": "wyk8 p.11",
+    "depends_on": [
+      "Oszacowanie prawdopodobieństwa z próby (MLE)",
+      "Hipoteza MAP (maksymalizacja a posteriori)"
+    ]
+  },
+  {
+    "concept": "Naiwny klasyfikator bayesowski (NB)",
+    "source": "wyk8 p.12",
+    "depends_on": [
+      "Hipoteza MAP (maksymalizacja a posteriori)",
+      "Reguła Bayesa"
+    ]
+  },
+  {
+    "concept": "Założenie warunkowej niezależności (naiwność Bayesa)",
+    "source": "wyk8 p.13",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)"
+    ]
+  },
+  {
+    "concept": "Wielowymiarowy model dwumianowy (Bernoulli)",
+    "source": "wyk8 p.14",
+    "depends_on": [
+      "Założenie warunkowej niezależności (naiwność Bayesa)"
+    ]
+  },
+  {
+    "concept": "Uczenie NB przez estymację MLE",
+    "source": "wyk8 p.15",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Oszacowanie prawdopodobieństwa z próby (MLE)"
+    ]
+  },
+  {
+    "concept": "Problem zerowych prawdopodobieństw w NB",
+    "source": "wyk8 p.16",
+    "depends_on": [
+      "Uczenie NB przez estymację MLE"
+    ]
+  },
+  {
+    "concept": "Wygładzanie Laplace'a (add-one smoothing)",
+    "source": "wyk8 p.17",
+    "depends_on": [
+      "Problem zerowych prawdopodobieństw w NB"
+    ]
+  },
+  {
+    "concept": "Wygładzanie vs nadmierne dopasowanie",
+    "source": "wyk8 p.17",
+    "depends_on": [
+      "Wygładzanie Laplace'a (add-one smoothing)"
+    ]
+  },
+  {
+    "concept": "Stochastyczne modele językowe",
+    "source": "wyk8 p.18",
+    "depends_on": []
+  },
+  {
+    "concept": "Model unigramowy",
+    "source": "wyk8 p.18-20",
+    "depends_on": [
+      "Stochastyczne modele językowe"
+    ]
+  },
+  {
+    "concept": "Modele n-gramowe (bigramy i wyższe)",
+    "source": "wyk8 p.20",
+    "depends_on": [
+      "Model unigramowy"
+    ]
+  },
+  {
+    "concept": "NB wielomianowy przez model językowy warunkowany klasą",
+    "source": "wyk8 p.21",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Model unigramowy"
+    ]
+  },
+  {
+    "concept": "Model worka słów (bag of words)",
+    "source": "wyk8 p.22",
+    "depends_on": [
+      "NB wielomianowy przez model językowy warunkowany klasą",
+      "Założenie warunkowej niezależności (naiwność Bayesa)"
+    ]
+  },
+  {
+    "concept": "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
+    "source": "wyk8 p.23",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Model worka słów (bag of words)",
+      "Wygładzanie Laplace'a (add-one smoothing)"
+    ]
+  },
+  {
+    "concept": "Algorytm klasyfikacji NB",
+    "source": "wyk8 p.24",
+    "depends_on": [
+      "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
+      "Hipoteza MAP (maksymalizacja a posteriori)"
+    ]
+  },
+  {
+    "concept": "Złożoność czasowa NB",
+    "source": "wyk8 p.25",
+    "depends_on": [
+      "Algorytm uczenia NB (słownik, P(cj), P(w|cj))",
+      "Algorytm klasyfikacji NB"
+    ]
+  },
+  {
+    "concept": "Niedomiar zmiennoprzecinkowy i logarytmy prawdopodobieństw",
+    "source": "wyk8 p.26",
+    "depends_on": [
+      "Algorytm klasyfikacji NB"
+    ]
+  },
+  {
+    "concept": "Model wielowartościowy dwumianowy NB",
+    "source": "wyk8 p.27",
+    "depends_on": [
+      "Wielowymiarowy model dwumianowy (Bernoulli)",
+      "Naiwny klasyfikator bayesowski (NB)"
+    ]
+  },
+  {
+    "concept": "Model wielomianowy NB",
+    "source": "wyk8 p.28",
+    "depends_on": [
+      "NB wielomianowy przez model językowy warunkowany klasą",
+      "Model worka słów (bag of words)"
+    ]
+  },
+  {
+    "concept": "Estymacja parametrów modelu Bernoulli vs wielomianowego",
+    "source": "wyk8 p.29",
+    "depends_on": [
+      "Model wielowartościowy dwumianowy NB",
+      "Model wielomianowy NB"
+    ]
+  },
+  {
+    "concept": "Porównanie modelu wielomianowego i dwumianowego NB",
+    "source": "wyk8 p.30-31",
+    "depends_on": [
+      "Estymacja parametrów modelu Bernoulli vs wielomianowego"
+    ]
+  },
+  {
+    "concept": "Selekcja cech — cele (wysoka wymiarowość, overfitting)",
+    "source": "wyk8 p.32",
+    "depends_on": [
+      "Klasyfikacja tekstów (zadanie)"
+    ]
+  },
+  {
+    "concept": "Selekcja cech — test chi-kwadrat",
+    "source": "wyk8 p.33-35",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Selekcja cech — informacja wzajemna (MI)",
+    "source": "wyk8 p.36-37",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Porównanie chi-kwadrat i informacji wzajemnej",
+    "source": "wyk8 p.38",
+    "depends_on": [
+      "Selekcja cech — test chi-kwadrat",
+      "Selekcja cech — informacja wzajemna (MI)"
+    ]
+  },
+  {
+    "concept": "Heurystyczna selekcja cech (tf-idf, częstość termów)",
+    "source": "wyk8 p.39",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Selekcja cech dla NB (różnice Bernoulli vs wielomianowy)",
+    "source": "wyk8 p.40",
+    "depends_on": [
+      "Model wielowartościowy dwumianowy NB",
+      "Model wielomianowy NB",
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)"
+    ]
+  },
+  {
+    "concept": "Pułapki selekcji cech (wyciek danych testowych)",
+    "source": "wyk8 p.41",
+    "depends_on": [
+      "Selekcja cech — cele (wysoka wymiarowość, overfitting)",
+      "Podział danych treningowych i testowych"
+    ]
+  },
+  {
+    "concept": "Ocena klasyfikacji (dokładność, niezależność zbiorów)",
+    "source": "wyk8 p.42",
+    "depends_on": [
+      "Podział danych treningowych i testowych",
+      "Algorytm klasyfikacji NB"
+    ]
+  },
+  {
+    "concept": "Krzywa uczenia (potrzeba więcej danych)",
+    "source": "wyk8 p.44",
+    "depends_on": [
+      "Ocena klasyfikacji (dokładność, niezależność zbiorów)"
+    ]
+  },
+  {
+    "concept": "Naruszenie założenia warunkowej niezależności NB",
+    "source": "wyk8 p.47",
+    "depends_on": [
+      "Założenie warunkowej niezależności (naiwność Bayesa)"
+    ]
+  },
+  {
+    "concept": "Niedokładność prawdopodobieństw a posteriori w NB",
+    "source": "wyk8 p.48",
+    "depends_on": [
+      "Naiwny klasyfikator bayesowski (NB)",
+      "Naruszenie założenia warunkowej niezależności NB"
+    ]
+  },
+  {
+    "concept": "Dlaczego NB działa mimo naruszenia założeń",
+    "source": "wyk8 p.49",
+    "depends_on": [
+      "Niedokładność prawdopodobieństw a posteriori w NB",
+      "Hipoteza MAP (maksymalizacja a posteriori)"
+    ]
+  }
+]

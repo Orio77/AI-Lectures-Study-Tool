@@ -1,0 +1,321 @@
+[
+  {
+    "concept": "Marzenia i geneza sztucznej inteligencji",
+    "source": "wyk1 p.9-11",
+    "depends_on": []
+  },
+  {
+    "concept": "Zagrożenia płynące ze sztucznej inteligencji",
+    "source": "wyk1 p.12",
+    "depends_on": []
+  },
+  {
+    "concept": "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)",
+    "source": "wyk1 p.13, p.20",
+    "depends_on": []
+  },
+  {
+    "concept": "Dedukcja i indukcja w sztucznej inteligencji",
+    "source": "wyk1 p.13",
+    "depends_on": [
+      "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
+    ]
+  },
+  {
+    "concept": "Wnioskowanie dedukcyjne vs uczenie indukcyjne",
+    "source": "wyk1 p.13-14",
+    "depends_on": [
+      "Dedukcja i indukcja w sztucznej inteligencji"
+    ]
+  },
+  {
+    "concept": "Metody wnioskowania dedukcyjnego",
+    "source": "wyk1 p.14",
+    "depends_on": [
+      "Wnioskowanie dedukcyjne vs uczenie indukcyjne"
+    ]
+  },
+  {
+    "concept": "Przykłady systemów dedukcyjnych (MYCIN, Deep Blue, Systran)",
+    "source": "wyk1 p.15",
+    "depends_on": [
+      "Metody wnioskowania dedukcyjnego"
+    ]
+  },
+  {
+    "concept": "Metody uczenia indukcyjnego",
+    "source": "wyk1 p.16-17",
+    "depends_on": [
+      "Dedukcja i indukcja w sztucznej inteligencji",
+      "Wnioskowanie dedukcyjne vs uczenie indukcyjne"
+    ]
+  },
+  {
+    "concept": "Podejście połączone: neurosymboliczne i generatywna SI",
+    "source": "wyk1 p.18",
+    "depends_on": [
+      "Metody wnioskowania dedukcyjnego",
+      "Metody uczenia indukcyjnego"
+    ]
+  },
+  {
+    "concept": "Mapa gałęzi kursu (dedukcyjna, indukcyjna, połączona)",
+    "source": "wyk1 p.19",
+    "depends_on": [
+      "Metody wnioskowania dedukcyjnego",
+      "Metody uczenia indukcyjnego",
+      "Podejście połączone: neurosymboliczne i generatywna SI"
+    ]
+  },
+  {
+    "concept": "Test Turinga",
+    "source": "wyk1 p.20",
+    "depends_on": [
+      "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
+    ]
+  },
+  {
+    "concept": "Komponenty problemu rozwiązywania",
+    "source": "wyk1 p.21",
+    "depends_on": []
+  },
+  {
+    "concept": "Inteligentny agent rozwiązujący problemy",
+    "source": "wyk1 p.21",
+    "depends_on": [
+      "Komponenty problemu rozwiązywania"
+    ]
+  },
+  {
+    "concept": "Typy środowisk agenta (dostępność, determinizm, epizodyczność, dynamika, dyskretność)",
+    "source": "wyk1 p.22",
+    "depends_on": [
+      "Inteligentny agent rozwiązujący problemy"
+    ]
+  },
+  {
+    "concept": "Typy problemów (pojedynczego stanu, wielu stanów, niepewności)",
+    "source": "wyk1 p.23",
+    "depends_on": [
+      "Typy środowisk agenta (dostępność, determinizm, epizodyczność, dynamika, dyskretność)"
+    ]
+  },
+  {
+    "concept": "Problem Solving by Searching (formalizacja Newella i Simona)",
+    "source": "wyk1 p.24",
+    "depends_on": [
+      "Komponenty problemu rozwiązywania"
+    ]
+  },
+  {
+    "concept": "Algorytm SIMPLE-PROBLEM-SOLVING-AGENT",
+    "source": "wyk1 p.25",
+    "depends_on": [
+      "Inteligentny agent rozwiązujący problemy",
+      "Problem Solving by Searching (formalizacja Newella i Simona)"
+    ]
+  },
+  {
+    "concept": "Perspektywa formalna: graf skierowany, ścieżki i cykle",
+    "source": "wyk1 p.26",
+    "depends_on": []
+  },
+  {
+    "concept": "Drzewo jako skierowany graf acykliczny",
+    "source": "wyk1 p.27",
+    "depends_on": [
+      "Perspektywa formalna: graf skierowany, ścieżki i cykle"
+    ]
+  },
+  {
+    "concept": "Koszt ścieżki i optymalne rozwiązanie",
+    "source": "wyk1 p.28",
+    "depends_on": [
+      "Perspektywa formalna: graf skierowany, ścieżki i cykle"
+    ]
+  },
+  {
+    "concept": "Współczynnik rozgałęzienia (do przodu i wstecz)",
+    "source": "wyk1 p.28",
+    "depends_on": [
+      "Drzewo jako skierowany graf acykliczny"
+    ]
+  },
+  {
+    "concept": "Składniki przestrzeni stanów",
+    "source": "wyk1 p.29",
+    "depends_on": [
+      "Problem Solving by Searching (formalizacja Newella i Simona)",
+      "Perspektywa formalna: graf skierowany, ścieżki i cykle"
+    ]
+  },
+  {
+    "concept": "Ogólny algorytm przeszukiwania (General-Search)",
+    "source": "wyk1 p.30-31",
+    "depends_on": [
+      "Składniki przestrzeni stanów"
+    ]
+  },
+  {
+    "concept": "Strategie przeszukiwania (niepoinformowane i poinformowane)",
+    "source": "wyk1 p.32",
+    "depends_on": [
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
+    "source": "wyk1 p.33",
+    "depends_on": [
+      "Strategie przeszukiwania (niepoinformowane i poinformowane)",
+      "Współczynnik rozgałęzienia (do przodu i wstecz)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie w głąb (Depth-First Search)",
+    "source": "wyk1 p.34-35",
+    "depends_on": [
+      "Ogólny algorytm przeszukiwania (General-Search)",
+      "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)"
+    ]
+  },
+  {
+    "concept": "Iteracyjne przeszukiwanie w głąb (Iterative Deepening DFS)",
+    "source": "wyk1 p.36",
+    "depends_on": [
+      "Przeszukiwanie w głąb (Depth-First Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie wszerz (Breadth-First Search)",
+    "source": "wyk1 p.37-38",
+    "depends_on": [
+      "Ogólny algorytm przeszukiwania (General-Search)",
+      "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)"
+    ]
+  },
+  {
+    "concept": "Dwukierunkowe przeszukiwanie wszerz (Bi-BFS)",
+    "source": "wyk1 p.39",
+    "depends_on": [
+      "Przeszukiwanie wszerz (Breadth-First Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie najniższego kosztu (Uniform-Cost Search)",
+    "source": "wyk1 p.40",
+    "depends_on": [
+      "Koszt ścieżki i optymalne rozwiązanie",
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Problemy przeszukiwania niepoinformowanego (cykle i powroty)",
+    "source": "wyk1 p.41",
+    "depends_on": [
+      "Przeszukiwanie w głąb (Depth-First Search)",
+      "Przeszukiwanie wszerz (Breadth-First Search)"
+    ]
+  },
+  {
+    "concept": "Funkcja heurystyczna h(n) i heurystyka akceptowalna",
+    "source": "wyk1 p.42",
+    "depends_on": [
+      "Strategie przeszukiwania (niepoinformowane i poinformowane)"
+    ]
+  },
+  {
+    "concept": "Pojęcie heurystyki (historia i cechy)",
+    "source": "wyk1 p.43-44",
+    "depends_on": [
+      "Funkcja heurystyczna h(n) i heurystyka akceptowalna"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie Best-First (zachłanne, Greedy Search)",
+    "source": "wyk1 p.45",
+    "depends_on": [
+      "Funkcja heurystyczna h(n) i heurystyka akceptowalna",
+      "Ogólny algorytm przeszukiwania (General-Search)"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie A* (f = g + h)",
+    "source": "wyk1 p.46-47",
+    "depends_on": [
+      "Przeszukiwanie najniższego kosztu (Uniform-Cost Search)",
+      "Przeszukiwanie Best-First (zachłanne, Greedy Search)",
+      "Funkcja heurystyczna h(n) i heurystyka akceptowalna"
+    ]
+  },
+  {
+    "concept": "Jakość heurystyki (efektywny współczynnik rozgałęzienia b*)",
+    "source": "wyk1 p.48",
+    "depends_on": [
+      "Funkcja heurystyczna h(n) i heurystyka akceptowalna",
+      "Współczynnik rozgałęzienia (do przodu i wstecz)"
+    ]
+  },
+  {
+    "concept": "Heurystyki akceptowalne a optymalność przeszukiwania",
+    "source": "wyk1 p.49",
+    "depends_on": [
+      "Funkcja heurystyczna h(n) i heurystyka akceptowalna",
+      "Przeszukiwanie A* (f = g + h)"
+    ]
+  },
+  {
+    "concept": "Projektowanie heurystyk (relaksacja, kombinacja, uczenie)",
+    "source": "wyk1 p.50-51",
+    "depends_on": [
+      "Funkcja heurystyczna h(n) i heurystyka akceptowalna",
+      "Heurystyki akceptowalne a optymalność przeszukiwania"
+    ]
+  },
+  {
+    "concept": "Optymalność algorytmu A*",
+    "source": "wyk1 p.52",
+    "depends_on": [
+      "Przeszukiwanie A* (f = g + h)",
+      "Heurystyki akceptowalne a optymalność przeszukiwania"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie heurystyczne ograniczone pamięciowo (IDA*, SMA*)",
+    "source": "wyk1 p.53-60",
+    "depends_on": [
+      "Przeszukiwanie A* (f = g + h)",
+      "Optymalność algorytmu A*",
+      "Iteracyjne przeszukiwanie w głąb (Iterative Deepening DFS)"
+    ]
+  },
+  {
+    "concept": "Zastosowania przeszukiwania heurystycznego (A*)",
+    "source": "wyk1 p.61",
+    "depends_on": [
+      "Przeszukiwanie A* (f = g + h)"
+    ]
+  },
+  {
+    "concept": "Lokalne przeszukiwanie (Local Search)",
+    "source": "wyk1 p.62",
+    "depends_on": [
+      "Składniki przestrzeni stanów"
+    ]
+  },
+  {
+    "concept": "Algorytm Hill Climbing",
+    "source": "wyk1 p.63",
+    "depends_on": [
+      "Lokalne przeszukiwanie (Local Search)"
+    ]
+  },
+  {
+    "concept": "Algorytm Tabu Search",
+    "source": "wyk1 p.64-65",
+    "depends_on": [
+      "Algorytm Hill Climbing",
+      "Lokalne przeszukiwanie (Local Search)"
+    ]
+  }
+]

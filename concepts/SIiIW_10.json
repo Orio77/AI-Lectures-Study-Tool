@@ -1,0 +1,150 @@
+[
+  {
+    "concept": "Learning from Environment Interaction",
+    "source": "lec10 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Reinforcement Learning Goal",
+    "source": "lec10 p.3",
+    "depends_on": [
+      "Learning from Environment Interaction"
+    ]
+  },
+  {
+    "concept": "RL vs Other Machine Learning Paradigms",
+    "source": "lec10 p.4",
+    "depends_on": [
+      "Reinforcement Learning Goal"
+    ]
+  },
+  {
+    "concept": "Agent Learning Under Uncertainty",
+    "source": "lec10 p.5",
+    "depends_on": [
+      "RL vs Other Machine Learning Paradigms"
+    ]
+  },
+  {
+    "concept": "RL Agent Components (Policy, Value, Model)",
+    "source": "lec10 p.6",
+    "depends_on": [
+      "Agent Learning Under Uncertainty"
+    ]
+  },
+  {
+    "concept": "Policy",
+    "source": "lec10 p.7-9",
+    "depends_on": [
+      "RL Agent Components (Policy, Value, Model)"
+    ]
+  },
+  {
+    "concept": "Reward Function",
+    "source": "lec10 p.8",
+    "depends_on": [
+      "RL Agent Components (Policy, Value, Model)"
+    ]
+  },
+  {
+    "concept": "Agent-Environment Interaction Formalism",
+    "source": "lec10 p.11",
+    "depends_on": [
+      "RL Agent Components (Policy, Value, Model)"
+    ]
+  },
+  {
+    "concept": "State Value Function",
+    "source": "lec10 p.12",
+    "depends_on": [
+      "Reward Function",
+      "Agent-Environment Interaction Formalism"
+    ]
+  },
+  {
+    "concept": "Discounted Return",
+    "source": "lec10 p.13",
+    "depends_on": [
+      "State Value Function"
+    ]
+  },
+  {
+    "concept": "Value Function Estimation",
+    "source": "lec10 p.14",
+    "depends_on": [
+      "State Value Function",
+      "Discounted Return"
+    ]
+  },
+  {
+    "concept": "Temporal-Difference Learning",
+    "source": "lec10 p.15,25",
+    "depends_on": [
+      "Value Function Estimation"
+    ]
+  },
+  {
+    "concept": "Environment Model and Planning",
+    "source": "lec10 p.20",
+    "depends_on": [
+      "RL Agent Components (Policy, Value, Model)",
+      "Policy"
+    ]
+  },
+  {
+    "concept": "ε-Greedy Action Selection",
+    "source": "lec10 p.20,27",
+    "depends_on": [
+      "Policy",
+      "Environment Model and Planning"
+    ]
+  },
+  {
+    "concept": "Tic-Tac-Toe as RL Example",
+    "source": "lec10 p.21",
+    "depends_on": [
+      "Reinforcement Learning Goal",
+      "Agent-Environment Interaction Formalism"
+    ]
+  },
+  {
+    "concept": "Exploratory Moves",
+    "source": "lec10 p.22,27",
+    "depends_on": [
+      "Tic-Tac-Toe as RL Example",
+      "Policy"
+    ]
+  },
+  {
+    "concept": "Value Backup",
+    "source": "lec10 p.25,28",
+    "depends_on": [
+      "Temporal-Difference Learning"
+    ]
+  },
+  {
+    "concept": "Tabular Value Function Approximation",
+    "source": "lec10 p.26",
+    "depends_on": [
+      "State Value Function",
+      "Tic-Tac-Toe as RL Example"
+    ]
+  },
+  {
+    "concept": "Greedy Policy from Value Estimates",
+    "source": "lec10 p.27",
+    "depends_on": [
+      "Tabular Value Function Approximation",
+      "ε-Greedy Action Selection"
+    ]
+  },
+  {
+    "concept": "Model-Free RL Characteristics",
+    "source": "lec10 p.29",
+    "depends_on": [
+      "Value Backup",
+      "Greedy Policy from Value Estimates",
+      "Exploratory Moves"
+    ]
+  }
+]

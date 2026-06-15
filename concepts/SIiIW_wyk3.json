@@ -1,0 +1,341 @@
+[
+  {
+    "concept": "Problem spełniania ograniczeń (CSP)",
+    "source": "wyk3 p.2-3",
+    "depends_on": []
+  },
+  {
+    "concept": "CSP jako problem przeszukiwania",
+    "source": "wyk3 p.2",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Zmienne i dziedziny w CSP",
+    "source": "wyk3 p.4",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)"
+    ]
+  },
+  {
+    "concept": "Ograniczenia (więzy) w CSP",
+    "source": "wyk3 p.4, p.14",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Ograniczenia absolutne i preferowane",
+    "source": "wyk3 p.4, p.14",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Ogólna zasada algorytmów ślepych dla CSP",
+    "source": "wyk3 p.4",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "CSP jako problem przeszukiwania"
+    ]
+  },
+  {
+    "concept": "Przykład kolorowania mapy Australii",
+    "source": "wyk3 p.3, p.5",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "Zmienne i dziedziny w CSP",
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Graf ograniczeń (constraint graph)",
+    "source": "wyk3 p.6, p.13",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Ograniczenia binarne",
+    "source": "wyk3 p.6",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "Problem ośmiu hetmanów jako CSP",
+    "source": "wyk3 p.2, p.11",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "CSP jako problem przeszukiwania"
+    ]
+  },
+  {
+    "concept": "Algorytmy niepoinformowane (ślepe) dla CSP",
+    "source": "wyk3 p.7",
+    "depends_on": [
+      "CSP jako problem przeszukiwania",
+      "Ogólna zasada algorytmów ślepych dla CSP"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie z nawrotami (backtracking)",
+    "source": "wyk3 p.7-9",
+    "depends_on": [
+      "Algorytmy niepoinformowane (ślepe) dla CSP"
+    ]
+  },
+  {
+    "concept": "Algorytm BACKTRACKING-SEARCH",
+    "source": "wyk3 p.8",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Sprawdzanie w przód (forward checking)",
+    "source": "wyk3 p.7, p.10, p.14",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Propagacja ograniczeń",
+    "source": "wyk3 p.10, p.14-15",
+    "depends_on": [
+      "Sprawdzanie w przód (forward checking)",
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Spójność łukowa (arc consistency)",
+    "source": "wyk3 p.7, p.10, p.15",
+    "depends_on": [
+      "Propagacja ograniczeń",
+      "Graf ograniczeń (constraint graph)",
+      "Ograniczenia binarne"
+    ]
+  },
+  {
+    "concept": "Spójność wyższego rzędu",
+    "source": "wyk3 p.10",
+    "depends_on": [
+      "Spójność łukowa (arc consistency)"
+    ]
+  },
+  {
+    "concept": "Algorytmy heurystyczne dla CSP",
+    "source": "wyk3 p.12, p.20-22",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Heurystyka najbardziej ograniczonej zmiennej (MCV/MRV)",
+    "source": "wyk3 p.12, p.20",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP",
+      "Sprawdzanie w przód (forward checking)"
+    ]
+  },
+  {
+    "concept": "Heurystyka najbardziej ograniczającej zmiennej (Degree Heuristic)",
+    "source": "wyk3 p.12, p.20",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP",
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "Heurystyka najmniej ograniczającej wartości (LCV)",
+    "source": "wyk3 p.12, p.20, p.24",
+    "depends_on": [
+      "Algorytmy heurystyczne dla CSP"
+    ]
+  },
+  {
+    "concept": "Wartościowanie spójne i kompletne",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Funkcja celu w Constraint Programming",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Wartościowanie spójne i kompletne",
+      "Ograniczenia absolutne i preferowane"
+    ]
+  },
+  {
+    "concept": "Klasy CSP (skończone vs nieskończone dziedziny)",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Język ograniczeń",
+    "source": "wyk3 p.13",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Klasy CSP (skończone vs nieskończone dziedziny)"
+    ]
+  },
+  {
+    "concept": "Typy więzów (unarne, binarne, wyższej krotności)",
+    "source": "wyk3 p.14",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP"
+    ]
+  },
+  {
+    "concept": "Podział metod rozwiązywania CSP",
+    "source": "wyk3 p.14",
+    "depends_on": [
+      "Algorytmy niepoinformowane (ślepe) dla CSP",
+      "Algorytmy heurystyczne dla CSP",
+      "Propagacja ograniczeń"
+    ]
+  },
+  {
+    "concept": "Algorytm AC-3",
+    "source": "wyk3 p.15-17",
+    "depends_on": [
+      "Spójność łukowa (arc consistency)"
+    ]
+  },
+  {
+    "concept": "Procedura REVISE",
+    "source": "wyk3 p.17",
+    "depends_on": [
+      "Algorytm AC-3"
+    ]
+  },
+  {
+    "concept": "MAC (Maintaining Arc Consistency)",
+    "source": "wyk3 p.15, p.17",
+    "depends_on": [
+      "Algorytm AC-3",
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Złożoność algorytmów spójności łukowej (AC-3, AC-4)",
+    "source": "wyk3 p.15",
+    "depends_on": [
+      "Algorytm AC-3"
+    ]
+  },
+  {
+    "concept": "Przykłady propagacji dziedzin",
+    "source": "wyk3 p.18",
+    "depends_on": [
+      "Propagacja ograniczeń"
+    ]
+  },
+  {
+    "concept": "Stabilne i niestabilne propagatory",
+    "source": "wyk3 p.18-19",
+    "depends_on": [
+      "Propagacja ograniczeń",
+      "Przykłady propagacji dziedzin"
+    ]
+  },
+  {
+    "concept": "k-spójność",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "Spójność łukowa (arc consistency)"
+    ]
+  },
+  {
+    "concept": "Silna k-spójność",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "k-spójność"
+    ]
+  },
+  {
+    "concept": "Globalne więzy (alldiff, atmost)",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "Ograniczenia (więzy) w CSP",
+      "Propagacja ograniczeń"
+    ]
+  },
+  {
+    "concept": "Propagacja dziedziny vs propagacja zakresu",
+    "source": "wyk3 p.21",
+    "depends_on": [
+      "Propagacja ograniczeń",
+      "Zmienne i dziedziny w CSP"
+    ]
+  },
+  {
+    "concept": "Przeszukiwanie chronologiczne (chronological backtracking)",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Przeszukiwanie z nawrotami (backtracking)"
+    ]
+  },
+  {
+    "concept": "Backjumping i zbiór konfliktowy",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Przeszukiwanie chronologiczne (chronological backtracking)",
+      "Sprawdzanie w przód (forward checking)"
+    ]
+  },
+  {
+    "concept": "Conflict-directed backjumping",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Backjumping i zbiór konfliktowy"
+    ]
+  },
+  {
+    "concept": "Uczenie się więzów (constraint learning)",
+    "source": "wyk3 p.22",
+    "depends_on": [
+      "Conflict-directed backjumping"
+    ]
+  },
+  {
+    "concept": "Paradygmat pełnego stanu (local search w CSP)",
+    "source": "wyk3 p.24",
+    "depends_on": [
+      "Problem spełniania ograniczeń (CSP)",
+      "Heurystyka najmniej ograniczającej wartości (LCV)"
+    ]
+  },
+  {
+    "concept": "Eksploatacja struktury problemu",
+    "source": "wyk3 p.25",
+    "depends_on": [
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "CSP o strukturze drzewowej",
+    "source": "wyk3 p.25",
+    "depends_on": [
+      "Eksploatacja struktury problemu",
+      "Graf ograniczeń (constraint graph)"
+    ]
+  },
+  {
+    "concept": "Redukcja grafu do postaci drzewa",
+    "source": "wyk3 p.25",
+    "depends_on": [
+      "CSP o strukturze drzewowej"
+    ]
+  }
+]
