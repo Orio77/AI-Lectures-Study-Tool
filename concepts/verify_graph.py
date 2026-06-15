@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Verify and repair the concept dependency graph in deduplicated.json."""
+"""Verify and repair the concept dependency graph in deduplicated.json.
+
+Only validates depends_on edges; extra fields such as learned are ignored.
+"""
 
 from __future__ import annotations
 

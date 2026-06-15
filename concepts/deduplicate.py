@@ -309,6 +309,7 @@ def deduplicate(items):
                 "concept": canon,
                 "source": "; ".join(sorted(entry["source"], key=lambda s: s.lower())),
                 "depends_on": deps,
+                "learned": 0,
             }
         )
     result.sort(key=lambda x: x["concept"].lower())
