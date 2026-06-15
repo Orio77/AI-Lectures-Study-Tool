@@ -5,7 +5,37 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from source_links import attach_source_links
+from source_links import LECTURE_PDFS, attach_source_links
+
+LECTURE_ORDER = [
+    "wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10",
+]
+
+LECTURE_LABELS: dict[str, str] = {
+    "wyk1": "wyk1 — Przeszukiwanie",
+    "wyk2": "wyk2 — Gry logiczne",
+    "wyk3": "wyk3 — CSP",
+    "wyk4": "wyk4 — Planowanie",
+    "wyk5": "wyk5 — Wnioskowanie",
+    "wyk6": "wyk6 — UM i drzewa",
+    "wyk8": "wyk8 — Klasyfikacja tekstu",
+    "lec7": "lec7 — UM nienadzorowane",
+    "lec9": "lec9 — Sieci neuronowe",
+    "lec10": "lec10 — RL",
+}
+
+
+def build_lecture_index(concepts: list[dict]) -> dict[str, list[str]]:
+    lecture_concepts: dict[str, list[str]] = {lec: [] for lec in LECTURE_ORDER}
+    for item in concepts:
+        name = item["concept"]
+        lectures = {link["lecture"] for link in item.get("source_links", [])}
+        for lec in lectures:
+            if lec in lecture_concepts:
+                lecture_concepts[lec].append(name)
+    for lec in lecture_concepts:
+        lecture_concepts[lec].sort(key=str.lower)
+    return lecture_concepts
 
 
 def build_indexes(concepts: list[dict]) -> tuple[dict[str, dict], dict[str, list[str]], dict[str, list[str]]]:
@@ -55,12 +85,19 @@ def build_payload(concepts: list[dict]) -> dict:
         group.sort(key=str.lower)
 
     learned_count = sum(1 for c in enriched if c.get("learned") == 1)
+    lecture_concepts = build_lecture_index(enriched)
 
     return {
         "concepts": enriched,
         "levels": levels,
         "layers": layers,
         "dependents": dependents,
+        "lectures": {
+            "order": LECTURE_ORDER,
+            "labels": LECTURE_LABELS,
+            "concepts": lecture_concepts,
+            "pdfs": LECTURE_PDFS,
+        },
         "stats": {
             "nodes": len(enriched),
             "edges": sum(len(c.get("depends_on", [])) for c in enriched),
