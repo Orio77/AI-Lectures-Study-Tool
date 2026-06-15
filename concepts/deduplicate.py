@@ -248,6 +248,22 @@ DROP_DEPENDS_ON = {
     ("Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa", "Uczenie nadzorowane (klasyfikacja)"),
     ("Algorytm Hill Climbing", "Algorytm ID3"),
     ("Algorytm Hill Climbing", "Zysk informacyjny (Information Gain)"),
+    ("Dedukcja i indukcja", "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"),
+    ("Model sztucznego neuronu (suma ważona, bias, aktywacja)", "Neurony biologiczne vs sztuczne"),
+    ("Problemy i modyfikacje algorytmu ID3", "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"),
+    ("Reguła łańcuchowa", "Graf obliczeniowy"),
+    ("Tablicowa aproksymacja funkcji wartości", "Kółko i krzyżyk jako przykład RL"),
+    ("Wybór akcji ε-greedy", "Model środowiska i planowanie w RL"),
+}
+
+# Replace depends_on for concepts whose prerequisite set should be rewritten.
+OVERRIDE_DEPENDS_ON: dict[str, list[str]] = {
+    "Reguła łańcuchowa": ["Propagacja w przód w MLP"],
+    "Tablicowa aproksymacja funkcji wartości": [
+        "Funkcja wartości stanu",
+        "Formalizm interakcji agent–środowisko",
+    ],
+    "Wybór akcji ε-greedy": ["Polityka (policy)"],
 }
 
 
@@ -299,6 +315,8 @@ def deduplicate(items):
 
     for canon, entry in merged.items():
         entry["depends_on"] -= {dep for (node, dep) in DROP_DEPENDS_ON if node == canon}
+        if canon in OVERRIDE_DEPENDS_ON:
+            entry["depends_on"] = set(OVERRIDE_DEPENDS_ON[canon])
 
     result = []
     for canon, entry in merged.items():

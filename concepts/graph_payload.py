@@ -5,11 +5,27 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from source_links import LECTURE_PDFS, attach_source_links
+from source_links import LECTURE_PDFS, attach_source_links, parse_source
 
 LECTURE_ORDER = [
     "wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10",
 ]
+
+def lecture_sort_key(concept: dict) -> tuple[int, int, str]:
+    """Sort by earliest source lecture, then page, then concept name."""
+    links = concept.get("source_links") or parse_source(concept.get("source", ""))
+    if not links:
+        return len(LECTURE_ORDER), 0, concept.get("concept", "").lower()
+    best = min(
+        links,
+        key=lambda link: (
+            LECTURE_ORDER.index(link["lecture"]) if link["lecture"] in LECTURE_ORDER else len(LECTURE_ORDER),
+            link.get("page") or 0,
+        ),
+    )
+    lec_idx = LECTURE_ORDER.index(best["lecture"]) if best["lecture"] in LECTURE_ORDER else len(LECTURE_ORDER)
+    return lec_idx, best.get("page") or 0, concept.get("concept", "").lower()
+
 
 LECTURE_LABELS: dict[str, str] = {
     "wyk1": "wyk1 — Przeszukiwanie",
@@ -33,8 +49,11 @@ def build_lecture_index(concepts: list[dict]) -> dict[str, list[str]]:
         for lec in lectures:
             if lec in lecture_concepts:
                 lecture_concepts[lec].append(name)
+    concept_by_name = {item["concept"]: item for item in concepts}
     for lec in lecture_concepts:
-        lecture_concepts[lec].sort(key=str.lower)
+        lecture_concepts[lec].sort(
+            key=lambda name: lecture_sort_key(concept_by_name.get(name, {"concept": name}))
+        )
     return lecture_concepts
 
 
@@ -82,7 +101,7 @@ def build_payload(concepts: list[dict]) -> dict:
     for name, level in levels.items():
         layers[level].append(name)
     for group in layers:
-        group.sort(key=str.lower)
+        group.sort(key=lambda name: lecture_sort_key(by_name[name]))
 
     learned_count = sum(1 for c in enriched if c.get("learned") == 1)
     lecture_concepts = build_lecture_index(enriched)

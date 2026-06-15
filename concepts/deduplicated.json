@@ -272,10 +272,8 @@
   {
     "concept": "Dedukcja i indukcja",
     "source": "wyk1 p.13; wyk1 p.13-14",
-    "depends_on": [
-      "Dwie perspektywy AI (symulacja mózgu vs rozwiązywanie trudnych problemów)"
-    ],
-    "learned": 0,
+    "depends_on": [],
+    "learned": 1,
     "exam_unlikely": 0
   },
   {
@@ -1248,9 +1246,7 @@
   {
     "concept": "Model sztucznego neuronu (suma ważona, bias, aktywacja)",
     "source": "lec9 p.5",
-    "depends_on": [
-      "Neurony biologiczne vs sztuczne"
-    ],
+    "depends_on": [],
     "learned": 0,
     "exam_unlikely": 0
   },
@@ -1301,8 +1297,7 @@
       "Składniki agenta RL (polityka, funkcja wartości, model)"
     ],
     "learned": 0,
-    "exam_unlikely": 1,
-    "exam_unlikely_reason": "model-based RL aside"
+    "exam_unlikely": 0
   },
   {
     "concept": "Modele generatywne",
@@ -1459,8 +1454,7 @@
       "Algorytm klasyfikacji NB"
     ],
     "learned": 0,
-    "exam_unlikely": 1,
-    "exam_unlikely_reason": "implementation trick"
+    "exam_unlikely": 0
   },
   {
     "concept": "Obcinanie alfa-beta (Alpha-Beta pruning)",
@@ -1511,8 +1505,7 @@
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
     "learned": 0,
-    "exam_unlikely": 1,
-    "exam_unlikely_reason": "evaluation metrics slide"
+    "exam_unlikely": 0
   },
   {
     "concept": "Ocena strategii przeszukiwania (kompletność, optymalność, złożoność)",
@@ -1900,8 +1893,7 @@
     "concept": "Problemy i modyfikacje algorytmu ID3",
     "source": "wyk6 p.43-45",
     "depends_on": [
-      "Możliwości i ograniczenia algorytmu ID3",
-      "Zakłócenia w danych dla drzew decyzyjnych (szum, braki, wielkość próbki)"
+      "Możliwości i ograniczenia algorytmu ID3"
     ],
     "learned": 0,
     "exam_unlikely": 0
@@ -2266,7 +2258,7 @@
     "concept": "Reguła łańcuchowa",
     "source": "lec9 p.13",
     "depends_on": [
-      "Graf obliczeniowy"
+      "Propagacja w przód w MLP"
     ],
     "learned": 0,
     "exam_unlikely": 0
@@ -2773,7 +2765,7 @@
     "source": "lec10 p.26",
     "depends_on": [
       "Funkcja wartości stanu",
-      "Kółko i krzyżyk jako przykład RL"
+      "Formalizm interakcji agent–środowisko"
     ],
     "learned": 0,
     "exam_unlikely": 0
@@ -3072,7 +3064,6 @@
     "concept": "Wybór akcji ε-greedy",
     "source": "lec10 p.20,27",
     "depends_on": [
-      "Model środowiska i planowanie w RL",
       "Polityka (policy)"
     ],
     "learned": 0,
@@ -3245,8 +3236,7 @@
       "Zbiory trenujący, walidacyjny i testowy oraz k-krotna walidacja krzyżowa"
     ],
     "learned": 0,
-    "exam_unlikely": 1,
-    "exam_unlikely_reason": "evaluation procedure (overlaps train/test)"
+    "exam_unlikely": 0
   },
   {
     "concept": "Zbiór danych ImageNet",

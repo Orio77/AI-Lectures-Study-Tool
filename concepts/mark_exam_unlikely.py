@@ -12,6 +12,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from graph_payload import LECTURE_ORDER, lecture_sort_key
+
 CONCEPTS_DIR = Path(__file__).parent
 JSON_PATH = CONCEPTS_DIR / "deduplicated.json"
 REVIEW_PATH = CONCEPTS_DIR / "exam_unlikely_review.md"
@@ -90,7 +92,6 @@ EXAM_UNLIKELY: dict[str, str] = {
     "Porównanie chi-kwadrat i informacji wzajemnej": "feature selection comparison",
     "Porównanie modelu wielomianowego i dwumianowego NB": "model comparison detail",
     "Estymacja parametrów modelu Bernoulli vs wielomianowego": "parameter counting detail",
-    "Niedomiar zmiennoprzecinkowy i logarytmy prawdopodobieństw": "implementation trick",
     "Złożoność czasowa NB": "complexity trivia",
     "Selekcja cech dla NB (różnice Bernoulli vs wielomianowy)": "feature selection nuance",
     # NB theory edge cases (rarely examined deeply)
@@ -136,7 +137,6 @@ EXAM_UNLIKELY: dict[str, str] = {
     "Gry o sumie zerowej i niezerowej": "game taxonomy",
     # RL implementation / summary
     "Charakterystyka uczenia ze wzmocnieniem bez modelu": "summary characteristics",
-    "Model środowiska i planowanie w RL": "model-based RL aside",
     "Ruchy eksploracyjne": "tic-tac-toe demo detail",
     "Aktualizacja wartości (backup)": "TD backup step name",
     # Clustering / k-Means extras
@@ -149,8 +149,6 @@ EXAM_UNLIKELY: dict[str, str] = {
     # Misc peripheral
     "Gry logiczne jako obszar zastosowań SI": "motivation slide",
     "Projektowanie heurystyk (relaksacja, kombinacja, uczenie)": "heuristic design methods overview",
-    "Ocena działania modelu uczenia maszynowego": "evaluation procedure (overlaps train/test)",
-    "Ocena klasyfikacji (dokładność, niezależność zbiorów)": "evaluation metrics slide",
     "Ocena jakości skupień": "clustering evaluation (less common)",
 }
 
@@ -188,7 +186,11 @@ def main() -> None:
         "| Concept | Reason |",
         "|---------|--------|",
     ]
-    for name, reason in sorted(EXAM_UNLIKELY.items(), key=lambda x: x[0].lower()):
+    by_name = {c["concept"]: c for c in concepts}
+    for name, reason in sorted(
+        EXAM_UNLIKELY.items(),
+        key=lambda item: lecture_sort_key(by_name.get(item[0], {"concept": item[0], "source": ""})),
+    ):
         lines.append(f"| {name} | {reason} |")
 
     REVIEW_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")

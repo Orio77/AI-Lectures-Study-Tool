@@ -160,7 +160,29 @@ HTML = r"""<!DOCTYPE html>
       color: var(--muted);
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
+      text-align: right;
+      line-height: 1.25;
     }
+
+    .lecture-legend {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin: 0 0 0.45rem;
+      font-size: 0.68rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .lecture-legend-cols {
+      display: grid;
+      grid-template-columns: 3.2rem 1fr 3.6rem;
+      gap: 0.45rem;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .lecture-legend-cols span:last-child { text-align: right; }
 
     .card.lecture-highlight {
       border-width: 2px;
@@ -176,6 +198,60 @@ HTML = r"""<!DOCTYPE html>
       align-items: center;
       gap: 0.4rem;
       cursor: pointer;
+    }
+
+    .sort-control {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .sort-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    .sort-options {
+      display: flex;
+      flex: 1;
+      padding: 3px;
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      gap: 2px;
+    }
+
+    .sort-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.35rem 0.55rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+      white-space: nowrap;
+    }
+
+    .sort-btn:hover:not(.active) {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .sort-btn.active {
+      background: var(--panel);
+      color: var(--accent);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+
+    .sort-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
     }
 
     #layer-nav {
@@ -372,10 +448,20 @@ HTML = r"""<!DOCTYPE html>
         <input type="checkbox" id="filter-available" />
         Show only available + learned
       </label>
+      <div class="sort-control" role="group" aria-label="Sort concepts by">
+        <span class="sort-label">Sort by</span>
+        <div class="sort-options">
+          <button type="button" class="sort-btn active" data-sort="lecture">Lecture</button>
+          <button type="button" class="sort-btn" data-sort="name">Name</button>
+        </div>
+      </div>
     </div>
     <div id="lecture-progress">
       <h2>Lecture progress</h2>
-      <p class="stats" style="margin:0 0 0.5rem;font-size:0.72rem">Solid = learned · faded = incl. exam-unlikely</p>
+      <div class="lecture-legend">
+        <span>Solid bar = learned · faded bar behind = incl. exam-unlikely</span>
+        <span class="lecture-legend-cols" aria-hidden="true"><span></span><span></span><span>learned · exam</span></span>
+      </div>
       <div id="lecture-bars"></div>
     </div>
     <div id="layer-nav"></div>
@@ -392,7 +478,21 @@ HTML = r"""<!DOCTYPE html>
     let hideExamUnlikely = false;
     let offline = false;
     let selectedLecture = null;
+    let sortMode = "lecture";
 
+    const LECTURE_ORDER = ["wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10"];
+    const LECTURE_LABELS = {
+      wyk1: "wyk1 — Przeszukiwanie",
+      wyk2: "wyk2 — Gry logiczne",
+      wyk3: "wyk3 — CSP",
+      wyk4: "wyk4 — Planowanie",
+      wyk5: "wyk5 — Wnioskowanie",
+      wyk6: "wyk6 — UM i drzewa",
+      wyk8: "wyk8 — Klasyfikacja tekstu",
+      lec7: "lec7 — UM nienadzorowane",
+      lec9: "lec9 — Sieci neuronowe",
+      lec10: "lec10 — RL",
+    };
     const LECTURE_COLORS = {
       wyk1: "#2563eb", wyk2: "#059669", wyk3: "#d97706", wyk4: "#7c3aed",
       wyk5: "#db2777", wyk6: "#0891b2", wyk8: "#4f46e5", lec7: "#65a30d",
@@ -408,6 +508,7 @@ HTML = r"""<!DOCTYPE html>
     const progressBar = document.getElementById("progress-bar");
     const filterAvailableEl = document.getElementById("filter-available");
     const filterExamUnlikelyEl = document.getElementById("filter-exam-unlikely");
+    const sortButtons = Array.from(document.querySelectorAll(".sort-btn"));
 
     function escapeHtml(s) {
       return String(s)
@@ -454,6 +555,45 @@ HTML = r"""<!DOCTYPE html>
       return state === "available" || state === "learned" || state === "blocked";
     }
 
+    function lectureSortKey(name) {
+      const links = byName[name]?.source_links || [];
+      if (!links.length) return [LECTURE_ORDER.length, 0, name.toLowerCase()];
+      let bestIdx = LECTURE_ORDER.length;
+      let bestPage = 0;
+      for (const link of links) {
+        const idx = LECTURE_ORDER.indexOf(link.lecture);
+        const lecIdx = idx >= 0 ? idx : LECTURE_ORDER.length;
+        const page = link.page || 0;
+        if (lecIdx < bestIdx || (lecIdx === bestIdx && page < bestPage)) {
+          bestIdx = lecIdx;
+          bestPage = page;
+        }
+      }
+      return [bestIdx, bestPage, name.toLowerCase()];
+    }
+
+    function sortCardNames(names) {
+      const copy = [...names];
+      if (sortMode === "name") {
+        copy.sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
+      } else {
+        copy.sort((a, b) => {
+          const ka = lectureSortKey(a);
+          const kb = lectureSortKey(b);
+          return ka[0] - kb[0] || ka[1] - kb[1] || ka[2].localeCompare(kb[2], undefined, { sensitivity: "base" });
+        });
+      }
+      return copy;
+    }
+
+    function setSortMode(mode) {
+      sortMode = mode;
+      sortButtons.forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.sort === mode);
+      });
+      renderMain();
+    }
+
     function examUnlikelyBadge(c) {
       if (c?.exam_unlikely === 1) {
         return '<span class="badge exam-unlikely" title="' + escapeHtml(c.exam_unlikely_reason || "Unlikely on theory exam") + '">Exam-unlikely</span>';
@@ -470,8 +610,22 @@ HTML = r"""<!DOCTYPE html>
       return conceptLectures(name).has(lecture);
     }
 
-    function lectureProgress(lecture) {
-      const names = DATA?.lectures?.concepts?.[lecture] || [];
+    function getLecturesMeta() {
+      if (DATA?.lectures?.order?.length) return DATA.lectures;
+      const concepts = Object.fromEntries(LECTURE_ORDER.map(lec => [lec, []]));
+      for (const c of DATA?.concepts || []) {
+        for (const link of c.source_links || []) {
+          if (concepts[link.lecture]) concepts[link.lecture].push(c.concept);
+        }
+      }
+      for (const lec of LECTURE_ORDER) {
+        concepts[lec].sort((a, b) => a.localeCompare(b, "pl"));
+      }
+      return { order: LECTURE_ORDER, labels: LECTURE_LABELS, concepts };
+    }
+
+    function lectureProgress(lecture, lecturesMeta) {
+      const names = lecturesMeta?.concepts?.[lecture] || [];
       let learned = 0, examAdjusted = 0;
       for (const name of names) {
         const c = byName[name];
@@ -490,21 +644,27 @@ HTML = r"""<!DOCTYPE html>
     }
 
     function renderLectureProgress() {
-      if (!DATA?.lectures || !lectureBarsEl) return;
-      const order = DATA.lectures.order || [];
+      if (!DATA || !lectureBarsEl) return;
+      const lecturesMeta = getLecturesMeta();
+      const order = lecturesMeta.order || LECTURE_ORDER;
       lectureBarsEl.innerHTML = order.map(lec => {
-        const p = lectureProgress(lec);
+        const p = lectureProgress(lec, lecturesMeta);
         const color = LECTURE_COLORS[lec] || "#64748b";
         const active = selectedLecture === lec ? " active" : "";
-        const label = DATA.lectures.labels?.[lec] || lec;
+        const label = lecturesMeta.labels?.[lec] || LECTURE_LABELS[lec] || lec;
+        const learnedTitle = `${p.learned} of ${p.total} learned`;
+        const examTitle = `${p.examAdjusted} of ${p.total} counted for exam prep (learned + exam-unlikely)`;
         return `
           <div class="lecture-row${active}" data-lecture="${lec}" title="${escapeHtml(label)} — click to highlight cards">
             <div class="lecture-id">${escapeHtml(lec)}</div>
-            <div class="lecture-track">
+            <div class="lecture-track" title="${escapeHtml(learnedTitle)} · ${escapeHtml(examTitle)}">
               <div class="lecture-bar exam-adjusted" style="width:${p.examPct}%;background:${color}"></div>
-              <div class="lecture-bar actual" style="width:${p.learnedPct}%;background:${color}"></div>
+              <div class="lecture-bar actual" style="width:${Math.max(p.learnedPct, p.learnedPct > 0 ? 1.5 : 0)}%;background:${color}"></div>
             </div>
-            <div class="lecture-pct">${Math.round(p.learnedPct)}% · ${Math.round(p.examPct)}%</div>
+            <div class="lecture-pct" title="${escapeHtml(learnedTitle)} · ${escapeHtml(examTitle)}">
+              <div>${Math.round(p.learnedPct)}%</div>
+              <div>${Math.round(p.examPct)}%</div>
+            </div>
           </div>`;
       }).join("");
 
@@ -695,7 +855,7 @@ HTML = r"""<!DOCTYPE html>
       const related = selected ? relatedSets(selected) : null;
 
       DATA.layers.forEach((names, level) => {
-        const filtered = names.filter(shouldShowCard);
+        const filtered = sortCardNames(names.filter(shouldShowCard));
         if (!filtered.length) return;
 
         const section = document.createElement("section");
@@ -801,6 +961,10 @@ HTML = r"""<!DOCTYPE html>
     filterExamUnlikelyEl.addEventListener("change", () => {
       hideExamUnlikely = filterExamUnlikelyEl.checked;
       renderMain();
+    });
+
+    sortButtons.forEach(btn => {
+      btn.addEventListener("click", () => setSortMode(btn.dataset.sort));
     });
 
     loadData();
