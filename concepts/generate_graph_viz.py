@@ -28,6 +28,8 @@ HTML = r"""<!DOCTYPE html>
       --highlight: #fef3c7;
       --highlight-border: #f59e0b;
       --prereq: #059669;
+      --path-end: #7c3aed;
+      --path-end-soft: #ede9fe;
       --learned-bg: #ecfdf5;
       --learned-border: #10b981;
       --locked-opacity: 0.42;
@@ -370,6 +372,31 @@ HTML = r"""<!DOCTYPE html>
       background: var(--accent-soft);
       filter: none;
     }
+    .card.related-path-end {
+      opacity: 1;
+      border-color: var(--path-end);
+      border-width: 2px;
+      background: var(--path-end-soft);
+      filter: none;
+      box-shadow: 0 2px 10px rgba(124, 58, 237, 0.18);
+    }
+    .card.path-completed {
+      opacity: 1;
+      border-color: var(--path-end);
+      border-width: 2px;
+      background: var(--path-end-soft);
+      filter: none;
+      box-shadow: 0 2px 10px rgba(124, 58, 237, 0.18);
+    }
+    .card.learned.path-completed {
+      background: var(--path-end-soft);
+      border-color: var(--path-end);
+    }
+    .card.selected.related-path-end {
+      border-color: var(--path-end);
+      background: var(--path-end-soft);
+      box-shadow: 0 2px 10px rgba(124, 58, 237, 0.22);
+    }
     .card.learned { background: var(--learned-bg); border-color: var(--learned-border); }
     .card.locked { opacity: var(--locked-opacity); }
     .card.dimmed,
@@ -413,6 +440,12 @@ HTML = r"""<!DOCTYPE html>
       font-size: 0.74rem;
     }
     .tag.prereq { color: var(--prereq); }
+    .tag.bridge {
+      color: var(--path-end);
+      border: 1px dashed var(--path-end);
+      background: var(--path-end-soft);
+    }
+    .tag.path-end { color: var(--path-end); font-weight: 600; }
     .tag.count { color: var(--muted); }
     .empty { color: var(--muted); font-size: 0.9rem; padding: 2rem 0; text-align: center; }
     .linkish { color: var(--accent); cursor: pointer; }
@@ -479,6 +512,8 @@ HTML = r"""<!DOCTYPE html>
     let offline = false;
     let selectedLecture = null;
     let sortMode = "lecture";
+    let pathRelated = null;
+    let completedPathNodes = new Set();
 
     const LECTURE_ORDER = ["wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10"];
     const LECTURE_LABELS = {
@@ -550,6 +585,7 @@ HTML = r"""<!DOCTYPE html>
     function shouldShowCard(name) {
       if (!matchesFilter(name)) return false;
       if (hideExamUnlikely && byName[name]?.exam_unlikely === 1) return false;
+      if (selected && pathRelated?.all.has(name)) return true;
       if (!filterAvailableOnly) return true;
       const state = conceptState(name);
       return state === "available" || state === "learned" || state === "blocked";
@@ -697,11 +733,141 @@ HTML = r"""<!DOCTYPE html>
       return { borderColor: color + "88", background: "transparent", classExtra: "lecture-highlight" };
     }
 
+    function isExamUnlikely(name) {
+      return byName[name]?.exam_unlikely === 1;
+    }
+
+    function canTraverseNode(name) {
+      if (!hideExamUnlikely) return true;
+      return !isExamUnlikely(name);
+    }
+
+    function collectReachable(seedNames, getNeighbors) {
+      const queue = [...seedNames];
+      const visited = new Set();
+      const reached = new Set();
+
+      while (queue.length) {
+        const current = queue.shift();
+        if (!current || visited.has(current)) continue;
+        visited.add(current);
+        if (!byName[current]) continue;
+
+        if (canTraverseNode(current)) {
+          reached.add(current);
+        }
+
+        for (const next of getNeighbors(current) || []) {
+          if (!visited.has(next)) queue.push(next);
+        }
+      }
+      return reached;
+    }
+
+    function traverseForward(seedNames) {
+      const queue = [...seedNames];
+      const visited = new Set();
+      const forward = new Set();
+      const bridges = new Set();
+
+      while (queue.length) {
+        const current = queue.shift();
+        if (!current || visited.has(current)) continue;
+        visited.add(current);
+        if (!byName[current]) continue;
+
+        if (isExamUnlikely(current)) {
+          bridges.add(current);
+          if (!hideExamUnlikely) forward.add(current);
+        } else {
+          forward.add(current);
+        }
+
+        for (const next of DATA.dependents[current] || []) {
+          if (!visited.has(next)) queue.push(next);
+        }
+      }
+      return { forward, bridges };
+    }
+
+    function hasNonExamSuccessor(name) {
+      const queue = [...(DATA.dependents[name] || [])];
+      const visited = new Set();
+      while (queue.length) {
+        const current = queue.shift();
+        if (!current || visited.has(current)) continue;
+        visited.add(current);
+        if (!byName[current]) continue;
+        if (!isExamUnlikely(current)) return true;
+        for (const next of DATA.dependents[current] || []) {
+          if (!visited.has(next)) queue.push(next);
+        }
+      }
+      return false;
+    }
+
+    function buildExamPath(name) {
+      const unlockSeeds = DATA.dependents[name] || [];
+      const { forward, bridges } = traverseForward(unlockSeeds);
+      const endpoints = new Set();
+      for (const node of forward) {
+        if (!hasNonExamSuccessor(node)) endpoints.add(node);
+      }
+      const isDeadEnd = hideExamUnlikely && forward.size === 0;
+      if (isDeadEnd) endpoints.add(name);
+      return { forward, bridges, endpoints, isDeadEnd };
+    }
+
+    function getExamEndpoints() {
+      const endpoints = new Set();
+      for (const name of Object.keys(byName)) {
+        if (hideExamUnlikely && isExamUnlikely(name)) continue;
+        const hasForward = hideExamUnlikely
+          ? hasNonExamSuccessor(name)
+          : (DATA.dependents[name] || []).length > 0;
+        if (!hasForward) endpoints.add(name);
+      }
+      return endpoints;
+    }
+
+    function recomputeCompletedPathNodes() {
+      const completed = new Set();
+      for (const ep of getExamEndpoints()) {
+        if (!isLearned(ep)) continue;
+        const ancestors = collectReachable(
+          byName[ep]?.depends_on || [],
+          node => byName[node]?.depends_on || []
+        );
+        let allLearned = true;
+        for (const a of ancestors) {
+          if (!isLearned(a)) {
+            allLearned = false;
+            break;
+          }
+        }
+        if (!allLearned) continue;
+        completed.add(ep);
+        for (const a of ancestors) completed.add(a);
+      }
+      completedPathNodes = completed;
+      return completed;
+    }
+
     function relatedSets(name) {
-      const prereqs = new Set(byName[name]?.depends_on || []);
-      const unlocks = new Set(DATA.dependents[name] || []);
+      const prereqSeeds = byName[name]?.depends_on || [];
+      const prereqs = collectReachable(prereqSeeds, node => byName[node]?.depends_on || []);
+      const examPath = buildExamPath(name);
+      const unlocks = examPath.forward;
       const all = new Set([name, ...prereqs, ...unlocks]);
-      return { prereqs, unlocks, all };
+      return {
+        prereqs,
+        unlocks,
+        endpoints: examPath.endpoints,
+        bridges: examPath.bridges,
+        isDeadEnd: examPath.isDeadEnd,
+        all,
+        examPath,
+      };
     }
 
     function updateStats() {
@@ -725,6 +891,7 @@ HTML = r"""<!DOCTYPE html>
       if (DATA?.stats) {
         DATA.stats.learned = learned;
       }
+      recomputeCompletedPathNodes();
     }
 
     async function loadData() {
@@ -773,9 +940,37 @@ HTML = r"""<!DOCTYPE html>
       const prereqs = c.depends_on || [];
       const unlocks = DATA.dependents[name] || [];
       const links = c.source_links || [];
+      const examPath = buildExamPath(name);
+      const forwardOrdered = sortCardNames([...examPath.forward]);
+      const bridgesOrdered = sortCardNames([...examPath.bridges]);
 
       const canLearn = state === "available" && !offline;
       const canUnlearn = c.learned === 1 && !offline;
+
+      let examPathSection = "";
+      if (hideExamUnlikely) {
+        if (examPath.isDeadEnd) {
+          examPathSection = `
+            <h3>Exam path forward (0)</h3>
+            <div class="stats">No exam-relevant concepts ahead on this branch — path ends here.</div>
+            ${bridgesOrdered.length
+              ? `<div class="stats">Skipped bridges (exam-unlikely):</div>
+                 <div class="tags">${bridgesOrdered.map(b =>
+                   `<span class="tag bridge linkish" data-jump="${escapeHtml(b)}">${escapeHtml(b)}</span>`
+                 ).join("")}</div>`
+              : ""}`;
+        } else {
+          examPathSection = `
+            <h3>Exam path forward (${forwardOrdered.length})</h3>
+            <div class="tags">${forwardOrdered.length
+              ? forwardOrdered.map(d => {
+                  const isEnd = examPath.endpoints.has(d);
+                  const cls = isEnd ? "tag path-end linkish" : "tag linkish";
+                  return `<span class="${cls}" data-jump="${escapeHtml(d)}">${escapeHtml(d)}</span>`;
+                }).join("")
+              : "<span class='tag count'>none</span>"}</div>`;
+        }
+      }
 
       detailEl.innerHTML = `
         <h2>${escapeHtml(name)}</h2>
@@ -801,6 +996,7 @@ HTML = r"""<!DOCTYPE html>
         <div class="tags">${unlocks.length
           ? unlocks.map(d => `<span class="tag linkish" data-jump="${escapeHtml(d)}">${escapeHtml(d)}</span>`).join("")
           : "<span class='tag count'>none</span>"}</div>
+        ${examPathSection}
         ${links.length ? `<h3>Sources</h3><ul class="source-link-list">${links.map(l =>
           `<li><span class="linkish" data-pdf="${escapeHtml(l.url)}">${escapeHtml(l.label)}</span></li>`
         ).join("")}</ul>` : ""}
@@ -852,7 +1048,9 @@ HTML = r"""<!DOCTYPE html>
       if (!DATA) return;
       mainEl.innerHTML = offline ? mainEl.innerHTML : "";
       let visible = 0;
-      const related = selected ? relatedSets(selected) : null;
+      pathRelated = selected ? relatedSets(selected) : null;
+      const related = pathRelated;
+      recomputeCompletedPathNodes();
 
       DATA.layers.forEach((names, level) => {
         const filtered = sortCardNames(names.filter(shouldShowCard));
@@ -882,7 +1080,7 @@ HTML = r"""<!DOCTYPE html>
           card.id = "card-" + cssId(name);
 
           if (selectedLecture) {
-            const conceptFocus = related?.all.has(name);
+            const conceptFocus = related?.all.has(name) || completedPathNodes.has(name);
             if (belongsToLecture(name, selectedLecture)) {
               if (!conceptFocus) {
                 const style = lectureCardStyle(name, state);
@@ -899,10 +1097,17 @@ HTML = r"""<!DOCTYPE html>
 
           if (selected === name) {
             card.classList.add("selected");
-          } else if (related?.prereqs.has(name)) {
-            card.classList.add("related-prereq");
+            if (related?.isDeadEnd && hideExamUnlikely) {
+              card.classList.add("related-path-end");
+            }
+          } else if (completedPathNodes.has(name)) {
+            card.classList.add("path-completed");
+          } else if (related?.endpoints.has(name)) {
+            card.classList.add("related-path-end");
           } else if (related?.unlocks.has(name)) {
             card.classList.add("related-unlock");
+          } else if (related?.prereqs.has(name)) {
+            card.classList.add("related-prereq");
           } else if (related && !related.all.has(name)) {
             card.classList.add("dimmed");
           }
@@ -961,6 +1166,7 @@ HTML = r"""<!DOCTYPE html>
     filterExamUnlikelyEl.addEventListener("change", () => {
       hideExamUnlikely = filterExamUnlikelyEl.checked;
       renderMain();
+      if (selected && byName[selected]) renderDetail(selected);
     });
 
     sortButtons.forEach(btn => {
