@@ -1,0 +1,165 @@
+[
+  {
+    "concept": "Duży model językowy (LLM) – definicja i skala",
+    "source": "lec11 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Trening LLM – trzy etapy (pre-training, fine-tuning, alignment)",
+    "source": "lec11 p.3",
+    "depends_on": [
+      "Duży model językowy (LLM) – definicja i skala"
+    ]
+  },
+  {
+    "concept": "Proces wytwarzania LLM (dane vs model)",
+    "source": "lec11 p.4",
+    "depends_on": [
+      "Trening LLM – trzy etapy (pre-training, fine-tuning, alignment)"
+    ]
+  },
+  {
+    "concept": "Trening wstępny (pre-training, predykcja następnego tokenu)",
+    "source": "lec11 p.5-6",
+    "depends_on": [
+      "Trening LLM – trzy etapy (pre-training, fine-tuning, alignment)",
+      "Strategie dekodowania autoregresywnego"
+    ]
+  },
+  {
+    "concept": "Dostrajanie do zadania (Supervised Fine-tuning, SFT)",
+    "source": "lec11 p.8-9",
+    "depends_on": [
+      "Trening LLM – trzy etapy (pre-training, fine-tuning, alignment)"
+    ]
+  },
+  {
+    "concept": "Typy instrukcji w dostrajaniu",
+    "source": "lec11 p.8,11",
+    "depends_on": [
+      "Dostrajanie do zadania (Supervised Fine-tuning, SFT)"
+    ]
+  },
+  {
+    "concept": "Wychowanie / dopasowanie modelu (alignment)",
+    "source": "lec11 p.12-13",
+    "depends_on": [
+      "Trening LLM – trzy etapy (pre-training, fine-tuning, alignment)"
+    ]
+  },
+  {
+    "concept": "Uczenie ze wzmocnieniem z informacją zwrotną od ludzi (RLHF)",
+    "source": "lec11 p.13-16",
+    "depends_on": [
+      "Wychowanie / dopasowanie modelu (alignment)",
+      "Cel uczenia ze wzmocnieniem"
+    ]
+  },
+  {
+    "concept": "Sformułowanie RL dla LLM (stan=prompt, akcja=odpowiedź, nagroda)",
+    "source": "lec11 p.17",
+    "depends_on": [
+      "Uczenie ze wzmocnieniem z informacją zwrotną od ludzi (RLHF)"
+    ]
+  },
+  {
+    "concept": "Proximal Policy Optimization (PPO)",
+    "source": "lec11 p.18-20",
+    "depends_on": [
+      "Uczenie ze wzmocnieniem z informacją zwrotną od ludzi (RLHF)"
+    ]
+  },
+  {
+    "concept": "Modele fundamentowe vs domenowe",
+    "source": "lec11 p.21",
+    "depends_on": [
+      "Duży model językowy (LLM) – definicja i skala"
+    ]
+  },
+  {
+    "concept": "Adaptacja do domeny i języka (continual pre-training, dystylacja)",
+    "source": "lec11 p.21",
+    "depends_on": [
+      "Trening wstępny (pre-training, predykcja następnego tokenu)",
+      "Wychowanie / dopasowanie modelu (alignment)"
+    ]
+  },
+  {
+    "concept": "Pobudzenie (prompt) i inżynieria promptów",
+    "source": "lec11 p.22",
+    "depends_on": [
+      "Duży model językowy (LLM) – definicja i skala"
+    ]
+  },
+  {
+    "concept": "System prompt",
+    "source": "lec11 p.22",
+    "depends_on": [
+      "Pobudzenie (prompt) i inżynieria promptów"
+    ]
+  },
+  {
+    "concept": "Uczenie w kontekście (in-context learning)",
+    "source": "lec11 p.23,34",
+    "depends_on": [
+      "Pobudzenie (prompt) i inżynieria promptów",
+      "Dostrajanie do zadania (Supervised Fine-tuning, SFT)"
+    ]
+  },
+  {
+    "concept": "Niedeterminizm i wrażliwość promptów",
+    "source": "lec11 p.24",
+    "depends_on": [
+      "Pobudzenie (prompt) i inżynieria promptów"
+    ]
+  },
+  {
+    "concept": "Typy promptów (instrukcje, pytania)",
+    "source": "lec11 p.25",
+    "depends_on": [
+      "Pobudzenie (prompt) i inżynieria promptów"
+    ]
+  },
+  {
+    "concept": "Zasady pisania promptów",
+    "source": "lec11 p.26-27",
+    "depends_on": [
+      "Pobudzenie (prompt) i inżynieria promptów"
+    ]
+  },
+  {
+    "concept": "Prompting zero-shot i few-shot",
+    "source": "lec11 p.28-29",
+    "depends_on": [
+      "Uczenie w kontekście (in-context learning)"
+    ]
+  },
+  {
+    "concept": "Chain-of-Thought (CoT) prompting",
+    "source": "lec11 p.29-33",
+    "depends_on": [
+      "Prompting zero-shot i few-shot"
+    ]
+  },
+  {
+    "concept": "Zaawansowane techniki promptowania (Reflexion, self-consistency, least-to-most)",
+    "source": "lec11 p.29",
+    "depends_on": [
+      "Chain-of-Thought (CoT) prompting"
+    ]
+  },
+  {
+    "concept": "Optymalizacja i automatyczny dobór promptów",
+    "source": "lec11 p.35-37",
+    "depends_on": [
+      "Pobudzenie (prompt) i inżynieria promptów"
+    ]
+  },
+  {
+    "concept": "Parametry generowania LLM (temperatura, top-p, kary)",
+    "source": "lec11 p.38",
+    "depends_on": [
+      "Duży model językowy (LLM) – definicja i skala"
+    ]
+  }
+]

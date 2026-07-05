@@ -9,6 +9,7 @@ from source_links import LECTURE_PDFS, attach_source_links, parse_source
 
 LECTURE_ORDER = [
     "wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10",
+    "lec11", "lec12",
 ]
 
 def lecture_sort_key(concept: dict) -> tuple[int, int, str]:
@@ -38,6 +39,8 @@ LECTURE_LABELS: dict[str, str] = {
     "lec7": "lec7 — UM nienadzorowane",
     "lec9": "lec9 — Sieci neuronowe",
     "lec10": "lec10 — RL",
+    "lec11": "lec11 — LLM",
+    "lec12": "lec12 — RAG / wyszukiwanie semantyczne",
 }
 
 

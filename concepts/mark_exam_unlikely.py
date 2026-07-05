@@ -150,6 +150,20 @@ EXAM_UNLIKELY: dict[str, str] = {
     "Gry logiczne jako obszar zastosowań SI": "motivation slide",
     "Projektowanie heurystyk (relaksacja, kombinacja, uczenie)": "heuristic design methods overview",
     "Ocena jakości skupień": "clustering evaluation (less common)",
+    # LLMs (lec11) — pipeline detail, tooling, technique catalogs
+    "Proces wytwarzania LLM (dane vs model)": "LLM production pipeline diagram",
+    "Typy instrukcji w dostrajaniu": "instruction-type list",
+    "Proximal Policy Optimization (PPO)": "specific RL algorithm detail",
+    "Zasady pisania promptów": "prompt-writing tips",
+    "Zaawansowane techniki promptowania (Reflexion, self-consistency, least-to-most)": "advanced prompting technique catalog",
+    "Optymalizacja i automatyczny dobór promptów": "advanced prompt optimization",
+    "Parametry generowania LLM (temperatura, top-p, kary)": "API generation parameters",
+    # Semantic retrieval / RAG / agents (lec12) — lists, specific models, case studies
+    "Zadania wyszukiwania tekstów (QA, IR, CQA, filtrowanie, rekomendacja)": "task taxonomy list",
+    "Miary oceny rankingu trafności (precyzja@k, MAP, MRR, nDCG)": "ranking metrics list",
+    "monoBERT (cross-encoder do re-rankingu)": "specific re-ranking model",
+    "Systemy wieloagentowe (multiagent, planner–executor)": "frontier architecture overview",
+    "ToRA – agent rozumujący z integracją narzędzi": "tool-integration case study",
 }
 
 

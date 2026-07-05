@@ -278,22 +278,34 @@ def canonical_name(name: str) -> str:
 
 def load_all_concepts():
     all_items = []
-    for path in sorted(CONCEPTS_DIR.glob("SIiIW*.json")):
-        with open(path, encoding="utf-8") as f:
-            items = json.load(f)
-        for item in items:
-            item["_file"] = path.name
-            all_items.append(item)
-    aike = CONCEPTS_DIR / "AIKE-lec7.json"
-    if aike.exists():
-        with open(aike, encoding="utf-8") as f:
-            for item in json.load(f):
-                item["_file"] = aike.name
+    seen_files: set[str] = set()
+    for pattern in ("SIiIW*.json", "AIKE*.json"):
+        for path in sorted(CONCEPTS_DIR.glob(pattern)):
+            if path.name in seen_files:
+                continue
+            seen_files.add(path.name)
+            with open(path, encoding="utf-8") as f:
+                items = json.load(f)
+            for item in items:
+                item["_file"] = path.name
                 all_items.append(item)
     return all_items
 
 
-def deduplicate(items):
+def load_learned_state() -> dict[str, int]:
+    """Snapshot learned flags from the existing deduplicated.json so re-runs
+    don't wipe manually-tracked study progress (learned is toggled via the
+    server and is not reproducible from code, unlike exam_unlikely)."""
+    out = CONCEPTS_DIR / "deduplicated.json"
+    if not out.exists():
+        return {}
+    with open(out, encoding="utf-8") as f:
+        prior = json.load(f)
+    return {c["concept"]: c.get("learned", 0) for c in prior}
+
+
+def deduplicate(items, learned_state=None):
+    learned_state = learned_state or {}
     merged = {}
     for item in items:
         orig = item["concept"]
@@ -327,7 +339,7 @@ def deduplicate(items):
                 "concept": canon,
                 "source": "; ".join(sorted(entry["source"], key=lambda s: s.lower())),
                 "depends_on": deps,
-                "learned": 0,
+                "learned": learned_state.get(canon, 0),
                 "exam_unlikely": 0,
             }
         )
@@ -338,8 +350,11 @@ def deduplicate(items):
 def main():
     items = load_all_concepts()
     print(f"Loaded {len(items)} concepts from source files")
-    deduped = deduplicate(items)
+    learned_state = load_learned_state()
+    deduped = deduplicate(items, learned_state)
+    preserved = sum(c["learned"] for c in deduped)
     print(f"Deduplicated to {len(deduped)} unique concepts")
+    print(f"Preserved learned=1 on {preserved} concept(s) from prior deduplicated.json")
     out = CONCEPTS_DIR / "deduplicated.json"
     with open(out, "w", encoding="utf-8") as f:
         json.dump(deduped, f, ensure_ascii=False, indent=2)

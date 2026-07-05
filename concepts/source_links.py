@@ -18,10 +18,12 @@ LECTURE_PDFS: dict[str, str] = {
     "lec7": "AIKE-lec7-ML frameworks and unsupervised ML.pdf",
     "lec9": "SIiIW-lec9-_sieci_neuronowe.pdf",
     "lec10": "SIiIW_10 Uczenie ze wzmocnieniem-skrócone.pdf",
+    "lec11": "AIKE_lect11- LLMs.pdf",
+    "lec12": "AIKE_lec12--semantic retrieval - RAG-agents.pdf",
 }
 
 SEGMENT_RE = re.compile(
-    r"(wyk[1-8]|lec(?:7|9|10))\s+p\.?\s*([\d\s,\-p\.]+)",
+    r"(wyk\d+|lec\d+)\s+p\.?\s*([\d\s,\-p\.]+)",
     re.IGNORECASE,
 )
 FIRST_PAGE_RE = re.compile(r"\d+")

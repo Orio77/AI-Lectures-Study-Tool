@@ -1,6 +1,6 @@
 # Concepts marked as exam-unlikely
 
-**112** of **340** concepts marked (`exam_unlikely: 1`).
+**124** of **383** concepts marked (`exam_unlikely: 1`).
 Review and tell whether to remove them or keep selected ones.
 
 | Concept | Reason |
@@ -117,3 +117,15 @@ Review and tell whether to remove them or keep selected ones.
 | Ruchy eksploracyjne | tic-tac-toe demo detail |
 | Aktualizacja wartości (backup) | TD backup step name |
 | Charakterystyka uczenia ze wzmocnieniem bez modelu | summary characteristics |
+| Proces wytwarzania LLM (dane vs model) | LLM production pipeline diagram |
+| Typy instrukcji w dostrajaniu | instruction-type list |
+| Proximal Policy Optimization (PPO) | specific RL algorithm detail |
+| Zasady pisania promptów | prompt-writing tips |
+| Zaawansowane techniki promptowania (Reflexion, self-consistency, least-to-most) | advanced prompting technique catalog |
+| Optymalizacja i automatyczny dobór promptów | advanced prompt optimization |
+| Parametry generowania LLM (temperatura, top-p, kary) | API generation parameters |
+| Zadania wyszukiwania tekstów (QA, IR, CQA, filtrowanie, rekomendacja) | task taxonomy list |
+| Miary oceny rankingu trafności (precyzja@k, MAP, MRR, nDCG) | ranking metrics list |
+| monoBERT (cross-encoder do re-rankingu) | specific re-ranking model |
+| Systemy wieloagentowe (multiagent, planner–executor) | frontier architecture overview |
+| ToRA – agent rozumujący z integracją narzędzi | tool-integration case study |

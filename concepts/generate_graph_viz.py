@@ -515,7 +515,7 @@ HTML = r"""<!DOCTYPE html>
     let pathRelated = null;
     let completedPathNodes = new Set();
 
-    const LECTURE_ORDER = ["wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10"];
+    const LECTURE_ORDER = ["wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10", "lec11", "lec12"];
     const LECTURE_LABELS = {
       wyk1: "wyk1 — Przeszukiwanie",
       wyk2: "wyk2 — Gry logiczne",
@@ -527,11 +527,13 @@ HTML = r"""<!DOCTYPE html>
       lec7: "lec7 — UM nienadzorowane",
       lec9: "lec9 — Sieci neuronowe",
       lec10: "lec10 — RL",
+      lec11: "lec11 — LLM",
+      lec12: "lec12 — RAG / wyszukiwanie semantyczne",
     };
     const LECTURE_COLORS = {
       wyk1: "#2563eb", wyk2: "#059669", wyk3: "#d97706", wyk4: "#7c3aed",
       wyk5: "#db2777", wyk6: "#0891b2", wyk8: "#4f46e5", lec7: "#65a30d",
-      lec9: "#ea580c", lec10: "#be123c",
+      lec9: "#ea580c", lec10: "#be123c", lec11: "#0d9488", lec12: "#9333ea",
     };
 
     const statsEl = document.getElementById("stats");
@@ -586,6 +588,7 @@ HTML = r"""<!DOCTYPE html>
       if (!matchesFilter(name)) return false;
       if (hideExamUnlikely && byName[name]?.exam_unlikely === 1) return false;
       if (selected && pathRelated?.all.has(name)) return true;
+      if (selectedLecture && !belongsToLecture(name, selectedLecture)) return false;
       if (!filterAvailableOnly) return true;
       const state = conceptState(name);
       return state === "available" || state === "learned" || state === "blocked";
@@ -691,7 +694,7 @@ HTML = r"""<!DOCTYPE html>
         const learnedTitle = `${p.learned} of ${p.total} learned`;
         const examTitle = `${p.examAdjusted} of ${p.total} counted for exam prep (learned + exam-unlikely)`;
         return `
-          <div class="lecture-row${active}" data-lecture="${lec}" title="${escapeHtml(label)} — click to highlight cards">
+          <div class="lecture-row${active}" data-lecture="${lec}" title="${escapeHtml(label)} — click to filter by lecture">
             <div class="lecture-id">${escapeHtml(lec)}</div>
             <div class="lecture-track" title="${escapeHtml(learnedTitle)} · ${escapeHtml(examTitle)}">
               <div class="lecture-bar exam-adjusted" style="width:${p.examPct}%;background:${color}"></div>
@@ -1079,19 +1082,15 @@ HTML = r"""<!DOCTYPE html>
           if (c.exam_unlikely === 1) card.classList.add("exam-unlikely-card");
           card.id = "card-" + cssId(name);
 
-          if (selectedLecture) {
+          if (selectedLecture && belongsToLecture(name, selectedLecture)) {
             const conceptFocus = related?.all.has(name) || completedPathNodes.has(name);
-            if (belongsToLecture(name, selectedLecture)) {
-              if (!conceptFocus) {
-                const style = lectureCardStyle(name, state);
-                if (style) {
-                  card.classList.add(style.classExtra);
-                  card.style.borderColor = style.borderColor;
-                  card.style.background = style.background;
-                }
+            if (!conceptFocus) {
+              const style = lectureCardStyle(name, state);
+              if (style) {
+                card.classList.add(style.classExtra);
+                card.style.borderColor = style.borderColor;
+                card.style.background = style.background;
               }
-            } else if (!conceptFocus) {
-              card.classList.add("lecture-dimmed");
             }
           }
 

@@ -1,0 +1,147 @@
+[
+  {
+    "concept": "Wyszukiwanie semantyczne (semantic retrieval)",
+    "source": "lec12 p.2",
+    "depends_on": []
+  },
+  {
+    "concept": "Problemy wyszukiwania semantycznego (reprezentacja, dopasowanie, efektywność)",
+    "source": "lec12 p.2",
+    "depends_on": [
+      "Wyszukiwanie semantyczne (semantic retrieval)"
+    ]
+  },
+  {
+    "concept": "Zadania wyszukiwania tekstów (QA, IR, CQA, filtrowanie, rekomendacja)",
+    "source": "lec12 p.4",
+    "depends_on": [
+      "Wyszukiwanie semantyczne (semantic retrieval)"
+    ]
+  },
+  {
+    "concept": "Schemat wyszukiwania: retrieval leksykalny + re-ranking",
+    "source": "lec12 p.5",
+    "depends_on": [
+      "Wyszukiwanie semantyczne (semantic retrieval)"
+    ]
+  },
+  {
+    "concept": "Wyszukiwanie leksykalne (odwrócony indeks, BM25)",
+    "source": "lec12 p.5-6",
+    "depends_on": [
+      "Schemat wyszukiwania: retrieval leksykalny + re-ranking"
+    ]
+  },
+  {
+    "concept": "Re-ranking (dostrajanie rankingu uczeniem maszynowym dla top-k)",
+    "source": "lec12 p.5",
+    "depends_on": [
+      "Schemat wyszukiwania: retrieval leksykalny + re-ranking"
+    ]
+  },
+  {
+    "concept": "Miary oceny rankingu trafności (precyzja@k, MAP, MRR, nDCG)",
+    "source": "lec12 p.7",
+    "depends_on": [
+      "Schemat wyszukiwania: retrieval leksykalny + re-ranking"
+    ]
+  },
+  {
+    "concept": "Modele interakcji zapytanie–dokument (representation- vs interaction-based)",
+    "source": "lec12 p.8-9",
+    "depends_on": [
+      "Schemat wyszukiwania: retrieval leksykalny + re-ranking"
+    ]
+  },
+  {
+    "concept": "monoBERT (cross-encoder do re-rankingu)",
+    "source": "lec12 p.10-12",
+    "depends_on": [
+      "Re-ranking (dostrajanie rankingu uczeniem maszynowym dla top-k)",
+      "Modele interakcji zapytanie–dokument (representation- vs interaction-based)",
+      "Architektura i pre-trening BERT"
+    ]
+  },
+  {
+    "concept": "Retrieval Augmented Generation (RAG)",
+    "source": "lec12 p.13-14",
+    "depends_on": [
+      "Wyszukiwanie semantyczne (semantic retrieval)",
+      "Pobudzenie (prompt) i inżynieria promptów"
+    ]
+  },
+  {
+    "concept": "Zalety RAG (aktualność, redukcja halucynacji, wskazanie źródeł)",
+    "source": "lec12 p.14",
+    "depends_on": [
+      "Retrieval Augmented Generation (RAG)"
+    ]
+  },
+  {
+    "concept": "Segmentacja dokumentów (chunking) w RAG",
+    "source": "lec12 p.15",
+    "depends_on": [
+      "Retrieval Augmented Generation (RAG)"
+    ]
+  },
+  {
+    "concept": "Optymalizacja pipeline'u RAG (chunking, rewriting, re-ranking, regeneracja)",
+    "source": "lec12 p.15-16",
+    "depends_on": [
+      "Retrieval Augmented Generation (RAG)",
+      "Segmentacja dokumentów (chunking) w RAG",
+      "Re-ranking (dostrajanie rankingu uczeniem maszynowym dla top-k)"
+    ]
+  },
+  {
+    "concept": "Agenci oparci na LLM (LLM-based agents)",
+    "source": "lec12 p.18-20",
+    "depends_on": [
+      "Retrieval Augmented Generation (RAG)"
+    ]
+  },
+  {
+    "concept": "Komponenty agenta (środowisko, pamięć, narzędzia, planowanie)",
+    "source": "lec12 p.19",
+    "depends_on": [
+      "Agenci oparci na LLM (LLM-based agents)"
+    ]
+  },
+  {
+    "concept": "Pamięć agenta (krótko- i długoterminowa)",
+    "source": "lec12 p.21-23",
+    "depends_on": [
+      "Komponenty agenta (środowisko, pamięć, narzędzia, planowanie)"
+    ]
+  },
+  {
+    "concept": "Function Calling (wywoływanie narzędzi)",
+    "source": "lec12 p.24-25",
+    "depends_on": [
+      "Komponenty agenta (środowisko, pamięć, narzędzia, planowanie)"
+    ]
+  },
+  {
+    "concept": "Planowanie i rozumowanie agenta (ReAct, Reflexion)",
+    "source": "lec12 p.26-28",
+    "depends_on": [
+      "Komponenty agenta (środowisko, pamięć, narzędzia, planowanie)",
+      "Chain-of-Thought (CoT) prompting"
+    ]
+  },
+  {
+    "concept": "Systemy wieloagentowe (multiagent, planner–executor)",
+    "source": "lec12 p.17,27",
+    "depends_on": [
+      "Agenci oparci na LLM (LLM-based agents)"
+    ]
+  },
+  {
+    "concept": "ToRA – agent rozumujący z integracją narzędzi",
+    "source": "lec12 p.32-39",
+    "depends_on": [
+      "Function Calling (wywoływanie narzędzi)",
+      "Chain-of-Thought (CoT) prompting"
+    ]
+  }
+]
