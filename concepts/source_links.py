@@ -3,27 +3,38 @@
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 from urllib.parse import quote
+from config import JSON_PATH
 
-LECTURE_PDFS: dict[str, str] = {
-    "wyk1": "SIiIW-przeszukiwanie-wyk1.pdf",
-    "wyk2": "SIiIW_wyk2-gry logiczne.pdf",
-    "wyk3": "SIiIW_wyk3-CSP.pdf",
-    "wyk4": "SIiIW_wyk4-planowanie.pdf",
-    "wyk5": "SIiIW_wyk5-wnioskowanie i RW.pdf",
-    "wyk6": "SIiIW_wyk6-wprowadzenie do UM i drzew decyzyjnych.pdf",
-    "wyk8": "SIiIW_wyk8-Statystyczne uczenie - prosta klasyfikacja tekstu.pdf",
-    "lec7": "AIKE-lec7-ML frameworks and unsupervised ML.pdf",
-    "lec9": "SIiIW-lec9-_sieci_neuronowe.pdf",
-    "lec10": "SIiIW_10 Uczenie ze wzmocnieniem-skrócone.pdf",
-}
+def _load_pdfs_and_keys():
+    try:
+        with open(JSON_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                meta = data.get("meta", {})
+                pdfs = meta.get("pdfs", {})
+                keys = list(pdfs.keys())
+                if "groups" in meta:
+                    for g in meta["groups"]:
+                        if g["id"] not in keys:
+                            keys.append(g["id"])
+                return pdfs, keys
+    except Exception:
+        pass
+    return {}, []
 
-SEGMENT_RE = re.compile(
-    r"(wyk[1-8]|lec(?:7|9|10))\s+p\.?\s*([\d\s,\-p\.]+)",
-    re.IGNORECASE,
-)
+LECTURE_PDFS, LECTURE_KEYS = _load_pdfs_and_keys()
+
+if LECTURE_KEYS:
+    keys_sorted = sorted(LECTURE_KEYS, key=len, reverse=True)
+    pattern = r"\b(" + "|".join(re.escape(k) for k in keys_sorted) + r")\s+p\.?\s*([\d\s,\-p\.]+)"
+else:
+    pattern = r"(wyk[1-8]|lec(?:7|9|10))\s+p\.?\s*([\d\s,\-p\.]+)"
+
+SEGMENT_RE = re.compile(pattern, re.IGNORECASE)
 FIRST_PAGE_RE = re.compile(r"\d+")
 
 
@@ -40,20 +51,21 @@ def parse_source_segment(segment: str) -> dict | None:
     if not match:
         return None
     lecture = match.group(1).lower()
-    if lecture.startswith("lec"):
-        lecture = lecture.replace("lec", "lec", 1)
     page = first_page_number(match.group(2))
     if page is None:
         return None
     filename = LECTURE_PDFS.get(lecture)
-    if not filename:
-        return None
-    encoded = quote(filename)
+    if filename:
+        encoded = quote(filename)
+        url = f"/pdfs/{encoded}#page={page}"
+    else:
+        filename = ""
+        url = ""
     return {
         "lecture": lecture,
         "page": page,
         "filename": filename,
-        "url": f"/pdfs/{encoded}#page={page}",
+        "url": url,
         "label": f"{lecture} p.{page}",
     }
 

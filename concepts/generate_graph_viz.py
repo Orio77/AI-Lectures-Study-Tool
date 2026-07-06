@@ -13,7 +13,7 @@ HTML = r"""<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AI concepts — learning graph</title>
+  <title>Concept learning graph</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -467,7 +467,7 @@ HTML = r"""<!DOCTYPE html>
 <body>
   <aside id="sidebar">
     <header>
-      <h1>AI concepts — learning graph</h1>
+      <h1>Concept learning graph</h1>
       <div class="stats" id="stats">Loading…</div>
       <input id="search" type="search" placeholder="Search concept…" autocomplete="off" />
     </header>
@@ -515,24 +515,9 @@ HTML = r"""<!DOCTYPE html>
     let pathRelated = null;
     let completedPathNodes = new Set();
 
-    const LECTURE_ORDER = ["wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10"];
-    const LECTURE_LABELS = {
-      wyk1: "wyk1 — Przeszukiwanie",
-      wyk2: "wyk2 — Gry logiczne",
-      wyk3: "wyk3 — CSP",
-      wyk4: "wyk4 — Planowanie",
-      wyk5: "wyk5 — Wnioskowanie",
-      wyk6: "wyk6 — UM i drzewa",
-      wyk8: "wyk8 — Klasyfikacja tekstu",
-      lec7: "lec7 — UM nienadzorowane",
-      lec9: "lec9 — Sieci neuronowe",
-      lec10: "lec10 — RL",
-    };
-    const LECTURE_COLORS = {
-      wyk1: "#2563eb", wyk2: "#059669", wyk3: "#d97706", wyk4: "#7c3aed",
-      wyk5: "#db2777", wyk6: "#0891b2", wyk8: "#4f46e5", lec7: "#65a30d",
-      lec9: "#ea580c", lec10: "#be123c",
-    };
+    const LECTURE_ORDER = [];
+    const LECTURE_LABELS = {};
+    const LECTURE_COLORS = {};
 
     const statsEl = document.getElementById("stats");
     const searchEl = document.getElementById("search");
@@ -908,6 +893,27 @@ HTML = r"""<!DOCTYPE html>
         statsEl.textContent = "Offline";
         return;
       }
+
+      if (DATA.lectures) {
+        if (DATA.lectures.order) {
+          LECTURE_ORDER.length = 0;
+          LECTURE_ORDER.push(...DATA.lectures.order);
+        }
+        if (DATA.lectures.labels) {
+          for (const k in LECTURE_LABELS) delete LECTURE_LABELS[k];
+          Object.assign(LECTURE_LABELS, DATA.lectures.labels);
+        }
+        if (DATA.lectures.colors) {
+          for (const k in LECTURE_COLORS) delete LECTURE_COLORS[k];
+          Object.assign(LECTURE_COLORS, DATA.lectures.colors);
+        }
+      }
+      if (DATA.meta && DATA.meta.title) {
+        document.title = DATA.meta.title;
+        const h1 = document.querySelector("h1");
+        if (h1) h1.textContent = DATA.meta.title;
+      }
+
       byName = Object.fromEntries(DATA.concepts.map(c => [c.concept, c]));
       renderLayerNav();
       renderLectureProgress();

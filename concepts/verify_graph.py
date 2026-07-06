@@ -11,9 +11,10 @@ import json
 import sys
 from collections import defaultdict, deque
 from pathlib import Path
+from config import JSON_PATH
 
 CONCEPTS_DIR = Path(__file__).parent
-DEFAULT_JSON = CONCEPTS_DIR / "deduplicated.json"
+DEFAULT_JSON = JSON_PATH
 
 # Edges removed because they created cycles or reversed pedagogical order.
 # Applied by `verify_graph.py --fix` and encoded in deduplicate.py DROP_DEPENDS_ON.
@@ -40,9 +41,11 @@ class GraphReport:
 def load_concepts(path: Path) -> list[dict]:
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
-    if not isinstance(data, list):
-        raise ValueError("Expected a JSON array of concept objects.")
-    return data
+    if isinstance(data, dict) and "concepts" in data:
+        return data["concepts"]
+    if isinstance(data, list):
+        return data
+    raise ValueError("Expected a JSON array of concept objects or an object containing 'concepts'.")
 
 
 def build_graph(concepts: list[dict]) -> tuple[dict[str, list[str]], dict[str, dict]]:
@@ -263,8 +266,15 @@ def main() -> int:
         removed = break_cycles(graph)
         fixed = apply_removals(concepts, removed)
         out = args.output or args.json
+        with open(args.json, encoding="utf-8") as f:
+            original_data = json.load(f)
+        if isinstance(original_data, dict) and "concepts" in original_data:
+            original_data["concepts"] = fixed
+            save_payload = original_data
+        else:
+            save_payload = fixed
         with open(out, "w", encoding="utf-8") as f:
-            json.dump(fixed, f, ensure_ascii=False, indent=2)
+            json.dump(save_payload, f, ensure_ascii=False, indent=2)
             f.write("\n")
         print(f"\nRemoved {len(removed)} edge(s):")
         for node, dep in removed:

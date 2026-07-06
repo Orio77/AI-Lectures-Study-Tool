@@ -23,23 +23,33 @@ from urllib.parse import unquote, urlparse
 
 from graph_payload import build_payload
 
+from config import HOST, PORT, JSON_PATH, PDFS_DIR
 CONCEPTS_DIR = Path(__file__).parent
-LECTURES_DIR = CONCEPTS_DIR.parent
-JSON_PATH = CONCEPTS_DIR / "deduplicated.json"
 GRAPH_HTML = CONCEPTS_DIR / "graph.html"
-HOST = "127.0.0.1"
-PORT = 8765
 
 
 def load_concepts() -> list[dict]:
     with open(JSON_PATH, encoding="utf-8") as f:
-        return json.load(f)
+        data = json.load(f)
+    if isinstance(data, dict) and "concepts" in data:
+        return data["concepts"]
+    return data
 
 
 def save_concepts(concepts: list[dict]) -> None:
+    try:
+        with open(JSON_PATH, encoding="utf-8") as f:
+            original = json.load(f)
+    except Exception:
+        original = None
+    if isinstance(original, dict) and "concepts" in original:
+        original["concepts"] = concepts
+        payload = original
+    else:
+        payload = concepts
     tmp = JSON_PATH.with_suffix(".json.tmp")
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(concepts, f, ensure_ascii=False, indent=2)
+        json.dump(payload, f, ensure_ascii=False, indent=2)
         f.write("\n")
     os.replace(tmp, JSON_PATH)
 
@@ -103,7 +113,7 @@ class GraphHandler(BaseHTTPRequestHandler):
             if ".." in filename or filename.startswith("/"):
                 self.send_error(403)
                 return
-            pdf_path = LECTURES_DIR / filename
+            pdf_path = PDFS_DIR / filename
             if not pdf_path.is_file():
                 self.send_error(404)
                 return
@@ -152,7 +162,7 @@ def main() -> None:
     url = f"http://{HOST}:{PORT}"
     print(f"Serving {url}")
     print(f"  JSON: {JSON_PATH}")
-    print(f"  PDFs: {LECTURES_DIR}")
+    print(f"  PDFs: {PDFS_DIR}")
     print("Press Ctrl+C to stop.")
     try:
         server.serve_forever()

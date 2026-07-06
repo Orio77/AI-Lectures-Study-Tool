@@ -58,13 +58,31 @@ Different lectures will name the same idea differently. Merge manually.
    - Union `source` strings (semicolon-separated)
    - Union `depends_on`, rewriting through the map
    - Drop duplicate concepts after merge
-4. Write **`deduplicated.json`** — single source of truth.
-
-Add default fields on every concept:
+4. Write **`deduplicated.json`** — single source of truth, wrapped in a unified data-driven format:
 
 ```json
-"learned": 0,
-"exam_unlikely": 0
+{
+  "meta": {
+    "title": "AI concepts — learning graph",
+    "groups": [
+      { "id": "wyk1", "label": "wyk1 — Przeszukiwanie", "color": "#2563eb" },
+      ...
+    ],
+    "pdfs": {
+      "wyk1": "SIiIW-przeszukiwanie-wyk1.pdf",
+      ...
+    }
+  },
+  "concepts": [
+    {
+      "concept": "Formalizacja problemu jako przestrzeń stanów",
+      "source": "wyk1 p.21",
+      "depends_on": ["Komponenty problemu rozwiązywania"],
+      "learned": 0,
+      "exam_unlikely": 0
+    }
+  ]
+}
 ```
 
 **Tip:** keep merge decisions in code (`deduplicate.py`), not hand-edited JSON, so re-runs are reproducible.
@@ -172,10 +190,12 @@ Progress persists in `deduplicated.json` (`learned` field).
 ## File map (reference project)
 
 ```
+.env                     # local configuration settings (PORT, JSON path, PDF dir)
 concepts/
+  config.py              # parses configuration settings from .env
   SIiIW_wyk*.json          # per-lecture extractions (step 1)
   deduplicate.py           # merge map → deduplicated.json (step 2)
-  deduplicated.json        # canonical graph + learned state
+  deduplicated.json        # canonical graph + learned state + meta block
   verify_graph.py          # DAG validation/fix (step 3)
   mark_exam_unlikely.py    # optional exam tuning (step 4)
   source_links.py          # source → PDF URLs (step 5)

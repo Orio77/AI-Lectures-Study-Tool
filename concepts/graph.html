@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AI concepts — learning graph</title>
+  <title>Concept learning graph</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -370,6 +370,18 @@
       filter: none;
       box-shadow: 0 2px 10px rgba(124, 58, 237, 0.18);
     }
+    .card.path-completed {
+      opacity: 1;
+      border-color: var(--path-end);
+      border-width: 2px;
+      background: var(--path-end-soft);
+      filter: none;
+      box-shadow: 0 2px 10px rgba(124, 58, 237, 0.18);
+    }
+    .card.learned.path-completed {
+      background: var(--path-end-soft);
+      border-color: var(--path-end);
+    }
     .card.selected.related-path-end {
       border-color: var(--path-end);
       background: var(--path-end-soft);
@@ -445,7 +457,7 @@
 <body>
   <aside id="sidebar">
     <header>
-      <h1>AI concepts — learning graph</h1>
+      <h1>Concept learning graph</h1>
       <div class="stats" id="stats">Loading…</div>
       <input id="search" type="search" placeholder="Search concept…" autocomplete="off" />
     </header>
@@ -491,25 +503,11 @@
     let selectedLecture = null;
     let sortMode = "lecture";
     let pathRelated = null;
+    let completedPathNodes = new Set();
 
-    const LECTURE_ORDER = ["wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10"];
-    const LECTURE_LABELS = {
-      wyk1: "wyk1 — Przeszukiwanie",
-      wyk2: "wyk2 — Gry logiczne",
-      wyk3: "wyk3 — CSP",
-      wyk4: "wyk4 — Planowanie",
-      wyk5: "wyk5 — Wnioskowanie",
-      wyk6: "wyk6 — UM i drzewa",
-      wyk8: "wyk8 — Klasyfikacja tekstu",
-      lec7: "lec7 — UM nienadzorowane",
-      lec9: "lec9 — Sieci neuronowe",
-      lec10: "lec10 — RL",
-    };
-    const LECTURE_COLORS = {
-      wyk1: "#2563eb", wyk2: "#059669", wyk3: "#d97706", wyk4: "#7c3aed",
-      wyk5: "#db2777", wyk6: "#0891b2", wyk8: "#4f46e5", lec7: "#65a30d",
-      lec9: "#ea580c", lec10: "#be123c",
-    };
+    const LECTURE_ORDER = [];
+    const LECTURE_LABELS = {};
+    const LECTURE_COLORS = {};
 
     const statsEl = document.getElementById("stats");
     const searchEl = document.getElementById("search");
@@ -795,6 +793,41 @@
       return { forward, bridges, endpoints, isDeadEnd };
     }
 
+    function getExamEndpoints() {
+      const endpoints = new Set();
+      for (const name of Object.keys(byName)) {
+        if (hideExamUnlikely && isExamUnlikely(name)) continue;
+        const hasForward = hideExamUnlikely
+          ? hasNonExamSuccessor(name)
+          : (DATA.dependents[name] || []).length > 0;
+        if (!hasForward) endpoints.add(name);
+      }
+      return endpoints;
+    }
+
+    function recomputeCompletedPathNodes() {
+      const completed = new Set();
+      for (const ep of getExamEndpoints()) {
+        if (!isLearned(ep)) continue;
+        const ancestors = collectReachable(
+          byName[ep]?.depends_on || [],
+          node => byName[node]?.depends_on || []
+        );
+        let allLearned = true;
+        for (const a of ancestors) {
+          if (!isLearned(a)) {
+            allLearned = false;
+            break;
+          }
+        }
+        if (!allLearned) continue;
+        completed.add(ep);
+        for (const a of ancestors) completed.add(a);
+      }
+      completedPathNodes = completed;
+      return completed;
+    }
+
     function relatedSets(name) {
       const prereqSeeds = byName[name]?.depends_on || [];
       const prereqs = collectReachable(prereqSeeds, node => byName[node]?.depends_on || []);
@@ -833,6 +866,7 @@
       if (DATA?.stats) {
         DATA.stats.learned = learned;
       }
+      recomputeCompletedPathNodes();
     }
 
     async function loadData() {
@@ -849,6 +883,27 @@
         statsEl.textContent = "Offline";
         return;
       }
+
+      if (DATA.lectures) {
+        if (DATA.lectures.order) {
+          LECTURE_ORDER.length = 0;
+          LECTURE_ORDER.push(...DATA.lectures.order);
+        }
+        if (DATA.lectures.labels) {
+          for (const k in LECTURE_LABELS) delete LECTURE_LABELS[k];
+          Object.assign(LECTURE_LABELS, DATA.lectures.labels);
+        }
+        if (DATA.lectures.colors) {
+          for (const k in LECTURE_COLORS) delete LECTURE_COLORS[k];
+          Object.assign(LECTURE_COLORS, DATA.lectures.colors);
+        }
+      }
+      if (DATA.meta && DATA.meta.title) {
+        document.title = DATA.meta.title;
+        const h1 = document.querySelector("h1");
+        if (h1) h1.textContent = DATA.meta.title;
+      }
+
       byName = Object.fromEntries(DATA.concepts.map(c => [c.concept, c]));
       renderLayerNav();
       renderLectureProgress();
@@ -991,6 +1046,7 @@
       let visible = 0;
       pathRelated = selected ? relatedSets(selected) : null;
       const related = pathRelated;
+      recomputeCompletedPathNodes();
 
       DATA.layers.forEach((names, level) => {
         const filtered = sortCardNames(names.filter(shouldShowCard));
@@ -1020,7 +1076,7 @@
           card.id = "card-" + cssId(name);
 
           if (selectedLecture) {
-            const conceptFocus = related?.all.has(name);
+            const conceptFocus = related?.all.has(name) || completedPathNodes.has(name);
             if (belongsToLecture(name, selectedLecture)) {
               if (!conceptFocus) {
                 const style = lectureCardStyle(name, state);
@@ -1040,6 +1096,8 @@
             if (related?.isDeadEnd && hideExamUnlikely) {
               card.classList.add("related-path-end");
             }
+          } else if (completedPathNodes.has(name)) {
+            card.classList.add("path-completed");
           } else if (related?.endpoints.has(name)) {
             card.classList.add("related-path-end");
           } else if (related?.unlocks.has(name)) {

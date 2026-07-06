@@ -13,9 +13,9 @@ import json
 from pathlib import Path
 
 from graph_payload import LECTURE_ORDER, lecture_sort_key
+from config import JSON_PATH
 
 CONCEPTS_DIR = Path(__file__).parent
-JSON_PATH = CONCEPTS_DIR / "deduplicated.json"
 REVIEW_PATH = CONCEPTS_DIR / "exam_unlikely_review.md"
 
 # Curated: illustrative, tool-specific, historical, implementation trivia, or
@@ -155,7 +155,14 @@ EXAM_UNLIKELY: dict[str, str] = {
 
 def main() -> None:
     with open(JSON_PATH, encoding="utf-8") as f:
-        concepts = json.load(f)
+        data = json.load(f)
+
+    if isinstance(data, dict) and "concepts" in data:
+        concepts = data["concepts"]
+        has_wrapper = True
+    else:
+        concepts = data
+        has_wrapper = False
 
     names = {c["concept"] for c in concepts}
     unknown = set(EXAM_UNLIKELY) - names
@@ -173,8 +180,14 @@ def main() -> None:
             item["exam_unlikely"] = 0
             item.pop("exam_unlikely_reason", None)
 
+    if has_wrapper:
+        data["concepts"] = concepts
+        save_payload = data
+    else:
+        save_payload = concepts
+
     with open(JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(concepts, f, ensure_ascii=False, indent=2)
+        json.dump(save_payload, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
     lines = [

@@ -5,11 +5,27 @@ from __future__ import annotations
 
 from collections import defaultdict
 
+import json
+from config import JSON_PATH
 from source_links import LECTURE_PDFS, attach_source_links, parse_source
 
-LECTURE_ORDER = [
-    "wyk1", "wyk2", "wyk3", "wyk4", "wyk5", "wyk6", "wyk8", "lec7", "lec9", "lec10",
-]
+def _load_meta_config():
+    try:
+        with open(JSON_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                meta = data.get("meta", {})
+                groups = meta.get("groups", [])
+                order = [g["id"] for g in groups]
+                labels = {g["id"]: g["label"] for g in groups}
+                pdfs = meta.get("pdfs", {})
+                title = meta.get("title", "Concept learning graph")
+                return order, labels, pdfs, title, groups
+    except Exception:
+        pass
+    return [], {}, {}, "Concept learning graph", []
+
+LECTURE_ORDER, LECTURE_LABELS, LECTURE_PDFS, TITLE, GROUPS = _load_meta_config()
 
 def lecture_sort_key(concept: dict) -> tuple[int, int, str]:
     """Sort by earliest source lecture, then page, then concept name."""
@@ -25,20 +41,6 @@ def lecture_sort_key(concept: dict) -> tuple[int, int, str]:
     )
     lec_idx = LECTURE_ORDER.index(best["lecture"]) if best["lecture"] in LECTURE_ORDER else len(LECTURE_ORDER)
     return lec_idx, best.get("page") or 0, concept.get("concept", "").lower()
-
-
-LECTURE_LABELS: dict[str, str] = {
-    "wyk1": "wyk1 — Przeszukiwanie",
-    "wyk2": "wyk2 — Gry logiczne",
-    "wyk3": "wyk3 — CSP",
-    "wyk4": "wyk4 — Planowanie",
-    "wyk5": "wyk5 — Wnioskowanie",
-    "wyk6": "wyk6 — UM i drzewa",
-    "wyk8": "wyk8 — Klasyfikacja tekstu",
-    "lec7": "lec7 — UM nienadzorowane",
-    "lec9": "lec9 — Sieci neuronowe",
-    "lec10": "lec10 — RL",
-}
 
 
 def build_lecture_index(concepts: list[dict]) -> dict[str, list[str]]:
@@ -111,11 +113,16 @@ def build_payload(concepts: list[dict]) -> dict:
         "levels": levels,
         "layers": layers,
         "dependents": dependents,
+        "meta": {
+            "title": TITLE,
+            "groups": GROUPS,
+        },
         "lectures": {
             "order": LECTURE_ORDER,
             "labels": LECTURE_LABELS,
             "concepts": lecture_concepts,
             "pdfs": LECTURE_PDFS,
+            "colors": {g["id"]: g["color"] for g in GROUPS},
         },
         "stats": {
             "nodes": len(enriched),
